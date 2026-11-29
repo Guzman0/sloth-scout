@@ -1,23 +1,32 @@
 {
-  "found_at": "2026-11-28T15:12:55+00:00",
+  "found_at": "2026-11-29T15:14:55+00:00",
   "verified": [],
   "unverified": [
     {
       "kind": "lead",
-      "source": "dashboard.dorahacks.io",
-      "title": "Hackathon Showroom - Organizer Dashboard - DoraHacks",
-      "snippet": "Hackathon AI · Plan, launch, and manage top-tier hackathons with built-in setup tools. · Evaluate Build submissions efficiently using AI-driven review tools.",
-      "link": "https://dashboard.dorahacks.io/hackathon/$demo/bounties/setup/sponsors",
+      "source": "dorahacks.io",
+      "title": "BCH BLAZE 2026 | Hackathon",
+      "snippet": "BLAZE 2026 HAS CONCLUDED: bounty, pick winners, and pay all of them in one Bitcoin Cash transaction signed once from your wallet.",
+      "link": "https://dorahacks.io/hackathon/bchblaze2026",
       "query": "site:dorahacks.io/hackathon bounty",
       "why_unverified": "not opened in the browser this run"
     },
     {
       "kind": "lead",
-      "source": "dorahacks.io",
-      "title": "BCH BLAZE 2026 | Hackathon",
-      "snippet": "Post a creator bounty, pick winners, and pay all of them in one Bitcoin Cash transaction signed once from your wallet.",
-      "link": "https://dorahacks.io/hackathon/bchblaze2026",
-      "query": "site:dorahacks.io/hackathon bounty",
+      "source": "ethereum.org",
+      "title": "Bug Bounty Program",
+      "snippet": "Open for submissions. Earn up to 1,000,000 USD and a place on the leaderboard by finding protocol, client and language compiler bugs affecting the Ethereum ...",
+      "link": "https://ethereum.org/bug-bounty/",
+      "query": "web3 content bounty open submissions",
+      "why_unverified": "not opened in the browser this run"
+    },
+    {
+      "kind": "lead",
+      "source": "immunefi.com",
+      "title": "Most Rewarding web3 Bug Bounties of 2026",
+      "snippet": "Review and prevent vulnerabilities in the decentralised web. Check our latest web 3.0 bug bounties and start hunting bugs while getting rewarded.",
+      "link": "https://immunefi.com/bug-bounty/",
+      "query": "web3 content bounty open submissions",
       "why_unverified": "not opened in the browser this run"
     },
     {
@@ -26,6 +35,15 @@
       "title": "Bug Bounty Program v2.0",
       "snippet": "This is a bug bounty program focused around the Core Node, Intersect maintained or sponsored projects specifically related to the function of the Cardano ...",
       "link": "https://opensourcecommittee.docs.intersectmbo.org/about/paid-open-source-model-posm/bug-bounty-program",
+      "query": "web3 content bounty open submissions",
+      "why_unverified": "not opened in the browser this run"
+    },
+    {
+      "kind": "lead",
+      "source": "bugcrowd.com",
+      "title": "Bug Bounty: Binance",
+      "snippet": "Bugcrowd's bug bounty and vulnerability disclosure platform connects the global security researcher community with your business.",
+      "link": "https://bugcrowd.com/engagements/binance",
       "query": "web3 content bounty open submissions",
       "why_unverified": "not opened in the browser this run"
     },
