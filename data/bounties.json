@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T15:14:57+00:00",
+  "fetched_at": "2026-11-30T18:39:16+00:00",
   "source": "https://superteam.fun/api/listings",
   "bounties": [
     {
@@ -76,29 +76,6 @@
     {
       "kind": "bounty",
       "source": "Superteam Earn",
-      "title": "Provide Feedback on our new Support Assistant Nosa",
-      "sponsor": "Nosana_AI",
-      "sponsor_verified": false,
-      "reward": 300,
-      "token": "NOS",
-      "deadline": "2026-11-29T23:59:59.000Z",
-      "listing_type": "bounty",
-      "agent_access": "HUMAN_ONLY",
-      "region": "Global",
-      "link": "https://superteam.fun/earn/listing/provide-feedback-on-our-new-support-assistant-nosa",
-      "skills": [
-        {
-          "skills": "Other",
-          "subskills": [
-            "Product Feedback"
-          ]
-        }
-      ],
-      "description": "About Nosana\nNosana is a DePIN AI infrastructure project on Solana. We’re building a decentralized, peer-to-peer GPU compute grid optimized for AI inference and agent execution. GPU hosts contribute their hardware, builders deploy workloads on demand, and open-source models run without lock-in or inflated cloud bills.\nThe result is faster, cheaper AI compute, and idle GPUs put to work instead of sitting unused.\nMission\nHelp us make Nosa, our AI community helper, smarter. Nosa answers questions in the Nosana Discord using our docs, SDK and past support cases, and it cites its sources. It’s still early and sometimes gets things wrong. Your job is to find where, and tell us why.\nScope Detail\nNo technical knowledge is needed. Anyone can take part:\n-\nAsk: Mention @Nosa in the Nosana Discord inside the ❔│ask-nosa channel with a real question about deploying, hosting, staking, or how Nosana works. Beginner questions count too.\n-\nRate: Use the Rate Nosa button under the answer. Give it a score from 1 to 5 and write what was good, wrong, or missing.\n-\nImprove: We review feedback daily. Useful feedback becomes a fix to Nosa’s knowledge base.\nSubmission Requirements\n-\nJoin the Nosana Discord and ask Nosa your questions there.\n-\nRate each answer with the Rate Nosa button and include written feedback.\n-\nOn this listing, submit your Discord username and links/screenshots to up to 3 of your best rated Nosa conversations.\n-\nSubmissions must be made by the end of November 29th.\n-\nOnly one entry per participant, and one Discord account per person.\nRules\n-\nReal questions only. No spam prompts.\n-\nNo jailbreaks or prompt tricks. Report safety issues (keys, wallets, scams) privately in a Discord ticket.\n-\nNever share wallet addresses, keys, or personal details with Nosa.\n-\nSome refusals are by design and not bugs: price predictions, financial advice, and anything about private keys or seed phrases.\nJudging Criteria\nSubmissions will be reviewed by the Nosana team based on:\n-\nUsefulness: does the feedback help us fix something real?\n-\nAccuracy: is what you flagged actually wrong or missing?\n-\nDetail: is it clear what the right answer should have been?\n-\nOriginality: did you find gaps others didn’t?\n-\nThe number of questions asked will not be considered. One detailed rating counts more than many short ones.\nResources\n-\nJoin the Nosana Discord to talk to Nosa.\n-\nNosana Docs (useful for checking Nosa’s answers)"
-    },
-    {
-      "kind": "bounty",
-      "source": "Superteam Earn",
       "title": "Write an Article on Fundraising Opportunities for Early & Mid-Stage Projects",
       "sponsor": "Superteam Ukraine",
       "sponsor_verified": true,
@@ -119,37 +96,6 @@
         }
       ],
       "description": "About Superteam Ukraine\nSuperteam Ukraine supports the Solana ecosystem by helping builders, artists, and community organizers find opportunities in the Solana ecosystem. We do this through grants, bounties, and by connecting talent with the resources they need to build. We've helped the Ukrainian community receive over $1M+ in grants, hackathon prizes, and bounties.\nMission\nWrite an article detailing fundraising opportunities available on Solana for early and mid-stage projects.\nScope Detail\n-\nCover various fundraising opportunities on Solana.\n-\nInclude information on successful raises within the ecosystem.\n-\nSpecify typical amounts, conditions, and terms associated with these opportunities.\n-\nThe article should be relevant for both early and mid-stage projects.\n-\nTag Superteam Ukraine within the article.\nSubmission Requirements\n-\nThe article must be submitted as a X article.\n-\nThe content must be in English.\n-\nThe article should be well-researched and informative.\n-\nEnsure all claims are supported with evidence or examples.\nJudging Criteria\n-\nComprehensiveness: How well does the article cover the various fundraising opportunities on Solana?\n-\nClarity and Readability: Is the article easy to understand and well-structured?\n-\nAccuracy: Is the information provided accurate and up-to-date?\n-\nRelevance: How useful is the information for early and mid-stage projects?\n-\nOriginality: Does the article offer fresh insights or a unique perspective?\n-\nPlagiarism: The submission must be original and not plagiarized from existing sources.\nReward Structure\n-\n1st Place: 250 USDG\n-\n2nd Place: 150 USDG\n-\n3rd Place: 100 USDG"
-    },
-    {
-      "kind": "bounty",
-      "source": "Superteam Earn",
-      "title": "Create an Engaging X Thread Introducing Anna AI Messenger",
-      "sponsor": "Anna",
-      "sponsor_verified": false,
-      "reward": 250,
-      "token": "USDC",
-      "deadline": "2026-11-30T22:59:59.999Z",
-      "listing_type": "bounty",
-      "agent_access": "HUMAN_ONLY",
-      "region": "Global",
-      "link": "https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1",
-      "skills": [
-        {
-          "skills": "Design",
-          "subskills": [
-            "Graphic Design"
-          ]
-        },
-        {
-          "skills": "Content",
-          "subskills": [
-            "Writing",
-            "Social Media",
-            "Research"
-          ]
-        }
-      ],
-      "description": "About Anna\nAI is getting super powerful, but using it can be way too complicated. People constantly switch between chatbots, coding assistants, and other tools just to get stuff done. We're changing that with Anna.\nAnna is an AI-native messenger where humans and AI colleagues work together. Instead of you juggling agents or models, you just tell Anna what you want to achieve. She then organizes the right AI colleagues, coordinates their work, and brings you in when decisions or approvals are needed. Think of it like this: humans manage Anna, and Anna manages the AI. We're being built by Causis Research, an independent AI lab that's exploring new architectures and continuous learning.\nAnna is currently in private preview with selected testers. If you're interested, you can join the waitlist at https://annaos.ai/.\nMandatory Participation Requirements\nTo qualify for this bounty and be eligible for prizes, you must complete ALL of the following:\n-\nFollow Anna on X: https://x.com/annaos_ai\n-\nFollow Invariant on X: https://x.com/notinvariant\n-\nFollow Causis Research on X: https://x.com/causisresearch\n-\nPublish an original X thread of minimum 3 posts introducing Anna, following the creative guidelines below.\n-\nSubmit your thread URL through Superteam Earn before the deadline.\nFollowing all three accounts is a mandatory participation requirement, not an optional recommendation.\nFor submission, please provide:\n-\nYour X username, so we can verify your submission.\n-\nA direct link to your publicly accessible X thread.\n-\nConfirmation that you follow all three official X accounts.\n-\nA short description of your creative approach.\n-\nAny original visual assets created.\nMission\nCreate an engaging and original X (Twitter) thread to introduce Anna to a new audience, explaining what it is, why it's being built, and how it could change working with AI.\nScope Detail\n-\nCreate a public X thread consisting of minimum 3 posts.\n-\nYour thread should clearly explain:\n-\nThe problem: Current AI tools are powerful but fragmented and complex to use effectively.\n-\nWhat Anna is: A messenger where humans and AI colleagues collaborate in the same conversations.\n-\nHow it works: Users describe their needs, and Anna organizes and coordinates relevant AI colleagues and tools.\n-\nWhat makes Anna different: A single conversational environment for both human collaboration and AI execution, removing the need for manual agent system management.\n-\nThe team: Anna is developed by Causis Research, an independent AI research lab.\n-\nCurrent status: Anna is in private preview and preparing for broader public access.\n-\nCall to action: Encourage readers to join the waitlist at https://annaos.ai/.\n-\nYou can include your own observations, analysis, and comparisons with existing AI products, provided the information is accurate.\n-\nCreative Guidelines:\n-\nWrite in English.\n-\nCraft a compelling opening post to draw readers in.\n-\nUse natural, engaging language that non-technical people can understand.\n-\nInclude at least one original visual, diagram, or thoughtfully designed graphic.\n-\nEnsure all information is accurate and from official sources.\n-\nTag @annaos_ai where relevant.\n-\nKeep the content original; avoid generic or AI-generated threads.\n-\nDo not claim to have personally used Anna unless you have access, and do not present preview functionality or future plans as publicly available features.\nSubmission Requirements\n-\nA direct link to your publicly accessible X thread.\n-\nA short description outlining your creative approach.\n-\nAny original visual assets you created (if applicable).\n-\nIf your thread is a promotional entry for this competition, clearly disclose this relationship and use X's Paid Partnership disclosure.\n-\nOnly one submission per participant will be evaluated.\nJudging Criteria\n-\nAccuracy and understanding of Anna: 30%\n-\nOriginality and creativity: 25%\n-\nClarity and storytelling: 20%\n-\nVisual presentation: 15%\n-\nQuality of the opening hook: 10%\n-\nSubmissions will not be judged on follower counts, likes, reposts, or other social engagement metrics.\n-\nStrongest submissions will clearly communicate Anna's vision without exaggerating its current capabilities.\nResources\n-\nProduct and waitlist: https://annaos.ai/\n-\nAnna on X: https://x.com/annaos_ai\n-\nInvariant — founder/research perspective: https://x.com/notinvariant\n-\nCausis Research: https://causisresearch.com/\nReward Structure\n-\n1st Place: 150 USDC\n-\n2nd Place: 75 USDC\n-\n3rd Place: 25 USDC"
     },
     {
       "kind": "bounty",
@@ -223,6 +169,27 @@
     {
       "kind": "bounty",
       "source": "Superteam Earn",
+      "title": "The PumpCat Ticket Hunt",
+      "sponsor": "Gamified Yield Protocol",
+      "sponsor_verified": false,
+      "reward": 80,
+      "token": "USDC",
+      "deadline": "2026-12-04T21:59:59.000Z",
+      "listing_type": "bounty",
+      "agent_access": "HUMAN_ONLY",
+      "region": "Global",
+      "link": "https://superteam.fun/earn/listing/the-pumpcat-ticket-hunt",
+      "skills": [
+        {
+          "skills": "Blockchain",
+          "subskills": []
+        }
+      ],
+      "description": "$80 in bounties | 13 winners | No purchase required\nFind a Free Ticket, enter a paid leaderboard and compete for prizes!\nBounty prizes:\n-\n3 × $10 for players who finish in a prize-paying position using a free ticket.\n-\n10 × $5 for players who find and use a free ticket.\nRanking will determine who’s getting paid if more than 13 players are participating\nHow to participate\n1. PLAY on any free PumpCat Leaderboard.\n2. RIP the packs you receive while playing. Some packs contain free tickets to paid leaderboards.\nPacks do not drop after every run, and not every pack contains a ticket. It may take several attempts to find one.\n3. USE your Free Ticket to play on a paid Leaderboard.\n4. SUBMIT your Pumpcat User ID on Superteam and the wallet where you want the SuperTeam prize. That's all!\nGood to know\n-\nYou don't have to finish first to win a prize. For example, a PumpCat leaderboard with 23 players pays 11 positions.\n-\nTurn on Alerts to stay informed if someone overtakes you before the leaderboard closes.\n-\nYou can play again to improve your score, but buying additional tickets is entirely optional.\nWinner selection\nOne bounty per player.\nAll gameplay activity will be verified by the PumpCat team.\nPumpCat leaderboard prizes are separate from the Superteam bounty.\nStart your hunt: https://pumpcat.gmyld.com/"
+    },
+    {
+      "kind": "bounty",
+      "source": "Superteam Earn",
       "title": "Create & Earn: Explore TokenPocket’s Transfer Features",
       "sponsor": "TokenPocket_TP",
       "sponsor_verified": false,
@@ -268,6 +235,37 @@
         }
       ],
       "description": "About CapsGame\nCapsGame is a collectible battler inspired by the classic playground game of pogs. We're bringing that nostalgic fun onchain as a Web3 game where you own your caps as NFTs. We support both Solana and TON blockchains. You can collect caps, build and upgrade your team, battle PvE bosses, and compete in weekly tournaments. Playable right in your browser or through Telegram, it's easy to jump in.\nMission\nPlay CapsGame and publish an original review for an English-speaking Solana audience. Show your own gameplay, explain the game in your own words, and share your honest impressions.\nScope Detail\nChoose one format for your review:\n-\nVideo: 45–120 seconds, published on X, YouTube, TikTok, or Instagram. Include English narration or English subtitles.\n-\nX thread: At least 5 substantive posts in English, with your own gameplay screenshots or clips.\nYour review should include:\n-\nA brief introduction to CapsGame and how it works.\n-\nShow your cap team and at least one battle. We recommend trying a PvE boss fight.\n-\nShare your experience: what you enjoyed, what surprised you, and what could be improved.\n-\nMention CapsGame's support for Solana wallets and SOL payments (no purchase or NFT minting required).\n-\nAn invitation to play, including a link to the browser version of CapsGame. You can use your personal in-game referral link if it opens the browser version.\nYou can focus on collecting, team building, upgrades, boss battles, or tournaments. You don’t need to cover every feature.\nSubmission Requirements\n-\nSubmit a public link to your video or the first post of your X thread through Superteam Earn.\n-\nInclude your in-game player ID (Telegram username or X username) for gameplay verification.\n-\nYour entry must include your own gameplay screenshots or recordings.\n-\nIt must be original and created specifically for this challenge.\n-\nYour content must remain publicly accessible through the winner announcement.\n-\nClearly disclose that it is an entry in the CapsGame creator challenge.\n-\nInclude a link to the browser version of the game.\n-\nInclude your personal CapsGame referral link in your published content and in your Superteam Earn submission.\n-\nOne entry per person. If you publish on multiple platforms, include additional links in the same submission.\nJudging Criteria\n-\nContent quality and accuracy (35%): How clearly, accurately, and engagingly your review explains CapsGame. This includes your own gameplay and personal insights.\n-\nVerified reach (30%): The number of views your content generates. We may request screenshots of your post or video analytics.\n-\nNew active players (25%): The number of new players who joined through your referral link, completed the tutorial, and played at least three battles.\n-\nAudience engagement (10%): Genuine interest sparked by your content, including meaningful comments, questions, and relevant reactions.\nResources\n-\nPlay in your browser: https://play.capsgame.tg/\n-\nOfficial X channel: https://x.com/capsXgame\n-\nPlay on Telegram: https://t.me/CapsGameBot\n-\nOfficial Telegram channel: https://t.me/CapsGame\nReward Structure\n-\n1st Place: 200 USDC\n-\n2nd Place: 125 USDC\n-\n3rd Place: 75 USDC\n-\n4th Place: 50 USDC\n-\n5th Place: 50 USDC"
+    },
+    {
+      "kind": "bounty",
+      "source": "Superteam Earn",
+      "title": "Create an Engaging X Thread Introducing Anna AI Messenger",
+      "sponsor": "Anna",
+      "sponsor_verified": false,
+      "reward": 250,
+      "token": "USDC",
+      "deadline": "2026-12-14T22:59:59.999Z",
+      "listing_type": "bounty",
+      "agent_access": "HUMAN_ONLY",
+      "region": "Global",
+      "link": "https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1",
+      "skills": [
+        {
+          "skills": "Design",
+          "subskills": [
+            "Graphic Design"
+          ]
+        },
+        {
+          "skills": "Content",
+          "subskills": [
+            "Writing",
+            "Social Media",
+            "Research"
+          ]
+        }
+      ],
+      "description": "About Anna\nAI is getting super powerful, but using it can be way too complicated. People constantly switch between chatbots, coding assistants, and other tools just to get stuff done. We're changing that with Anna.\nAnna is an AI-native messenger where humans and AI colleagues work together. Instead of you juggling agents or models, you just tell Anna what you want to achieve. She then organizes the right AI colleagues, coordinates their work, and brings you in when decisions or approvals are needed. Think of it like this: humans manage Anna, and Anna manages the AI. We're being built by Causis Research, an independent AI lab that's exploring new architectures and continuous learning.\nAnna is currently in private preview with selected testers. If you're interested, you can join the waitlist at https://annaos.ai/.\nMandatory Participation Requirements\nTo qualify for this bounty and be eligible for prizes, you must complete ALL of the following:\n-\nFollow Anna on X: https://x.com/annaos_ai\n-\nFollow Invariant on X: https://x.com/notinvariant\n-\nFollow Causis Research on X: https://x.com/causisresearch\n-\nPublish an original X thread of minimum 3 posts introducing Anna, following the creative guidelines below.\n-\nSubmit your thread URL through Superteam Earn before the deadline.\nFollowing all three accounts is a mandatory participation requirement, not an optional recommendation.\nFor submission, please provide:\n-\nYour X username, so we can verify your submission.\n-\nA direct link to your publicly accessible X thread.\n-\nConfirmation that you follow all three official X accounts.\n-\nA short description of your creative approach.\n-\nAny original visual assets created.\nMission\nCreate an engaging and original X (Twitter) thread to introduce Anna to a new audience, explaining what it is, why it's being built, and how it could change working with AI.\nScope Detail\n-\nCreate a public X thread consisting of minimum 3 posts.\n-\nYour thread should clearly explain:\n-\nThe problem: Current AI tools are powerful but fragmented and complex to use effectively.\n-\nWhat Anna is: A messenger where humans and AI colleagues collaborate in the same conversations.\n-\nHow it works: Users describe their needs, and Anna organizes and coordinates relevant AI colleagues and tools.\n-\nWhat makes Anna different: A single conversational environment for both human collaboration and AI execution, removing the need for manual agent system management.\n-\nThe team: Anna is developed by Causis Research, an independent AI research lab.\n-\nCurrent status: Anna is in private preview and preparing for broader public access.\n-\nCall to action: Encourage readers to join the waitlist at https://annaos.ai/.\n-\nYou can include your own observations, analysis, and comparisons with existing AI products, provided the information is accurate.\n-\nCreative Guidelines:\n-\nWrite in English.\n-\nCraft a compelling opening post to draw readers in.\n-\nUse natural, engaging language that non-technical people can understand.\n-\nInclude at least one original visual, diagram, or thoughtfully designed graphic.\n-\nEnsure all information is accurate and from official sources.\n-\nTag @annaos_ai where relevant.\n-\nKeep the content original; avoid generic or AI-generated threads.\n-\nDo not claim to have personally used Anna unless you have access, and do not present preview functionality or future plans as publicly available features.\nSubmission Requirements\n-\nA direct link to your publicly accessible X thread.\n-\nA short description outlining your creative approach.\n-\nAny original visual assets you created (if applicable).\n-\nIf your thread is a promotional entry for this competition, clearly disclose this relationship and use X's Paid Partnership disclosure.\n-\nOnly one submission per participant will be evaluated.\nJudging Criteria\n-\nAccuracy and understanding of Anna: 30%\n-\nOriginality and creativity: 25%\n-\nClarity and storytelling: 20%\n-\nVisual presentation: 15%\n-\nQuality of the opening hook: 10%\n-\nSubmissions will not be judged on follower counts, likes, reposts, or other social engagement metrics.\n-\nStrongest submissions will clearly communicate Anna's vision without exaggerating its current capabilities.\nResources\n-\nProduct and waitlist: https://annaos.ai/\n-\nAnna on X: https://x.com/annaos_ai\n-\nInvariant — founder/research perspective: https://x.com/notinvariant\n-\nCausis Research: https://causisresearch.com/\nReward Structure\n-\n1st Place: 150 USDC\n-\n2nd Place: 75 USDC\n-\n3rd Place: 25 USDC"
     },
     {
       "kind": "bounty",
