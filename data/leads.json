@@ -1,5 +1,5 @@
 {
-  "found_at": "2026-11-30T18:39:13+00:00",
+  "found_at": "2026-12-02T01:32:39+00:00",
   "verified": [],
   "unverified": [
     {
@@ -9,52 +9,56 @@
       "snippet": "BCH Bounty Board logo. BCH Bounty Board. Post a creator bounty, pick winners, and pay all of them in one Bitcoin Cash transaction signed once from your wallet.",
       "link": "https://dorahacks.io/hackathon/bchblaze2026",
       "query": "site:dorahacks.io/hackathon bounty",
-      "why_unverified": "not opened in the browser this run"
+      "read_error": "RPCError: Gemini API still busy (503) after 3 retries",
+      "deadline_text": null,
+      "deadline": null,
+      "why_unverified": "the browser couldn't read the page"
     },
     {
       "kind": "lead",
-      "source": "alphaaradar.com",
-      "title": "Alphaa Radar — Autonomous Web3 Opportunity Intelligence",
-      "snippet": "Bounty program for Raydium. Security researchers and whitehat hackers can earn Up to $505,000 for reporting critical vulnerabilities.",
-      "link": "https://www.alphaaradar.com/details/opportunity/101062ca-4984-4896-8ed7-7be48fae3bc2",
+      "source": "ethereum.org",
+      "title": "Bug Bounty Program",
+      "snippet": "Open for submissions. Earn up to 1,000,000 USD and a place on the leaderboard by finding protocol, client and language compiler bugs affecting the Ethereum ...",
+      "link": "https://ethereum.org/bug-bounty/",
       "query": "web3 content bounty open submissions",
-      "why_unverified": "not opened in the browser this run"
+      "read_error": "RPCError: Gemini API still busy (503) after 3 retries",
+      "deadline_text": null,
+      "deadline": null,
+      "why_unverified": "the browser couldn't read the page"
     },
     {
       "kind": "lead",
-      "source": "is.site123.com",
-      "title": "Bug Bounty Program - Report Security Bugs and Get ...",
-      "snippet": "SITE123 Bug Bounty Program - rewards of up to $1500 for security researchers who responsibly report vulnerabilities in our systems.",
-      "link": "https://is.site123.com/bug-bounty",
+      "source": "opensourcecommittee.docs.intersectmbo.org",
+      "title": "Bug Bounty Program v2.0",
+      "snippet": "This is a bug bounty program focused around the Core Node, Intersect maintained or sponsored projects specifically related to the function of the Cardano ...",
+      "link": "https://opensourcecommittee.docs.intersectmbo.org/about/paid-open-source-model-posm/bug-bounty-program",
       "query": "web3 content bounty open submissions",
-      "why_unverified": "not opened in the browser this run"
+      "read_error": "RPCError: Gemini API still busy (503) after 3 retries",
+      "deadline_text": null,
+      "deadline": null,
+      "why_unverified": "the browser couldn't read the page"
     },
     {
       "kind": "lead",
-      "source": "apify.com",
-      "title": "Web3 Bug Bounty & Audit Contest Tracker API",
-      "snippet": "Below, you can find a list of relevant HTTP API endpoints for calling the Web3 Bug Bounty & Audit Contest Tracker Actor. For this, you'll need an Apify account.",
-      "link": "https://apify.com/photoncalc/web3-bounty-tracker/api",
+      "source": "support.wisepops.com",
+      "title": "Vulnerability Reports & Bug Bounty Program",
+      "snippet": "We currently pay rewards for P1, P2 & P3 vulnerabilities. Do not send reports for P4 or P5 vulnerabilities, we don't reward them. We won't open attachments in ...",
+      "link": "https://support.wisepops.com/en/articles/9898264-vulnerability-reports-bug-bounty-program",
       "query": "web3 content bounty open submissions",
-      "why_unverified": "not opened in the browser this run"
-    },
-    {
-      "kind": "lead",
-      "source": "lilachbullock.com",
-      "title": "Bug Bounty Platforms: Open, Vetted or Built for Web3",
-      "snippet": "Bug bounty platforms connect you with outside security researchers who look for vulnerabilities in your systems and report them for a reward.",
-      "link": "https://www.lilachbullock.com/best-bug-bounty-platforms/",
-      "query": "web3 content bounty open submissions",
-      "why_unverified": "not opened in the browser this run"
-    },
-    {
-      "kind": "lead",
-      "source": "dev.to",
-      "title": "I measured the Web3 bounty market for a week. One $500 ...",
-      "snippet": "One $500 prize had 559 submissions. the most accessible entry point. At 560 submissions, a $500 prize pays less than minimum wage.",
-      "link": "https://dev.to/csvtriage/i-measured-the-web3-bounty-market-for-a-week-one-500-prize-had-559-submissions-4kib",
-      "query": "web3 content bounty open submissions",
-      "why_unverified": "not opened in the browser this run"
+      "extracted": {
+        "title": "Vulnerability Reports & Bug Bounty Program",
+        "sponsor": "Wisepops",
+        "reward": "P1: $1,000 - $2,000, P2: $500 - $1,000, P3: $100 - $500",
+        "deadline": null,
+        "region": null,
+        "task": "If you think you may have found a security vulnerability, please get in touch with us at security@wisepops.com."
+      },
+      "sponsor": "Wisepops",
+      "reward": "P1: $1,000 - $2,000, P2: $500 - $1,000, P3: $100 - $500",
+      "task": "If you think you may have found a security vulnerability, please get in touch with us at security@wisepops.com.",
+      "deadline_text": null,
+      "deadline": null,
+      "why_unverified": "no deadline found on the page"
     }
   ]
 }

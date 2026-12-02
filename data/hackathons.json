@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T18:39:33+00:00",
+  "fetched_at": "2026-12-02T01:32:57+00:00",
   "source": "https://devpost.com/api/hackathons",
   "hackathons": [
     {
@@ -16,25 +16,8 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 21699,
+      "registrations": 22559,
       "link": "https://kiroween.devpost.com/"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "#BuildHybridAI 2026",
-      "sponsor": "Google",
-      "prize_total": "$30,000",
-      "deadline": "2026-11-30",
-      "dates": "Nov 11 - 30, 2026",
-      "themes": [
-        "Machine Learning/AI",
-        "Mobile",
-        "Web"
-      ],
-      "online": true,
-      "registrations": 6588,
-      "link": "https://firebasehybridaihackathon.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -50,7 +33,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 6438,
+      "registrations": 6747,
       "link": "https://codegeist2026.devpost.com/"
     },
     {
@@ -67,7 +50,7 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 2990,
+      "registrations": 3160,
       "link": "https://qnx.devpost.com/"
     },
     {
@@ -84,7 +67,7 @@
         "Low/No Code"
       ],
       "online": true,
-      "registrations": 2775,
+      "registrations": 2982,
       "link": "https://deckthepixels.devpost.com/"
     },
     {
@@ -101,7 +84,7 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 2709,
+      "registrations": 2887,
       "link": "https://cognizant-agenticweb.devpost.com/"
     },
     {
@@ -118,7 +101,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 1611,
+      "registrations": 1782,
       "link": "https://cloud9.devpost.com/"
     },
     {
@@ -135,42 +118,8 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 1656,
+      "registrations": 1706,
       "link": "https://arbiter-hacks-v1.devpost.com/"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "Build with AI - PICO Space Program",
-      "sponsor": "XR Bootcamp",
-      "prize_total": "$50,000",
-      "deadline": "2027-02-01",
-      "dates": "Nov 18, 2026 - Feb 01, 2027",
-      "themes": [
-        "AR/VR",
-        "Machine Learning/AI",
-        "Web"
-      ],
-      "online": true,
-      "registrations": 515,
-      "link": "https://pico-space-program.devpost.com/"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "Learn AR with SPECS",
-      "sponsor": "Devpost",
-      "prize_total": "$2,500",
-      "deadline": "2026-12-07",
-      "dates": "Nov 10 - Dec 07, 2026",
-      "themes": [
-        "AR/VR",
-        "Design",
-        "Machine Learning/AI"
-      ],
-      "online": true,
-      "registrations": 731,
-      "link": "https://learn-specs.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -186,8 +135,25 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 1063,
+      "registrations": 1151,
       "link": "https://relate.devpost.com/"
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "Learn AR with SPECS",
+      "sponsor": "Devpost",
+      "prize_total": "$2,500",
+      "deadline": "2026-12-07",
+      "dates": "Nov 10 - Dec 07, 2026",
+      "themes": [
+        "AR/VR",
+        "Design",
+        "Machine Learning/AI"
+      ],
+      "online": true,
+      "registrations": 763,
+      "link": "https://learn-specs.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -203,7 +169,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 627,
+      "registrations": 642,
       "link": "https://aws-agentic-msp.devpost.com/"
     },
     {
@@ -220,7 +186,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1066,
+      "registrations": 1081,
       "link": "https://code-for-humanity.devpost.com/"
     },
     {
@@ -229,33 +195,33 @@
       "title": "SLAY HACKS",
       "sponsor": "cite & slayy",
       "prize_total": "$4,500",
-      "deadline": "2026-12-07",
-      "dates": "Nov 07 - Dec 07, 2026",
+      "deadline": "2026-12-25",
+      "dates": "Nov 07 - Dec 25, 2026",
       "themes": [
         "Beginner Friendly",
         "Open Ended",
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 945,
+      "registrations": 1011,
       "link": "https://slayy-hacks.devpost.com/"
     },
     {
       "kind": "hackathon",
       "source": "Devpost",
-      "title": "Build Your First AI App",
-      "sponsor": "Yasir Insights",
-      "prize_total": "$0",
-      "deadline": "2026-12-09",
-      "dates": "Oct 27 - Dec 09, 2026",
+      "title": "Build with AI - PICO Space Program",
+      "sponsor": "XR Bootcamp",
+      "prize_total": "$50,000",
+      "deadline": "2027-02-01",
+      "dates": "Nov 18, 2026 - Feb 01, 2027",
       "themes": [
-        "Education",
+        "AR/VR",
         "Machine Learning/AI",
         "Web"
       ],
       "online": true,
-      "registrations": 913,
-      "link": "https://build-your-first-ai-app.devpost.com/"
+      "registrations": 571,
+      "link": "https://pico-space-program.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -271,8 +237,25 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 911,
+      "registrations": 968,
       "link": "https://genhacks-open.devpost.com/"
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "Build Your First AI App",
+      "sponsor": "Yasir Insights",
+      "prize_total": "$0",
+      "deadline": "2026-12-09",
+      "dates": "Oct 27 - Dec 09, 2026",
+      "themes": [
+        "Education",
+        "Machine Learning/AI",
+        "Web"
+      ],
+      "online": true,
+      "registrations": 936,
+      "link": "https://build-your-first-ai-app.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -288,7 +271,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 647,
+      "registrations": 665,
       "link": "https://ai-agents-founders-hetic-26.devpost.com/"
     },
     {
@@ -305,7 +288,7 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 475,
+      "registrations": 479,
       "link": "https://syntax-summit.devpost.com/"
     },
     {
@@ -322,25 +305,25 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 424,
+      "registrations": 466,
       "link": "https://ai-for-medicine.devpost.com/"
     },
     {
       "kind": "hackathon",
       "source": "Devpost",
-      "title": "AI OpenBuild",
-      "sponsor": "AI OpenBuild",
-      "prize_total": "$150",
-      "deadline": "2026-12-10",
-      "dates": "Nov 05 - Dec 10, 2026",
+      "title": "Twilio Voice AI Hackathon",
+      "sponsor": "Twilio",
+      "prize_total": "$30,000",
+      "deadline": "2027-01-25",
+      "dates": "Dec 01, 2026 - Jan 25, 2027",
       "themes": [
-        "Beginner Friendly",
         "Machine Learning/AI",
-        "Open Ended"
+        "Communication",
+        "Voice skills"
       ],
       "online": true,
-      "registrations": 339,
-      "link": "https://ai-openbuild.devpost.com/"
+      "registrations": 148,
+      "link": "https://twilio.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -356,42 +339,42 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 326,
+      "registrations": 417,
       "link": "https://ml-build-challenge-4.devpost.com/"
     },
     {
       "kind": "hackathon",
       "source": "Devpost",
-      "title": "National Hackathon 2026: AWS Student Builder Group COMSATS Sahiwal × ILC×Devsinc",
-      "sponsor": "AWS SBG COMSATS Sahiwal",
-      "prize_total": "$0",
-      "deadline": "2026-11-30",
-      "dates": "Nov 26 - 30, 2026",
+      "title": "AI OpenBuild",
+      "sponsor": "AI OpenBuild",
+      "prize_total": "$150",
+      "deadline": "2026-12-10",
+      "dates": "Nov 05 - Dec 10, 2026",
       "themes": [
-        "Machine Learning/AI",
-        "Open Ended",
-        "Productivity"
-      ],
-      "online": true,
-      "registrations": 192,
-      "link": "https://aws-sbg-cui-sahiwal-hack-2026.devpost.com/"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "Agents that act. Systems that answer.",
-      "sponsor": "studentchakra",
-      "prize_total": "$0",
-      "deadline": "2026-12-01",
-      "dates": "Nov 28 - Dec 01, 2026",
-      "themes": [
-        "Education",
+        "Beginner Friendly",
         "Machine Learning/AI",
         "Open Ended"
       ],
       "online": true,
-      "registrations": 58,
-      "link": "https://accountable-agents.devpost.com/"
+      "registrations": 368,
+      "link": "https://ai-openbuild.devpost.com/"
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "Zyrelyx Global AI Hackathon",
+      "sponsor": "Zyrelyx",
+      "prize_total": "$15,000",
+      "deadline": "2026-12-07",
+      "dates": "Dec 01 - 07, 2026",
+      "themes": [
+        "Machine Learning/AI",
+        "Open Ended",
+        "Web"
+      ],
+      "online": true,
+      "registrations": 249,
+      "link": "https://zyrelyx-global-ai-hackathon.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -407,7 +390,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 24,
+      "registrations": 31,
       "link": "https://hackrise-26.devpost.com/"
     },
     {
@@ -422,7 +405,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 9,
+      "registrations": 10,
       "link": "https://fanshawe-hacks.devpost.com/"
     },
     {
@@ -437,7 +420,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 2,
+      "registrations": 5,
       "link": "https://artificiathon-2026.devpost.com/"
     }
   ]

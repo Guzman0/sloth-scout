@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T18:39:16+00:00",
+  "fetched_at": "2026-12-02T01:32:42+00:00",
   "source": "https://superteam.fun/api/listings",
   "bounties": [
     {
@@ -76,55 +76,6 @@
     {
       "kind": "bounty",
       "source": "Superteam Earn",
-      "title": "Write an Article on Fundraising Opportunities for Early & Mid-Stage Projects",
-      "sponsor": "Superteam Ukraine",
-      "sponsor_verified": true,
-      "reward": 500,
-      "token": "USDG",
-      "deadline": "2026-11-30T21:59:59.000Z",
-      "listing_type": "bounty",
-      "agent_access": "HUMAN_ONLY",
-      "region": "Ukraine",
-      "link": "https://superteam.fun/earn/listing/write-an-article-on-fundraising-opportunities-for-early-and-mid-stage-projects",
-      "skills": [
-        {
-          "skills": "Content",
-          "subskills": [
-            "Research",
-            "Writing"
-          ]
-        }
-      ],
-      "description": "About Superteam Ukraine\nSuperteam Ukraine supports the Solana ecosystem by helping builders, artists, and community organizers find opportunities in the Solana ecosystem. We do this through grants, bounties, and by connecting talent with the resources they need to build. We've helped the Ukrainian community receive over $1M+ in grants, hackathon prizes, and bounties.\nMission\nWrite an article detailing fundraising opportunities available on Solana for early and mid-stage projects.\nScope Detail\n-\nCover various fundraising opportunities on Solana.\n-\nInclude information on successful raises within the ecosystem.\n-\nSpecify typical amounts, conditions, and terms associated with these opportunities.\n-\nThe article should be relevant for both early and mid-stage projects.\n-\nTag Superteam Ukraine within the article.\nSubmission Requirements\n-\nThe article must be submitted as a X article.\n-\nThe content must be in English.\n-\nThe article should be well-researched and informative.\n-\nEnsure all claims are supported with evidence or examples.\nJudging Criteria\n-\nComprehensiveness: How well does the article cover the various fundraising opportunities on Solana?\n-\nClarity and Readability: Is the article easy to understand and well-structured?\n-\nAccuracy: Is the information provided accurate and up-to-date?\n-\nRelevance: How useful is the information for early and mid-stage projects?\n-\nOriginality: Does the article offer fresh insights or a unique perspective?\n-\nPlagiarism: The submission must be original and not plagiarized from existing sources.\nReward Structure\n-\n1st Place: 250 USDG\n-\n2nd Place: 150 USDG\n-\n3rd Place: 100 USDG"
-    },
-    {
-      "kind": "bounty",
-      "source": "Superteam Earn",
-      "title": "SSR.FUN Beta Launch Challenge",
-      "sponsor": "Strategic Super Reserve",
-      "sponsor_verified": false,
-      "reward": 300,
-      "token": "USDC",
-      "deadline": "2026-11-30T23:59:59.000Z",
-      "listing_type": "bounty",
-      "agent_access": "HUMAN_ONLY",
-      "region": "Global",
-      "link": "https://superteam.fun/earn/listing/ssrfun-beta-launch-challenge",
-      "skills": [
-        {
-          "skills": "Blockchain",
-          "subskills": []
-        },
-        {
-          "skills": "Frontend",
-          "subskills": []
-        }
-      ],
-      "description": "About SSR\nSSR is a community-centric series of onchain Reserves and utilities. SSR.FUN is a launchpad for tokenized portfolios with a choice of crypto and 800+ tokenized stocks and ETFs.\nMission\nCreate or trade Reserves on SSR.FUN, share your investment thesis, and help shape the platform through feedback. Compete for $300 in total rewards across three tracks.\nRewards & Judging Criteria\nEach track rewards the participant with the highest result:\nHighest Volume — $150 USD\nGoes to the creator whose Reserve records the highest cumulative volume (mints, redeems and swaps), or to the trader with the highest cumulative volume across SSR.FUN, whichever is greater.\nHighest PnL — $100 USD\nGoes to the creator of the Reserve with the highest PnL % at campaign close, measured from its launch NAV.\nBest Beta Contributor — $50 USD\nGoes to a standout participant, judged on actionable feedback, reproducible bug reports, and the quality of their investment theses.\nOne participant can win more than one track.\nMandatory Requirements\nTo qualify, you must:\n-\nSign up at ssr.fun/#/campaign: connect your wallet and sign a message with your X handle. One sign-up covers your trades and every Reserve you create from that wallet.\n-\nCreate a Reserve or trade existing Reserves on SSR.FUN.\n-\nFollow SSR’s official X account: @strategicsuperr.\n-\nPublish a post on X about your Reserve or investment, explaining your investment thesis and including a link to your Reserve. You can also share your PnL card (mandatory for the Highest PnL track).\n-\nSubmit at least one piece of feedback using the feedback button in the bottom-right corner of SSR.FUN, with your signed-up wallet connected.\nSubmission Requirements\nSubmit your entry through Earn with:\n-\nThe wallet address you used on SSR.FUN (the one you signed up with).\n-\nA link to your X post with your thesis (and PnL card for the Highest PnL track).\n-\nConfirmation that you sent feedback through the in-app button with that wallet connected.\nYour Earn X profile must match the handle you signed up with. All requirements must be completed before the campaign closes. The live leaderboard is at SSR.FUN/leaderboard. Placement on the leaderboard does not guarantee qualification: the team may disqualify entries for wash trading or other manipulation, and its decisions are final.\nNote: SSR.FUN is live on Solana mainnet and as such it incurrs in the correspondent protocol and network fees. For more information please consult our documentation available here https://ssr.fun/docs"
-    },
-    {
-      "kind": "bounty",
-      "source": "Superteam Earn",
       "title": "Create Content About KriptoK · 200 USDC Creator Challenge",
       "sponsor": "KriptoK",
       "sponsor_verified": false,
@@ -186,6 +137,39 @@
         }
       ],
       "description": "$80 in bounties | 13 winners | No purchase required\nFind a Free Ticket, enter a paid leaderboard and compete for prizes!\nBounty prizes:\n-\n3 × $10 for players who finish in a prize-paying position using a free ticket.\n-\n10 × $5 for players who find and use a free ticket.\nRanking will determine who’s getting paid if more than 13 players are participating\nHow to participate\n1. PLAY on any free PumpCat Leaderboard.\n2. RIP the packs you receive while playing. Some packs contain free tickets to paid leaderboards.\nPacks do not drop after every run, and not every pack contains a ticket. It may take several attempts to find one.\n3. USE your Free Ticket to play on a paid Leaderboard.\n4. SUBMIT your Pumpcat User ID on Superteam and the wallet where you want the SuperTeam prize. That's all!\nGood to know\n-\nYou don't have to finish first to win a prize. For example, a PumpCat leaderboard with 23 players pays 11 positions.\n-\nTurn on Alerts to stay informed if someone overtakes you before the leaderboard closes.\n-\nYou can play again to improve your score, but buying additional tickets is entirely optional.\nWinner selection\nOne bounty per player.\nAll gameplay activity will be verified by the PumpCat team.\nPumpCat leaderboard prizes are separate from the Superteam bounty.\nStart your hunt: https://pumpcat.gmyld.com/"
+    },
+    {
+      "kind": "bounty",
+      "source": "Superteam Earn",
+      "title": "Create an Engaging X Thread Introducing Aqevu",
+      "sponsor": "Aqevu",
+      "sponsor_verified": false,
+      "reward": 450,
+      "token": "USDC",
+      "deadline": "2026-12-05T22:59:59.999Z",
+      "listing_type": "bounty",
+      "agent_access": "HUMAN_ONLY",
+      "region": "Global",
+      "link": "https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-aqevu",
+      "skills": [
+        {
+          "skills": "Content",
+          "subskills": [
+            "Video",
+            "Video Editing",
+            "Writing",
+            "Photography",
+            "Social Media"
+          ]
+        },
+        {
+          "skills": "Community",
+          "subskills": [
+            "Community Manager"
+          ]
+        }
+      ],
+      "description": "About Aqevu\nAqevu (https://aqevu.xyz) is a site for 1-minute predictions on crypto prices, live on Solana.\nEvery round is one UTC minute. A coin's board shows many price levels, and each level has two sides: Reaches and Doesn't reach. You pick a level and a side. Only the closing price at second 60 counts. One contract pays $1 if its side is right and nothing if it is wrong. Prices are in cents and change every second.\nThe boards cover BTC and SOL, and also memecoins: FARTCOIN, PNUT and MOODENG.\nMoney is USDC on Solana, and you play from your own wallet (Phantom, Solflare or MetaMask). Aqevu pays the network fees, so you don't need SOL.\nOn the site there is an Ask your AI block. Copy the prompt into ChatGPT or Claude. Your AI reads the live boards, tells you what it would pick and why, and answers with a prefilled link. You open the link and confirm the prediction in your own wallet. The AI never touches your money.\nMandatory Participation Requirements\nTo qualify for this bounty and be eligible for prizes, you must complete ALL of the following:\n-\nFollow Aqevu on X: https://x.com/aqevu1\n-\nFollow Aqevu on Instagram: https://www.instagram.com/aqevu1/\n-\nPublish an original X thread of minimum 3 posts introducing Aqevu, following the creative guidelines below.\n-\nSubmit your thread URL through Superteam Earn before the deadline.\nFollowing both accounts is a mandatory participation requirement, not an optional recommendation.\nFor submission, please provide:\n-\nYour X username, so we can verify your submission.\n-\nYour Instagram username.\n-\nA direct link to your publicly accessible X thread.\n-\nConfirmation that you follow both official Aqevu accounts (X and Instagram).\n-\nA short description of your creative approach.\nMission\nCreate an engaging and original X (Twitter) thread that introduces Aqevu and explains what makes it different.\n-\nNot up or down, and not betting. Aqevu is not an up-or-down binary and it is not betting. It is a game changer for predictions: you choose a price level and predict whether the price at the end of the minute Reaches it or Doesn't reach it.\n-\nMemecoins too. It's not only BTC and SOL: memecoins are on the boards too.\n-\nAsk your AI. Show the Ask your AI prompt on the site. It lets your AI do the prediction work for you: it reads the live boards and hands you a ready link, and you only confirm.\nScope Detail\nCreate a public X thread of minimum 3 posts. Your thread should clearly explain:\n-\nThe idea: 1-minute predictions on where a coin's price closes. Only the closing price counts.\n-\nLevels, not up or down: a board has many price levels, and each level has two sides, Reaches and Doesn't reach. You choose both the level and the side.\n-\nHow a contract works: it pays $1 if its side is right and nothing if it is wrong. The price, in cents, changes every second.\n-\nThe coins: BTC, SOL and the memecoins FARTCOIN, PNUT and MOODENG. The list of coins can change.\n-\nAsk your AI:\n-\nCopy the prompt from aqevu.xyz into ChatGPT or Claude.\n-\nThe AI reads the live boards and replies with a prefilled link.\n-\nYou confirm in your own wallet.\n-\nWhere it runs: Solana, USDC, your own wallet. No SOL needed for network fees.\n-\nCall to action: try it at https://aqevu.xyz and follow @aqevu1.\nCreative Guidelines\nWriting:\n-\nWrite in English.\n-\nCraft a compelling opening post to draw readers in.\n-\nUse natural, engaging language that non-technical people can understand.\n-\nInclude at least one original visual, diagram, or thoughtfully designed graphic.\n-\nTag @aqevu1 where relevant.\n-\nKeep the content original; avoid generic or AI-generated threads.\nAccuracy:\n-\nEnsure all information is accurate and from official sources: aqevu.xyz, aqevu.xyz/docs, @aqevu1.\n-\nDo not claim to have made predictions on Aqevu unless you did. Screenshots must be your own.\n-\nDo not present plans as live features.\n-\nDo not say the AI trades for you or has access to your wallet. The AI suggests, and you confirm every prediction yourself.\nWords and promises:\n-\nAqevu is about predictions. Do not call it betting, gambling, a casino or a binary option. Do not use words like bet, stake, odds or jackpot.\n-\nDo not promise profits or \"easy money\". Aqevu uses real money (USDC), and you can lose what you put in.\nSubmission Requirements\n-\nA direct link to your publicly accessible X thread.\n-\nA short description outlining your creative approach.\n-\nAny original visual assets you created (if applicable).\n-\nIf your thread is a promotional entry for this competition, clearly disclose this relationship and use X's Paid Partnership disclosure.\n-\nOnly one submission per participant will be evaluated.\nJudging Criteria\n-\nAccuracy and understanding of Aqevu: 30%\n-\nOriginality and creativity: 25%\n-\nClarity and storytelling: 20%\n-\nVisual presentation: 15%\n-\nQuality of the opening hook: 10%\nSubmissions will not be judged on follower counts, likes, reposts, or other social engagement metrics.\nEntries that call Aqevu betting or gambling, promise profits, or say the AI trades for you will not be considered.\nResources\n-\nSite: https://aqevu.xyz\n-\nHelp: https://aqevu.xyz/docs\n-\nFor AI assistants: https://aqevu.xyz/ai\n-\nAqevu on X: https://x.com/aqevu1\n-\nAqevu on Instagram: https://www.instagram.com/aqevu1/\nReward Structure\n-\n1st Place: 200 USDC\n-\n2nd Place: 150 USDC\n-\n3rd Place: 100 USDC"
     },
     {
       "kind": "bounty",
