@@ -1,5 +1,5 @@
 {
-  "found_at": "2026-12-02T01:32:39+00:00",
+  "found_at": "2026-12-03T06:31:35+00:00",
   "verified": [],
   "unverified": [
     {
@@ -9,18 +9,6 @@
       "snippet": "BCH Bounty Board logo. BCH Bounty Board. Post a creator bounty, pick winners, and pay all of them in one Bitcoin Cash transaction signed once from your wallet.",
       "link": "https://dorahacks.io/hackathon/bchblaze2026",
       "query": "site:dorahacks.io/hackathon bounty",
-      "read_error": "RPCError: Gemini API still busy (503) after 3 retries",
-      "deadline_text": null,
-      "deadline": null,
-      "why_unverified": "the browser couldn't read the page"
-    },
-    {
-      "kind": "lead",
-      "source": "ethereum.org",
-      "title": "Bug Bounty Program",
-      "snippet": "Open for submissions. Earn up to 1,000,000 USD and a place on the leaderboard by finding protocol, client and language compiler bugs affecting the Ethereum ...",
-      "link": "https://ethereum.org/bug-bounty/",
-      "query": "web3 content bounty open submissions",
       "read_error": "RPCError: Gemini API still busy (503) after 3 retries",
       "deadline_text": null,
       "deadline": null,
@@ -40,25 +28,15 @@
     },
     {
       "kind": "lead",
-      "source": "support.wisepops.com",
-      "title": "Vulnerability Reports & Bug Bounty Program",
-      "snippet": "We currently pay rewards for P1, P2 & P3 vulnerabilities. Do not send reports for P4 or P5 vulnerabilities, we don't reward them. We won't open attachments in ...",
-      "link": "https://support.wisepops.com/en/articles/9898264-vulnerability-reports-bug-bounty-program",
+      "source": "bugcrowd.com",
+      "title": "Bug Bounty: Binance",
+      "snippet": "Bugcrowd's bug bounty and vulnerability disclosure platform connects the global security researcher community with your business.",
+      "link": "https://bugcrowd.com/engagements/binance",
       "query": "web3 content bounty open submissions",
-      "extracted": {
-        "title": "Vulnerability Reports & Bug Bounty Program",
-        "sponsor": "Wisepops",
-        "reward": "P1: $1,000 - $2,000, P2: $500 - $1,000, P3: $100 - $500",
-        "deadline": null,
-        "region": null,
-        "task": "If you think you may have found a security vulnerability, please get in touch with us at security@wisepops.com."
-      },
-      "sponsor": "Wisepops",
-      "reward": "P1: $1,000 - $2,000, P2: $500 - $1,000, P3: $100 - $500",
-      "task": "If you think you may have found a security vulnerability, please get in touch with us at security@wisepops.com.",
+      "read_error": "RPCError: Gemini API still busy (503) after 3 retries",
       "deadline_text": null,
       "deadline": null,
-      "why_unverified": "no deadline found on the page"
+      "why_unverified": "the browser couldn't read the page"
     }
   ]
 }
