@@ -1,19 +1,29 @@
 {
-  "found_at": "2026-12-03T06:31:35+00:00",
-  "verified": [],
-  "unverified": [
+  "found_at": "2026-12-04T14:28:50+00:00",
+  "verified": [
     {
       "kind": "lead",
       "source": "dorahacks.io",
-      "title": "BCH BLAZE 2026 | Hackathon",
-      "snippet": "BCH Bounty Board logo. BCH Bounty Board. Post a creator bounty, pick winners, and pay all of them in one Bitcoin Cash transaction signed once from your wallet.",
-      "link": "https://dorahacks.io/hackathon/bchblaze2026",
+      "title": "Terminal 3 Build+Scale Agent Micro Grant",
+      "snippet": "This grant program is for people who are looking to build real products and ideally to scale it into a company. Bounty hunters and anyone who just spams ...",
+      "link": "https://dorahacks.io/hackathon/t3-build-scale-grant",
       "query": "site:dorahacks.io/hackathon bounty",
-      "read_error": "RPCError: Gemini API still busy (503) after 3 retries",
-      "deadline_text": null,
-      "deadline": null,
-      "why_unverified": "the browser couldn't read the page"
-    },
+      "extracted": {
+        "title": "Terminal 3 Build+Scale Agent Micro Grant",
+        "sponsor": "Terminal 3",
+        "reward": "1,800 USD",
+        "deadline": "2026/12/24 15:59",
+        "region": "Virtual",
+        "task": null
+      },
+      "sponsor": "Terminal 3",
+      "reward": "1,800 USD",
+      "region": "Virtual",
+      "deadline_text": "2026/12/24 15:59",
+      "deadline": "2026-12-24"
+    }
+  ],
+  "unverified": [
     {
       "kind": "lead",
       "source": "opensourcecommittee.docs.intersectmbo.org",

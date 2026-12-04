@@ -1,4 +1,4 @@
-# 🦥 Sloth Scout brief: Thursday, December 3, 2026
+# 🦥 Sloth Scout brief: Friday, December 4, 2026
 
 > ⚠️ Skipped this run: ElevenLabs audio. See Sources at the bottom.
 
@@ -32,22 +32,21 @@ From earlier briefs, still accepting entries:
 - Poor fits (score under 5): 18.
 - New good fits closing in under 3 days, left out: Create an Engaging X Thread Introducing Aqevu (2026-12-05).
 - Not open to your region (Ukraine), so not ranked: 1.
-- Couldn't rank 1 (will retry next run): ML Empowerment Build Challenge 4.0 (250K IN PRIZES!).
+- Couldn't rank 4 (will retry next run): Build with AI - PICO Space Program; FRONTIER//26; AGENTRA 2K26; Terminal 3 Build+Scale Agent Micro Grant.
 
 ## Unverified leads
 
 Found by search but missing a reward or deadline, so not ranked. Check these by hand.
 
-- [BCH BLAZE 2026 | Hackathon](https://dorahacks.io/hackathon/bchblaze2026) (dorahacks.io): the browser couldn't read the page
 - [Bug Bounty Program v2.0](https://opensourcecommittee.docs.intersectmbo.org/about/paid-open-source-model-posm/bug-bounty-program) (opensourcecommittee.docs.intersectmbo.org): the browser couldn't read the page
 - [Bug Bounty: Binance](https://bugcrowd.com/engagements/binance) (bugcrowd.com): the browser couldn't read the page
 
 ## Sources
 
-- ✅ **Superteam Earn:** 9 open bounties (17.3s)
-- ✅ **Devpost:** 24 open online Blockchain or AI/ML hackathons (0.4s)
-- ✅ **SerpApi search:** 3 new listing links from 4 searches (3.6s)
-- ✅ **Browserbase reading:** 3 pages read, 0 with reward and deadline (472.1s)
+- ✅ **Superteam Earn:** 9 open bounties (16.7s)
+- ✅ **Devpost:** 26 open online Blockchain or AI/ML hackathons (0.4s)
+- ✅ **SerpApi search:** 3 new listing links from 4 searches (4.9s)
+- ✅ **Browserbase reading:** 3 pages read, 1 with reward and deadline (440.0s)
 - ⚠️ **ElevenLabs audio: skipped.** The ElevenLabs monthly quota has run out.
 - ✅ **Memory:** MongoDB Atlas
 
