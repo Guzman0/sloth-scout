@@ -1,4 +1,4 @@
-# 🦥 Sloth Scout brief: Saturday, December 5, 2026
+# 🦥 Sloth Scout brief: Sunday, December 6, 2026
 
 > ⚠️ Skipped this run: ElevenLabs audio. See Sources at the bottom.
 
@@ -29,25 +29,25 @@ From earlier briefs, still accepting entries:
 
 ## Notes
 
-- Poor fits (score under 5): 17.
-- New good fits closing in under 3 days, left out: Create an Engaging X Thread Introducing Aqevu (2026-12-05).
+- Poor fits (score under 5): 19.
 - Not open to your region (Ukraine), so not ranked: 1.
-- Couldn't rank 2 (will retry next run): FRONTIER//26; AGENTRA 2K26.
+- Couldn't rank 2 (will retry next run): BUILD 4 ALL; AGENTRA 2K26.
 
 ## Unverified leads
 
 Found by search but missing a reward or deadline, so not ranked. Check these by hand.
 
-- [Free Web3 Wallet, Token & Smart Contract Scam Checker](https://nobait.org/services/web3/approvals) (nobait.org): the browser couldn't read the page
-- [Web3 Ambassador & Ecosystem Programs - HireInCrypto](https://hireincrypto.com/ambassadors) (hireincrypto.com): no reward or deadline found on the page
-- [I measured the Web3 bounty market for a week. One $500 ...](https://dev.to/csvtriage/i-measured-the-web3-bounty-market-for-a-week-one-500-prize-had-559-submissions-4kib) (dev.to): the browser couldn't read the page
+- [Best Web3 Bug Bounties for 2027: Programs and Payouts ...](https://sherlock.xyz/post/best-web3-bug-bounties-in-2026-the-highest-paying-programs-on-every-platform) (sherlock.xyz): the browser couldn't read the page
+- [List of Bug Bounty Competitions companies in Web3 (2026)](https://thegrid.id/discovery/productType/bug-bounty-competitions) (thegrid.id): no reward or deadline found on the page
+- [Bug Bounty Program](https://ethereum.org/bug-bounty/) (ethereum.org): no deadline found on the page
+- [CoW Protocol Bug Bounty](https://immunefi.com/bug-bounty/cowprotocol/information/) (immunefi.com): the browser couldn't read the page
 
 ## Sources
 
-- ✅ **Superteam Earn:** 8 open bounties (15.0s)
-- ✅ **Devpost:** 24 open online Blockchain or AI/ML hackathons (0.4s)
-- ✅ **SerpApi search:** 3 new listing links from 4 searches (7.2s)
-- ✅ **Browserbase reading:** 3 pages read, 0 with reward and deadline (614.0s)
+- ✅ **Superteam Earn:** 7 open bounties (13.0s)
+- ✅ **Devpost:** 26 open online Blockchain or AI/ML hackathons (0.3s)
+- ✅ **SerpApi search:** 4 new listing links from 4 searches (5.3s)
+- ✅ **Browserbase reading:** 4 pages read, 0 with reward and deadline (770.5s)
 - ⚠️ **ElevenLabs audio: skipped.** The ElevenLabs monthly quota has run out.
 - ✅ **Memory:** MongoDB Atlas
 
