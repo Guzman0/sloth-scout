@@ -1,5 +1,5 @@
 {
-  "found_at": "2026-12-07T18:43:50+00:00",
+  "found_at": "2026-12-08T17:50:00+00:00",
   "verified": [],
   "unverified": [
     {
@@ -17,14 +17,21 @@
     {
       "kind": "lead",
       "source": "bugcrowd.com",
-      "title": "Bug Bounty: Binance",
+      "title": "Bug Bounty: Binance - Bugcrowd",
       "snippet": "Bugcrowd's bug bounty and vulnerability disclosure platform connects the global security researcher community with your business.",
       "link": "https://bugcrowd.com/engagements/binance",
       "query": "web3 content bounty open submissions",
-      "read_error": "RPCError: Gemini API still busy (503) after 3 retries",
+      "extracted": {
+        "title": "Bug Bounty: Binance - Bugcrowd",
+        "sponsor": null,
+        "reward": null,
+        "deadline": null,
+        "region": null,
+        "task": null
+      },
       "deadline_text": null,
       "deadline": null,
-      "why_unverified": "the browser couldn't read the page"
+      "why_unverified": "no reward or deadline found on the page"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T18:44:02+00:00",
+  "fetched_at": "2026-12-08T17:50:14+00:00",
   "source": "https://devpost.com/api/hackathons",
   "hackathons": [
     {
@@ -16,7 +16,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 5,
+      "registrations": 16,
       "link": "https://codeathon-27.devpost.com/"
     },
     {
@@ -33,42 +33,8 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 8394,
+      "registrations": 8701,
       "link": "https://codegeist2026.devpost.com/"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "QNX Global Hackathon",
-      "sponsor": "QNX",
-      "prize_total": "$50,000",
-      "deadline": "2026-12-15",
-      "dates": "Nov 02 - Dec 15, 2026",
-      "themes": [
-        "IoT",
-        "Machine Learning/AI",
-        "Open Ended"
-      ],
-      "online": true,
-      "registrations": 4068,
-      "link": "https://qnx.devpost.com/"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "Deck the Pixels",
-      "sponsor": "Google",
-      "prize_total": "$25,000",
-      "deadline": "2026-12-07",
-      "dates": "Nov 10 - Dec 07, 2026",
-      "themes": [
-        "Design",
-        "Machine Learning/AI",
-        "Low/No Code"
-      ],
-      "online": true,
-      "registrations": 3866,
-      "link": "https://deckthepixels.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -84,8 +50,25 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 4189,
+      "registrations": 4624,
       "link": "https://cognizant-agenticweb.devpost.com/"
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "QNX Global Hackathon",
+      "sponsor": "QNX",
+      "prize_total": "$50,000",
+      "deadline": "2026-12-15",
+      "dates": "Nov 02 - Dec 15, 2026",
+      "themes": [
+        "IoT",
+        "Machine Learning/AI",
+        "Open Ended"
+      ],
+      "online": true,
+      "registrations": 4191,
+      "link": "https://qnx.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -101,7 +84,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 2468,
+      "registrations": 2591,
       "link": "https://cloud9.devpost.com/"
     },
     {
@@ -118,8 +101,25 @@
         "Voice skills"
       ],
       "online": true,
-      "registrations": 2117,
+      "registrations": 2423,
       "link": "https://twilio.devpost.com/"
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "UGREEN Hackathon 2026 on AI NAS",
+      "sponsor": "UGREEN",
+      "prize_total": "$46,000",
+      "deadline": "2026-12-16",
+      "dates": "Oct 22 - Dec 16, 2026",
+      "themes": [
+        "Lifehacks",
+        "Machine Learning/AI",
+        "Productivity"
+      ],
+      "online": true,
+      "registrations": 2797,
+      "link": "https://ugreenhackathon.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -135,7 +135,7 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 1971,
+      "registrations": 2023,
       "link": "https://arbiter-hacks-v1.devpost.com/"
     },
     {
@@ -152,25 +152,8 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 1515,
+      "registrations": 1635,
       "link": "https://relate.devpost.com/"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "Learn AR with SPECS",
-      "sponsor": "Devpost",
-      "prize_total": "$2,500",
-      "deadline": "2026-12-07",
-      "dates": "Nov 10 - Dec 07, 2026",
-      "themes": [
-        "AR/VR",
-        "Design",
-        "Machine Learning/AI"
-      ],
-      "online": true,
-      "registrations": 927,
-      "link": "https://learn-specs.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -186,7 +169,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 793,
+      "registrations": 829,
       "link": "https://pico-space-program.devpost.com/"
     },
     {
@@ -203,25 +186,8 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 1254,
+      "registrations": 1276,
       "link": "https://slayy-hacks.devpost.com/"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "AWS MSP AI Hackathon",
-      "sponsor": "AWS",
-      "prize_total": "$64,000",
-      "deadline": "2026-12-11",
-      "dates": "Nov 02 - Dec 11, 2026",
-      "themes": [
-        "Machine Learning/AI",
-        "Productivity",
-        "Web"
-      ],
-      "online": true,
-      "registrations": 751,
-      "link": "https://aws-agentic-msp.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -237,8 +203,25 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 1213,
+      "registrations": 1249,
       "link": "https://genhacks-open.devpost.com/"
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "AWS MSP AI Hackathon",
+      "sponsor": "AWS",
+      "prize_total": "$64,000",
+      "deadline": "2026-12-11",
+      "dates": "Nov 02 - Dec 11, 2026",
+      "themes": [
+        "Machine Learning/AI",
+        "Productivity",
+        "Web"
+      ],
+      "online": true,
+      "registrations": 765,
+      "link": "https://aws-agentic-msp.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -254,7 +237,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1133,
+      "registrations": 1142,
       "link": "https://code-for-humanity.devpost.com/"
     },
     {
@@ -271,7 +254,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1034,
+      "registrations": 1056,
       "link": "https://build-your-first-ai-app.devpost.com/"
     },
     {
@@ -288,7 +271,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 762,
+      "registrations": 784,
       "link": "https://ai-agents-founders-hetic-26.devpost.com/"
     },
     {
@@ -305,7 +288,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 598,
+      "registrations": 650,
       "link": "https://zyrelyx-global-ai-hackathon.devpost.com/"
     },
     {
@@ -322,7 +305,7 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 542,
+      "registrations": 585,
       "link": "https://ai-openbuild.devpost.com/"
     },
     {
@@ -339,7 +322,7 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 504,
+      "registrations": 512,
       "link": "https://syntax-summit.devpost.com/"
     },
     {
@@ -356,7 +339,7 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 493,
+      "registrations": 510,
       "link": "https://ml-build-challenge-4.devpost.com/"
     },
     {
@@ -373,7 +356,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 291,
+      "registrations": 310,
       "link": "https://build4all.devpost.com/"
     },
     {
@@ -390,8 +373,25 @@
         "Low/No Code"
       ],
       "online": true,
-      "registrations": 262,
+      "registrations": 278,
       "link": "https://frontier26.devpost.com/"
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "HackTheFashion Global'26",
+      "sponsor": "AI SKILLS LAB KIET",
+      "prize_total": "$5,000",
+      "deadline": "2026-12-31",
+      "dates": "Dec 08 - 31, 2026",
+      "themes": [
+        "AR/VR",
+        "Beginner Friendly",
+        "Machine Learning/AI"
+      ],
+      "online": true,
+      "registrations": 184,
+      "link": "https://hackthefashion-global-26.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -406,7 +406,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 104,
+      "registrations": 113,
       "link": "https://hackstead.devpost.com/"
     },
     {
@@ -423,23 +423,8 @@
         "Web"
       ],
       "online": true,
-      "registrations": 67,
+      "registrations": 73,
       "link": "https://hackrise-26.devpost.com/"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "Artificiathon 2026",
-      "sponsor": "Monta Vista ",
-      "prize_total": "$0",
-      "deadline": "2026-12-08",
-      "dates": "Nov 29 - Dec 08, 2026",
-      "themes": [
-        "Machine Learning/AI"
-      ],
-      "online": true,
-      "registrations": 26,
-      "link": "https://artificiathon-2026.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -455,8 +440,23 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 24,
+      "registrations": 28,
       "link": "https://agentra-2k26.devpost.com/"
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "CSAI RESEARCH | WINTER 26",
+      "sponsor": "Cal Poly San Luis Obispo",
+      "prize_total": "$1,000",
+      "deadline": "2026-12-31",
+      "dates": "Dec 08 - 31, 2026",
+      "themes": [
+        "Machine Learning/AI"
+      ],
+      "online": true,
+      "registrations": 4,
+      "link": "https://csai-research-winter-26.devpost.com/"
     }
   ]
 }
