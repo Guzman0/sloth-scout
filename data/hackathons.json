@@ -1,24 +1,7 @@
 {
-  "fetched_at": "2026-12-09T20:10:04+00:00",
+  "fetched_at": "2026-12-10T22:07:07+00:00",
   "source": "https://devpost.com/api/hackathons",
   "hackathons": [
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "Codeathon '27",
-      "sponsor": "SECE",
-      "prize_total": "₹35,000",
-      "deadline": "2027-01-06",
-      "dates": "Dec 07, 2026 - Jan 06, 2027",
-      "themes": [
-        "Blockchain",
-        "Cybersecurity",
-        "Machine Learning/AI"
-      ],
-      "online": true,
-      "registrations": 31,
-      "link": "https://codeathon-27.devpost.com/"
-    },
     {
       "kind": "hackathon",
       "source": "Devpost",
@@ -33,7 +16,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 9092,
+      "registrations": 9375,
       "link": "https://codegeist2026.devpost.com/"
     },
     {
@@ -50,7 +33,7 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 4927,
+      "registrations": 5152,
       "link": "https://cognizant-agenticweb.devpost.com/"
     },
     {
@@ -67,7 +50,7 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 4369,
+      "registrations": 4502,
       "link": "https://qnx.devpost.com/"
     },
     {
@@ -84,7 +67,7 @@
         "Voice skills"
       ],
       "online": true,
-      "registrations": 2801,
+      "registrations": 3065,
       "link": "https://twilio.devpost.com/"
     },
     {
@@ -101,7 +84,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 2749,
+      "registrations": 2873,
       "link": "https://cloud9.devpost.com/"
     },
     {
@@ -118,7 +101,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 2822,
+      "registrations": 2853,
       "link": "https://ugreenhackathon.devpost.com/"
     },
     {
@@ -135,7 +118,7 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 2090,
+      "registrations": 2155,
       "link": "https://arbiter-hacks-v1.devpost.com/"
     },
     {
@@ -152,7 +135,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 1739,
+      "registrations": 1848,
       "link": "https://relate.devpost.com/"
     },
     {
@@ -169,7 +152,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 883,
+      "registrations": 932,
       "link": "https://pico-space-program.devpost.com/"
     },
     {
@@ -186,7 +169,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 1302,
+      "registrations": 1342,
       "link": "https://genhacks-open.devpost.com/"
     },
     {
@@ -203,7 +186,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 1300,
+      "registrations": 1331,
       "link": "https://slayy-hacks.devpost.com/"
     },
     {
@@ -220,7 +203,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 783,
+      "registrations": 808,
       "link": "https://aws-agentic-msp.devpost.com/"
     },
     {
@@ -237,25 +220,8 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1149,
+      "registrations": 1155,
       "link": "https://code-for-humanity.devpost.com/"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "Build Your First AI App",
-      "sponsor": "Yasir Insights",
-      "prize_total": "$0",
-      "deadline": "2026-12-09",
-      "dates": "Oct 27 - Dec 09, 2026",
-      "themes": [
-        "Education",
-        "Machine Learning/AI",
-        "Web"
-      ],
-      "online": true,
-      "registrations": 1083,
-      "link": "https://build-your-first-ai-app.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -271,7 +237,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 813,
+      "registrations": 825,
       "link": "https://ai-agents-founders-hetic-26.devpost.com/"
     },
     {
@@ -288,7 +254,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 690,
+      "registrations": 737,
       "link": "https://zyrelyx-global-ai-hackathon.devpost.com/"
     },
     {
@@ -305,7 +271,7 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 639,
+      "registrations": 693,
       "link": "https://ai-openbuild.devpost.com/"
     },
     {
@@ -322,7 +288,7 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 534,
+      "registrations": 551,
       "link": "https://ml-build-challenge-4.devpost.com/"
     },
     {
@@ -339,7 +305,7 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 515,
+      "registrations": 519,
       "link": "https://syntax-summit.devpost.com/"
     },
     {
@@ -356,7 +322,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 323,
+      "registrations": 337,
       "link": "https://build4all.devpost.com/"
     },
     {
@@ -373,7 +339,7 @@
         "Low/No Code"
       ],
       "online": true,
-      "registrations": 290,
+      "registrations": 306,
       "link": "https://frontier26.devpost.com/"
     },
     {
@@ -390,7 +356,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 224,
+      "registrations": 259,
       "link": "https://hackthefashion-global-26.devpost.com/"
     },
     {
@@ -406,25 +372,8 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 129,
+      "registrations": 152,
       "link": "https://hackstead.devpost.com/"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "HACKRISE'26 ",
-      "sponsor": "Mulearn MBCCET ",
-      "prize_total": "₹1,000",
-      "deadline": "2027-01-31",
-      "dates": "Nov 29, 2026 - Jan 31, 2027",
-      "themes": [
-        "DevOps",
-        "Machine Learning/AI",
-        "Web"
-      ],
-      "online": true,
-      "registrations": 78,
-      "link": "https://hackrise-26.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -440,8 +389,25 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 55,
+      "registrations": 104,
       "link": "https://constructed-2026.devpost.com/"
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "HACKRISE'26 ",
+      "sponsor": "Mulearn MBCCET ",
+      "prize_total": "₹1,000",
+      "deadline": "2027-01-31",
+      "dates": "Nov 29, 2026 - Jan 31, 2027",
+      "themes": [
+        "DevOps",
+        "Machine Learning/AI",
+        "Web"
+      ],
+      "online": true,
+      "registrations": 83,
+      "link": "https://hackrise-26.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -457,8 +423,25 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 36,
+      "registrations": 38,
       "link": "https://agentra-2k26.devpost.com/"
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "AI in Finance: Investing & Financial Decisions",
+      "sponsor": "Open Health AI Collective",
+      "prize_total": "$0",
+      "deadline": "2027-01-10",
+      "dates": "Dec 10, 2026 - Jan 10, 2027",
+      "themes": [
+        "Beginner Friendly",
+        "Fintech",
+        "Machine Learning/AI"
+      ],
+      "online": true,
+      "registrations": 12,
+      "link": "https://ai-in-finance-investing.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -472,7 +455,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 7,
+      "registrations": 11,
       "link": "https://csai-research-winter-26.devpost.com/"
     }
   ]

@@ -1,48 +1,5 @@
 {
-  "found_at": "2026-12-09T20:09:50+00:00",
-  "verified": [
-    {
-      "kind": "lead",
-      "source": "kannaudits.com",
-      "title": "$1 MILLION IN AUDIT GRANTS FOR WEB3 BUILDERS",
-      "snippet": "The Kann Audits $1000000 audit grant program subsidizes smart contract security assessments for Web3 builders. Batch 1 is closed; Batch 2 is coming soon.",
-      "link": "https://kannaudits.com/audit-grants",
-      "query": "web3 content bounty open submissions",
-      "extracted": {
-        "title": "$1 MILLION IN AUDIT GRANTS FOR WEB3 BUILDERS",
-        "sponsor": "Kann Audits",
-        "reward": "$1,000,000",
-        "deadline": "Batch 1 applications closed on 15 November 2026. Batch 2 is coming soon.",
-        "region": "ANYONE BUILDING IN CRYPTO",
-        "task": "Kann Audits subsidizes smart contract security assessments for builders."
-      },
-      "sponsor": "Kann Audits",
-      "reward": "$1,000,000",
-      "region": "ANYONE BUILDING IN CRYPTO",
-      "task": "Kann Audits subsidizes smart contract security assessments for builders.",
-      "deadline_text": "Batch 1 applications closed on 15 November 2026. Batch 2 is coming soon.",
-      "deadline": null
-    }
-  ],
-  "unverified": [
-    {
-      "kind": "lead",
-      "source": "dapp.ing",
-      "title": "Web3 bug bounty: what a critical pays, how scope works",
-      "snippet": "Immunefi's median critical payout is $20000. Six of ten large Web3 bug bounties pay 10% of funds at risk, up to the cap. Read the scope and terms first.",
-      "link": "https://dapp.ing/blogs/web3-bug-bounty-payouts-and-scope",
-      "query": "web3 content bounty open submissions",
-      "extracted": {
-        "title": null,
-        "sponsor": null,
-        "reward": null,
-        "deadline": null,
-        "region": null,
-        "task": null
-      },
-      "deadline_text": null,
-      "deadline": null,
-      "why_unverified": "no reward or deadline found on the page"
-    }
-  ]
+  "found_at": "2026-12-10T22:06:51+00:00",
+  "verified": [],
+  "unverified": []
 }

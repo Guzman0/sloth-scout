@@ -1,5 +1,5 @@
 {
-  "ranked_at": "2026-12-09T20:15:15+00:00",
+  "ranked_at": "2026-12-10T22:09:27+00:00",
   "model": "models/gemma-4-31b-it",
   "fingerprint": "83a608da9e68c635",
   "ranked": [
@@ -117,6 +117,76 @@
     {
       "kind": "bounty",
       "source": "Superteam Earn",
+      "title": "Create & Earn with Transit: Share Your Trading Experience",
+      "sponsor": "Transit Finance",
+      "sponsor_verified": false,
+      "reward": 1000,
+      "token": "USDC",
+      "deadline": "2026-12-28T15:59:59.000Z",
+      "listing_type": "bounty",
+      "agent_access": "HUMAN_ONLY",
+      "region": "Global",
+      "link": "https://superteam.fun/earn/listing/create-and-earn-with-transit-share-your-trading-experience",
+      "skills": [
+        {
+          "skills": "Content",
+          "subskills": [
+            "Writing"
+          ]
+        }
+      ],
+      "description": "About Transit\nTransit is a multichain trading aggregator supporting swaps and cross-chain transfers across 31 major blockchains, including Bitcoin, Ethereum, BNB Chain, and Solana.\nTransit’s base aggregation trading fee is just 0.3%, offering users a low-fee multichain trading experience.\nIts core features include:\n-\nSwap: Exchange tokens on the same blockchain.\n-\nBridge: Transfer and swap assets across supported blockchains, including through the candlestick chart trading interface.\n-\nLimit Orders: Set a target price and place an order on supported networks, including Ethereum, Solana, BNB Chain (BSC), Polygon, Robinhood Chain, Arbitrum, and Base.\n-\nPerpetuals: Access perpetual trading and its trading tools.\n-\nBuy Crypto with Fiat: Purchase crypto using fiat through available services.\n-\nMarket: Explore token prices, charts, and trading data.\nAbout the Bounty\nExplore and introduce Transit in your own style, showing how its features can be used in real trading situations.\nPublish an original X post, thread, or a video on X, YouTube, or TikTok for a chance to share a 1,000 USDC prize pool, with 30 winners selected.\nWhat to Create\nBriefly introduce Transit and its main features, then explore an angle that interests you or that you know well.\nEvery entry must cover these two points:\n-\nLow Fees: Clearly explain that Transit’s base aggregation trading fee is just 0.3%, highlighting its low-fee multichain trading experience.\n-\nMultichain Support: Introduce Transit’s support for swaps and cross-chain transfers across major blockchains, helping readers understand its multichain trading capabilities.\nBeyond these required points, you are free to choose a feature, blockchain, or use case. For example:\n-\nDemonstrate a swap or cross-chain transaction and explain the steps.\n-\nShow how to place a limit order and explain when it can be useful.\n-\nExplore the features Transit supports on a blockchain you know well.\n-\nExplain how to use perpetuals, fiat purchases, market data, or other features.\nYour entry must include Solana-related content. You may also cover other supported blockchains.\nYou do not need to cover every feature. Prioritize explaining what your selected features do, when they are useful, and how to use them. Screenshots, written walkthroughs, and video demonstrations are welcome.\nHow to Participate\n-\nFollow @TransitFinance on X. For entries published on X, tag @TransitFinance in your entry.\n-\nPublish your original content during the campaign. Accepted formats include regular X posts, long-form X posts, threads, and videos. Videos may be published on X, YouTube, or TikTok.\n-\nSubmit the public link to your post, thread, or video through Superteam Earn before the deadline.\n-\nFor non-English entries, provide an English translation or transcript through the separate submission field. The translation does not need to be published alongside your original content.\nJudging Criteria\n-\nTeam Evaluation — 50%: Accuracy, clarity, practical usefulness, originality, and presentation quality.\n-\nViews & Engagement — 50%: A combined assessment of views and verifiable engagement on the platform where your entry is published, including likes, reposts or shares, replies or comments, and bookmarks or saves where available, with an emphasis on genuine interactions.\nCampaign Rules\nAll entries must be original. Plagiarism, disparagement, false or misleading claims, and manipulated views or engagement are strictly prohibited and will result in disqualification.\nRewards\nA total prize pool of 1,000 USDC will be awarded to 30 creators based on their final rankings:\nResources\n-\nTransit Website\n-\nTransit Trading App\n-\nOfficial Tutorial Center\n-\nTrading Fees & Discounts\n-\nTransit on X\nUse the official tutorials to understand Transit’s features and workflows. You may reference them, but explain things in your own words rather than copying the documentation.",
+      "fit_score": 10,
+      "reason": "This is a perfect match for your Solana expertise and your strength in creating X threads and visual content.",
+      "effort": "medium",
+      "scam_risk": "medium",
+      "scam_reason": "The sponsor is not verified by Superteam."
+    },
+    {
+      "kind": "bounty",
+      "source": "Superteam Earn",
+      "title": "Superteam UK Internships with Startups",
+      "sponsor": "Superteam UK",
+      "sponsor_verified": true,
+      "reward": 1000,
+      "token": "USDG",
+      "deadline": "2027-02-13T23:59:59.000Z",
+      "listing_type": "bounty",
+      "agent_access": "HUMAN_ONLY",
+      "region": "United Kingdom",
+      "link": "https://superteam.fun/earn/listing/superteam-uk-internships-with-startups",
+      "skills": [
+        {
+          "skills": "Other",
+          "subskills": [
+            "Operations"
+          ]
+        },
+        {
+          "skills": "Content",
+          "subskills": [
+            "Social Media"
+          ]
+        },
+        {
+          "skills": "Frontend",
+          "subskills": []
+        },
+        {
+          "skills": "Backend",
+          "subskills": []
+        }
+      ],
+      "description": "Superteam UK has re-launched its matchmaking between early stage talent (developers, creators and operators) and startups.\nInterns are expected to complete a minimum of 10 hours of work. Most placements are unpaid, but successful interns can apply to this bounty for financial compensation.\nTo participate as an intern:\n-\nEmail uk@superteam.fun with the subject line “Internship Enquiry”. Include a one-paragraph overview of your skillset and experience, availability (e.g. hours per week), location and one social media profile (LinkedIn preferred, X more appropriate if your core skill is consumer facing social media management)\n-\nWork with our AI matchmaker, Dandy, to be introduced to startups via email\nSubmission:\nOnce at least ten hours of work has been completed, write a one-page report covering who you worked for (company and contact information), the work you completed and a short testimonial or feedback from the startup. Send us the link to the document, ensuring that it’s publicly accessible.\nSmall Print:\nPlease note that Superteam UK does not quality audit the startups. It is up to you to ask the necessary questions via email or over a call to determine if the startup is worth your time and appropriate for what you are hoping to achieve.\nYour profile, including location, and your one page report and testimonial will be verified with the relevant startup. You can’t be an intern to your own startup. Anybody breaking these rules will be disqualified from this and all future bounties.\nFor any questions, email uk@superteam.fun",
+      "fit_score": 9,
+      "reason": "Perfect match for your location, reward preference, and your strengths in content creation and reporting.",
+      "effort": "high",
+      "scam_risk": "low",
+      "scam_reason": "The sponsor is verified by Superteam."
+    },
+    {
+      "kind": "bounty",
+      "source": "Superteam Earn",
       "title": "Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards",
       "sponsor": "OOBE Protocol",
       "sponsor_verified": false,
@@ -169,7 +239,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 813,
+      "registrations": 825,
       "link": "https://ai-agents-founders-hetic-26.devpost.com/",
       "fit_score": 7,
       "reason": "The Low/No Code theme aligns with your skill set, and your product analysis strengths are a great fit for a founders' challenge.",
@@ -189,7 +259,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 7,
+      "registrations": 11,
       "link": "https://csai-research-winter-26.devpost.com/",
       "fit_score": 7,
       "reason": "The research focus aligns well with your strengths in analysis and reporting, and it is open globally.",
@@ -211,7 +281,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 1300,
+      "registrations": 1331,
       "link": "https://slayy-hacks.devpost.com/",
       "fit_score": 6,
       "reason": "The 'Open Ended' and 'Beginner Friendly' themes allow you to apply your research and UX skills, though hackathons typically favor developers.",
@@ -233,7 +303,7 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 4927,
+      "registrations": 5152,
       "link": "https://cognizant-agenticweb.devpost.com/",
       "fit_score": 5,
       "reason": "The 'Agentic Web' theme likely requires technical development you avoid, though your research and UX skills could support a project.",
@@ -255,7 +325,7 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 2090,
+      "registrations": 2155,
       "link": "https://arbiter-hacks-v1.devpost.com/",
       "fit_score": 5,
       "reason": "The 'Open Ended' and 'Beginner Friendly' themes may allow for your UX and research skills, but most hackathons require a technical prototype you aren't comfortable building.",
@@ -277,7 +347,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 883,
+      "registrations": 932,
       "link": "https://pico-space-program.devpost.com/",
       "fit_score": 4,
       "reason": "This is a 'Build' hackathon focused on AI and VR, which primarily requires the technical development skills you've listed as 'Not for me'.",
@@ -299,7 +369,7 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 639,
+      "registrations": 693,
       "link": "https://ai-openbuild.devpost.com/",
       "fit_score": 4,
       "reason": "This is a 'Build' hackathon which typically requires coding skills you've listed as 'Not for me', though the open-ended theme might allow for some research or UX work.",
@@ -321,7 +391,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 224,
+      "registrations": 259,
       "link": "https://hackthefashion-global-26.devpost.com/",
       "fit_score": 4,
       "reason": "You are a researcher and content creator, but hackathons typically require technical builds which fall under your 'not for me' skills.",
@@ -342,7 +412,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 129,
+      "registrations": 152,
       "link": "https://hackstead.devpost.com/",
       "fit_score": 4,
       "reason": "Hackathons typically require building a prototype, which conflicts with your lack of development skills, though the 'Beginner Friendly' tag may allow for your UX and product analysis strengths.",
@@ -364,7 +434,7 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 55,
+      "registrations": 104,
       "link": "https://constructed-2026.devpost.com/",
       "fit_score": 4,
       "reason": "Hackathons typically require building a functional prototype, which conflicts with your preference against heavy development.",
@@ -407,28 +477,6 @@
     {
       "kind": "hackathon",
       "source": "Devpost",
-      "title": "Codeathon '27",
-      "sponsor": "SECE",
-      "prize_total": "₹35,000",
-      "deadline": "2027-01-06",
-      "dates": "Dec 07, 2026 - Jan 06, 2027",
-      "themes": [
-        "Blockchain",
-        "Cybersecurity",
-        "Machine Learning/AI"
-      ],
-      "online": true,
-      "registrations": 31,
-      "link": "https://codeathon-27.devpost.com/",
-      "fit_score": 3,
-      "reason": "This is a coding-focused event which conflicts with your preference against heavy development, and the reward is in INR rather than USDC/USDG.",
-      "effort": "high",
-      "scam_risk": "low",
-      "scam_reason": "Hosted on Devpost, a reputable platform, with a realistic prize amount."
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "sponsor": "Atlassian",
       "prize_total": "$120,000",
@@ -440,7 +488,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 9092,
+      "registrations": 9375,
       "link": "https://codegeist2026.devpost.com/",
       "fit_score": 3,
       "reason": "This is a coding-centric hackathon which conflicts with your lack of development skills, although your UX and research strengths could be useful if you joined a team.",
@@ -462,7 +510,7 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 4369,
+      "registrations": 4502,
       "link": "https://qnx.devpost.com/",
       "fit_score": 3,
       "reason": "The themes (IoT, AI) are highly technical and align with skills you avoid, though you could potentially contribute via product analysis or UX.",
@@ -484,7 +532,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 2749,
+      "registrations": 2873,
       "link": "https://cloud9.devpost.com/",
       "fit_score": 3,
       "reason": "The themes are highly technical and likely require the coding skills you've listed as 'Not for me'.",
@@ -506,7 +554,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 1302,
+      "registrations": 1342,
       "link": "https://genhacks-open.devpost.com/",
       "fit_score": 3,
       "reason": "The themes (IoT, AI) are highly technical and development-focused, which conflicts with your 'Not for me' list.",
@@ -528,7 +576,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 783,
+      "registrations": 808,
       "link": "https://aws-agentic-msp.devpost.com/",
       "fit_score": 3,
       "reason": "This is a technical build-focused hackathon (AI/ML/Web) which conflicts with your preference against heavy development and coding.",
@@ -550,7 +598,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 690,
+      "registrations": 737,
       "link": "https://zyrelyx-global-ai-hackathon.devpost.com/",
       "fit_score": 3,
       "reason": "Hackathons typically require technical development and prototyping, which you've listed as not for you.",
@@ -572,7 +620,7 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 534,
+      "registrations": 551,
       "link": "https://ml-build-challenge-4.devpost.com/",
       "fit_score": 3,
       "reason": "This is a 'Build' challenge focused on ML/AI, which likely requires the coding skills you listed as 'Not for me'.",
@@ -594,7 +642,7 @@
         "Low/No Code"
       ],
       "online": true,
-      "registrations": 290,
+      "registrations": 306,
       "link": "https://frontier26.devpost.com/",
       "fit_score": 3,
       "reason": "The Low/No Code theme fits your profile, but the $0 prize pool is a major dealbreaker for your reward preferences.",
@@ -616,7 +664,7 @@
         "Voice skills"
       ],
       "online": true,
-      "registrations": 2801,
+      "registrations": 3065,
       "link": "https://twilio.devpost.com/",
       "fit_score": 2,
       "reason": "This is a technical AI and voice development hackathon, which requires the coding skills you've explicitly listed as 'Not for me'.",
@@ -638,7 +686,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 2822,
+      "registrations": 2853,
       "link": "https://ugreenhackathon.devpost.com/",
       "fit_score": 2,
       "reason": "This is a technical AI and hardware hackathon requiring development skills that you've explicitly listed as 'Not for me'.",
@@ -660,7 +708,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 1739,
+      "registrations": 1848,
       "link": "https://relate.devpost.com/",
       "fit_score": 2,
       "reason": "This is a technical hackathon focused on databases and AI, requiring development skills you've listed as 'not for me', and it lists no prize.",
@@ -682,7 +730,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 78,
+      "registrations": 83,
       "link": "https://hackrise-26.devpost.com/",
       "fit_score": 2,
       "reason": "The themes are purely technical (DevOps, AI, Web) which clash with your non-dev profile, and the prize is extremely low.",
@@ -704,7 +752,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 36,
+      "registrations": 38,
       "link": "https://agentra-2k26.devpost.com/",
       "fit_score": 2,
       "reason": "The prize pool is $0 and hackathons typically require the heavy development skills you've listed as 'Not for me'.",
@@ -762,35 +810,13 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1149,
+      "registrations": 1155,
       "link": "https://code-for-humanity.devpost.com/",
       "fit_score": 1,
       "reason": "The prize is $0 and the focus on 'coding' doesn't align with your research and content strengths.",
       "effort": "high",
       "scam_risk": "medium",
       "scam_reason": "The organizer 'nill' is unknown and a $0 prize pool is highly unusual for a hackathon."
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "Build Your First AI App",
-      "sponsor": "Yasir Insights",
-      "prize_total": "$0",
-      "deadline": "2026-12-09",
-      "dates": "Oct 27 - Dec 09, 2026",
-      "themes": [
-        "Education",
-        "Machine Learning/AI",
-        "Web"
-      ],
-      "online": true,
-      "registrations": 1083,
-      "link": "https://build-your-first-ai-app.devpost.com/",
-      "fit_score": 1,
-      "reason": "This requires app development which you avoid, and it offers no monetary reward.",
-      "effort": "medium",
-      "scam_risk": "medium",
-      "scam_reason": "The organizer is unknown and the prize pool is listed as $0."
     },
     {
       "kind": "hackathon",
@@ -806,7 +832,7 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 515,
+      "registrations": 519,
       "link": "https://syntax-summit.devpost.com/",
       "fit_score": 1,
       "reason": "The themes are highly technical (DevOps, AI, RPA) and there is no monetary reward, neither of which align with your skills or preferences.",
@@ -828,7 +854,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 323,
+      "registrations": 337,
       "link": "https://build4all.devpost.com/",
       "fit_score": 1,
       "reason": "The prize pool is $0, which doesn't meet your reward preferences, and 'BUILD' typically implies development work.",
@@ -837,31 +863,26 @@
       "scam_reason": "A hackathon listing with no description and a $0 prize pool is highly unusual."
     },
     {
-      "kind": "lead",
-      "source": "kannaudits.com",
-      "title": "$1 MILLION IN AUDIT GRANTS FOR WEB3 BUILDERS",
-      "snippet": "The Kann Audits $1000000 audit grant program subsidizes smart contract security assessments for Web3 builders. Batch 1 is closed; Batch 2 is coming soon.",
-      "link": "https://kannaudits.com/audit-grants",
-      "query": "web3 content bounty open submissions",
-      "extracted": {
-        "title": "$1 MILLION IN AUDIT GRANTS FOR WEB3 BUILDERS",
-        "sponsor": "Kann Audits",
-        "reward": "$1,000,000",
-        "deadline": "Batch 1 applications closed on 15 November 2026. Batch 2 is coming soon.",
-        "region": "ANYONE BUILDING IN CRYPTO",
-        "task": "Kann Audits subsidizes smart contract security assessments for builders."
-      },
-      "sponsor": "Kann Audits",
-      "reward": "$1,000,000",
-      "region": "ANYONE BUILDING IN CRYPTO",
-      "task": "Kann Audits subsidizes smart contract security assessments for builders.",
-      "deadline_text": "Batch 1 applications closed on 15 November 2026. Batch 2 is coming soon.",
-      "deadline": null,
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "AI in Finance: Investing & Financial Decisions",
+      "sponsor": "Open Health AI Collective",
+      "prize_total": "$0",
+      "deadline": "2027-01-10",
+      "dates": "Dec 10, 2026 - Jan 10, 2027",
+      "themes": [
+        "Beginner Friendly",
+        "Fintech",
+        "Machine Learning/AI"
+      ],
+      "online": true,
+      "registrations": 12,
+      "link": "https://ai-in-finance-investing.devpost.com/",
       "fit_score": 1,
-      "reason": "This grant is for smart contract security audits, which requires you to be a developer building a technical product, something you explicitly listed as 'not for me'.",
-      "effort": "medium",
-      "scam_risk": "low",
-      "scam_reason": "Kann Audits is a recognized security firm providing legitimate services."
+      "reason": "There is no prize money offered, and hackathons typically require technical builds that fall outside your skill set.",
+      "effort": "high",
+      "scam_risk": "medium",
+      "scam_reason": "The prize pool is $0 and the organizer's name (Health AI) does not align with the finance theme."
     }
   ],
   "skipped": [],

@@ -1,4 +1,4 @@
-# 🦥 Sloth Scout brief: Wednesday, December 9, 2026
+# 🦥 Sloth Scout brief: Thursday, December 10, 2026
 
 > ⚠️ Skipped this run: ElevenLabs audio. See Sources at the bottom.
 
@@ -6,7 +6,19 @@
 
 ### Bounties
 
-No new good-fit bounties today.
+#### 1. Create & Earn with Transit: Share Your Trading Experience
+- **Reward:** 1,000 USDC   **Deadline:** 2026-12-28
+- **Fit:** 10/10. This is a perfect match for your Solana expertise and your strength in creating X threads and visual content.
+- **Effort:** medium
+- **Scam risk:** medium. The sponsor is not verified by Superteam.
+- **Link:** https://superteam.fun/earn/listing/create-and-earn-with-transit-share-your-trading-experience
+
+#### 2. Superteam UK Internships with Startups
+- **Reward:** 1,000 USDG   **Deadline:** 2027-02-13
+- **Fit:** 9/10. Perfect match for your location, reward preference, and your strengths in content creation and reporting.
+- **Effort:** high
+- **Scam risk:** low. The sponsor is verified by Superteam.
+- **Link:** https://superteam.fun/earn/listing/superteam-uk-internships-with-startups
 
 ### Hackathons
 
@@ -28,20 +40,17 @@ From earlier briefs, still accepting entries:
 
 ## Notes
 
-- Poor fits (score under 5): 26.
+- Poor fits (score under 5): 24.
 
 ## Unverified leads
 
-Found by search but missing a reward or deadline, so not ranked. Check these by hand.
-
-- [Web3 bug bounty: what a critical pays, how scope works](https://dapp.ing/blogs/web3-bug-bounty-payouts-and-scope) (dapp.ing): no reward or deadline found on the page
+None today.
 
 ## Sources
 
-- ✅ **Superteam Earn:** 6 open bounties (11.7s)
-- ✅ **Devpost:** 28 open online Blockchain or AI/ML hackathons (0.4s)
-- ✅ **SerpApi search:** 2 new listing links from 4 searches (5.0s)
-- ✅ **Browserbase reading:** 2 pages read, 1 with reward and deadline (172.1s)
+- ✅ **Superteam Earn:** 8 open bounties (14.7s)
+- ✅ **Devpost:** 27 open online Blockchain or AI/ML hackathons (0.3s)
+- ✅ **SerpApi search:** 0 new listing links from 4 searches (6.9s)
 - ⚠️ **ElevenLabs audio: skipped.** The ElevenLabs monthly quota has run out.
 - ✅ **Memory:** MongoDB Atlas
 

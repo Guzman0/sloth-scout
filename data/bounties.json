@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T20:09:53+00:00",
+  "fetched_at": "2026-12-10T22:06:54+00:00",
   "source": "https://superteam.fun/api/listings",
   "bounties": [
     {
@@ -168,6 +168,29 @@
     {
       "kind": "bounty",
       "source": "Superteam Earn",
+      "title": "Create & Earn with Transit: Share Your Trading Experience",
+      "sponsor": "Transit Finance",
+      "sponsor_verified": false,
+      "reward": 1000,
+      "token": "USDC",
+      "deadline": "2026-12-28T15:59:59.000Z",
+      "listing_type": "bounty",
+      "agent_access": "HUMAN_ONLY",
+      "region": "Global",
+      "link": "https://superteam.fun/earn/listing/create-and-earn-with-transit-share-your-trading-experience",
+      "skills": [
+        {
+          "skills": "Content",
+          "subskills": [
+            "Writing"
+          ]
+        }
+      ],
+      "description": "About Transit\nTransit is a multichain trading aggregator supporting swaps and cross-chain transfers across 31 major blockchains, including Bitcoin, Ethereum, BNB Chain, and Solana.\nTransit’s base aggregation trading fee is just 0.3%, offering users a low-fee multichain trading experience.\nIts core features include:\n-\nSwap: Exchange tokens on the same blockchain.\n-\nBridge: Transfer and swap assets across supported blockchains, including through the candlestick chart trading interface.\n-\nLimit Orders: Set a target price and place an order on supported networks, including Ethereum, Solana, BNB Chain (BSC), Polygon, Robinhood Chain, Arbitrum, and Base.\n-\nPerpetuals: Access perpetual trading and its trading tools.\n-\nBuy Crypto with Fiat: Purchase crypto using fiat through available services.\n-\nMarket: Explore token prices, charts, and trading data.\nAbout the Bounty\nExplore and introduce Transit in your own style, showing how its features can be used in real trading situations.\nPublish an original X post, thread, or a video on X, YouTube, or TikTok for a chance to share a 1,000 USDC prize pool, with 30 winners selected.\nWhat to Create\nBriefly introduce Transit and its main features, then explore an angle that interests you or that you know well.\nEvery entry must cover these two points:\n-\nLow Fees: Clearly explain that Transit’s base aggregation trading fee is just 0.3%, highlighting its low-fee multichain trading experience.\n-\nMultichain Support: Introduce Transit’s support for swaps and cross-chain transfers across major blockchains, helping readers understand its multichain trading capabilities.\nBeyond these required points, you are free to choose a feature, blockchain, or use case. For example:\n-\nDemonstrate a swap or cross-chain transaction and explain the steps.\n-\nShow how to place a limit order and explain when it can be useful.\n-\nExplore the features Transit supports on a blockchain you know well.\n-\nExplain how to use perpetuals, fiat purchases, market data, or other features.\nYour entry must include Solana-related content. You may also cover other supported blockchains.\nYou do not need to cover every feature. Prioritize explaining what your selected features do, when they are useful, and how to use them. Screenshots, written walkthroughs, and video demonstrations are welcome.\nHow to Participate\n-\nFollow @TransitFinance on X. For entries published on X, tag @TransitFinance in your entry.\n-\nPublish your original content during the campaign. Accepted formats include regular X posts, long-form X posts, threads, and videos. Videos may be published on X, YouTube, or TikTok.\n-\nSubmit the public link to your post, thread, or video through Superteam Earn before the deadline.\n-\nFor non-English entries, provide an English translation or transcript through the separate submission field. The translation does not need to be published alongside your original content.\nJudging Criteria\n-\nTeam Evaluation — 50%: Accuracy, clarity, practical usefulness, originality, and presentation quality.\n-\nViews & Engagement — 50%: A combined assessment of views and verifiable engagement on the platform where your entry is published, including likes, reposts or shares, replies or comments, and bookmarks or saves where available, with an emphasis on genuine interactions.\nCampaign Rules\nAll entries must be original. Plagiarism, disparagement, false or misleading claims, and manipulated views or engagement are strictly prohibited and will result in disqualification.\nRewards\nA total prize pool of 1,000 USDC will be awarded to 30 creators based on their final rankings:\nResources\n-\nTransit Website\n-\nTransit Trading App\n-\nOfficial Tutorial Center\n-\nTrading Fees & Discounts\n-\nTransit on X\nUse the official tutorials to understand Transit’s features and workflows. You may reference them, but explain things in your own words rather than copying the documentation."
+    },
+    {
+      "kind": "bounty",
+      "source": "Superteam Earn",
       "title": "Build Station: Winter Challenge | Race Updates",
       "sponsor": "Superteam Vietnam",
       "sponsor_verified": true,
@@ -191,6 +214,43 @@
         }
       ],
       "description": "Share what inspires you to build, what you’re learning, and how your project evolves with Superteam Vietnam’s support.\n1,000 USDC · 15 winners · Videos up to 2 minutes · Unlimited updates\nWho can join?\nJoin at least one Winter Challenge workshop, live build, or mentoring session, online or offline, or register your product and actively build with STVN’s support. Individuals and teams at any experience level are welcome.\nExplore sessions · Register your project\nWhat to share\nCapture your journey through short videos. Use these prompts:\n-\nWhat inspired you to build?\n-\nWhere did you get stuck?\n-\nWhat helped you move forward?\n-\nWhat changed, and what can another builder learn?\nEach video can cover one moment or lessons across the program. Show your work through a demo, screen recording, code, or prototype. Unfinished work and unsuccessful experiments count too, explain what you learned.\nRequirements: Up to 2 minutes per video, in Vietnamese or English, with subtitles. Any aspect ratio; appearing on camera is optional. Simple recordings are welcome, but event montages or general thank-you videos alone do not qualify.\nHow to enter\n-\nPost publicly on X, LinkedIn, or Facebook. Add a short caption, tag Superteam Vietnam and Solana where available (@SuperteamVN and @solana on X), and use #WinterChallenge #RaceUpdates.\n-\nSubmit your first video on Earn as soon as it’s ready. Keep one entry and add unlimited video updates before the deadline.\n-\nList all video links and dates in “Anything Else” or a Google Doc accessible to anyone with the link. Include your key takeaways, relevant STVN activities/support, sessions attended and dates, and team credits if applicable. Demo/repository links are optional.\nAll listed videos are judged together. No weekly posting requirement or need to wait for a finished product.\nJudging\n-\nEvidence of progress — 30%: Visible work, experiments, or improvements.\n-\nUseful learning — 30%: Takeaways another builder can apply.\n-\nHonest reflection — 20%: Your motivation, challenges, and lessons.\n-\nClear communication — 10%: An understandable, focused story.\n-\nParticipation bonus — up to 10%: Joining multiple sessions and showing what you learned or applied.\nProgress is assessed relative to your starting point. One strong video can win. More uploads alone do not earn bonus points; views, likes, and follower count do not affect scoring.\nRewards\n-\n5 Standout Race Updates: 100 USDC each.\n-\n10 Builder Highlights: 50 USDC each.\n-\nTotal: 1,000 USDC across 15 winners.\nOne award per individual or team, not per video or team member. Selected videos may be featured on STVN’s channels with credit.\nRules\n-\nOne Earn entry per person, individually or within a team, with unlimited videos.\n-\nShare original experiences and credit collaborators. Each update should add something new; duplicates and cross-posts count once.\n-\nAI-assisted editing, subtitles, and translation are allowed; copied stories or fabricated progress are not.\n-\nKeep posts and supporting links accessible through the winner announcement. Only materials submitted before the deadline count.\n-\nBy entering, you allow STVN to repost or excerpt your videos with attribution.\n-\nThis optional bounty does not affect main hackathon judging.\nTimeline\nProposed dates, pending confirmation:\n-\nOpens: 10 December 2026.\n-\nDeadline: 19 January 2027, 11:59 PM Vietnam time (UTC+7).\n-\nWinners announced by: 22 January 2027.\nStart sharing early and keep capturing your journey."
+    },
+    {
+      "kind": "bounty",
+      "source": "Superteam Earn",
+      "title": "Superteam UK Internships with Startups",
+      "sponsor": "Superteam UK",
+      "sponsor_verified": true,
+      "reward": 1000,
+      "token": "USDG",
+      "deadline": "2027-02-13T23:59:59.000Z",
+      "listing_type": "bounty",
+      "agent_access": "HUMAN_ONLY",
+      "region": "United Kingdom",
+      "link": "https://superteam.fun/earn/listing/superteam-uk-internships-with-startups",
+      "skills": [
+        {
+          "skills": "Other",
+          "subskills": [
+            "Operations"
+          ]
+        },
+        {
+          "skills": "Content",
+          "subskills": [
+            "Social Media"
+          ]
+        },
+        {
+          "skills": "Frontend",
+          "subskills": []
+        },
+        {
+          "skills": "Backend",
+          "subskills": []
+        }
+      ],
+      "description": "Superteam UK has re-launched its matchmaking between early stage talent (developers, creators and operators) and startups.\nInterns are expected to complete a minimum of 10 hours of work. Most placements are unpaid, but successful interns can apply to this bounty for financial compensation.\nTo participate as an intern:\n-\nEmail uk@superteam.fun with the subject line “Internship Enquiry”. Include a one-paragraph overview of your skillset and experience, availability (e.g. hours per week), location and one social media profile (LinkedIn preferred, X more appropriate if your core skill is consumer facing social media management)\n-\nWork with our AI matchmaker, Dandy, to be introduced to startups via email\nSubmission:\nOnce at least ten hours of work has been completed, write a one-page report covering who you worked for (company and contact information), the work you completed and a short testimonial or feedback from the startup. Send us the link to the document, ensuring that it’s publicly accessible.\nSmall Print:\nPlease note that Superteam UK does not quality audit the startups. It is up to you to ask the necessary questions via email or over a call to determine if the startup is worth your time and appropriate for what you are hoping to achieve.\nYour profile, including location, and your one page report and testimonial will be verified with the relevant startup. You can’t be an intern to your own startup. Anybody breaking these rules will be disqualified from this and all future bounties.\nFor any questions, email uk@superteam.fun"
     }
   ]
 }
