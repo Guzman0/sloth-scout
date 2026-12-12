@@ -1,6 +1,6 @@
-# 🦥 Sloth Scout brief: Friday, December 11, 2026
+# 🦥 Sloth Scout brief: Saturday, December 12, 2026
 
-> ⚠️ Skipped this run: ElevenLabs audio. See Sources at the bottom.
+> ⚠️ Skipped this run: Browserbase reading, ElevenLabs audio. See Sources at the bottom.
 
 ## New today
 
@@ -29,17 +29,21 @@ From earlier briefs, still accepting entries:
 
 ## Notes
 
-- Poor fits (score under 5): 22.
+- Poor fits (score under 5): 23.
 
 ## Unverified leads
 
-None today.
+Found by search but missing a reward or deadline, so not ranked. Check these by hand.
+
+- [Bug Bounty Program v2.0 | Intersect - Open Source ...](https://committees.docs.intersectmbo.org/intersect-open-source-committee/about/paid-open-source-model-posm/bug-bounty-program) (committees.docs.intersectmbo.org): not opened in the browser this run
+- [Bug Bounty - Closure Notice](https://docs.chaingpt.org/bug-bounty) (docs.chaingpt.org): not opened in the browser this run
 
 ## Sources
 
-- ✅ **Superteam Earn:** 8 open bounties (15.5s)
-- ✅ **Devpost:** 25 open online Blockchain or AI/ML hackathons (0.4s)
-- ✅ **SerpApi search:** 0 new listing links from 4 searches (16.9s)
+- ✅ **Superteam Earn:** 8 open bounties (14.7s)
+- ✅ **Devpost:** 26 open online Blockchain or AI/ML hackathons (0.2s)
+- ✅ **SerpApi search:** 2 new listing links from 4 searches (6.6s)
+- ⚠️ **Browserbase reading: skipped.** Couldn't start a Browserbase browser (BrowserbaseSessionError: Failed to create a Browserbase session).
 - ⚠️ **ElevenLabs audio: skipped.** The ElevenLabs monthly quota has run out.
 - ✅ **Memory:** MongoDB Atlas
 
