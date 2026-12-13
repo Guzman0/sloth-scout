@@ -1,13 +1,13 @@
 {
-  "found_at": "2026-12-12T21:44:58+00:00",
+  "found_at": "2026-12-13T21:01:49+00:00",
   "verified": [],
   "unverified": [
     {
       "kind": "lead",
-      "source": "committees.docs.intersectmbo.org",
-      "title": "Bug Bounty Program v2.0 | Intersect - Open Source ...",
+      "source": "opensourcecommittee.docs.intersectmbo.org",
+      "title": "Bug Bounty Program v2.0",
       "snippet": "This is a bug bounty program focused around the Core Node, Intersect maintained or sponsored projects specifically related to the function of the Cardano ...",
-      "link": "https://committees.docs.intersectmbo.org/intersect-open-source-committee/about/paid-open-source-model-posm/bug-bounty-program",
+      "link": "https://opensourcecommittee.docs.intersectmbo.org/about/paid-open-source-model-posm/bug-bounty-program",
       "query": "web3 content bounty open submissions",
       "why_unverified": "not opened in the browser this run"
     },
