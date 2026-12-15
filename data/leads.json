@@ -1,7 +1,16 @@
 {
-  "found_at": "2026-12-13T21:01:49+00:00",
+  "found_at": "2026-12-15T00:52:59+00:00",
   "verified": [],
   "unverified": [
+    {
+      "kind": "lead",
+      "source": "dorahacks.io",
+      "title": "Bytex Open-Source Trading Engine Hackathon",
+      "snippet": "Bytex is an open-source algorithmic trading engine for .NET: you write a strategy once and run the same code in backtest, sandbox and live trading on Binance, ...",
+      "link": "https://dorahacks.io/hackathon/bytex-trading-engine",
+      "query": "site:dorahacks.io/hackathon bounty",
+      "why_unverified": "not opened in the browser this run"
+    },
     {
       "kind": "lead",
       "source": "opensourcecommittee.docs.intersectmbo.org",
@@ -17,6 +26,15 @@
       "title": "Bug Bounty - Closure Notice",
       "snippet": "Bug Bounty Program: New Submissions Closed. Effective December 1, 2026, ChainGPT is no longer accepting new submissions to the Bug Bounty Program described ...",
       "link": "https://docs.chaingpt.org/bug-bounty",
+      "query": "web3 content bounty open submissions",
+      "why_unverified": "not opened in the browser this run"
+    },
+    {
+      "kind": "lead",
+      "source": "immunefi.com",
+      "title": "Ava Labs Bug Bounty Scope",
+      "snippet": "Assets in scope, impacts and rewards for the Ava Labs bug bounty on Immunefi.",
+      "link": "https://immunefi.com/bug-bounty/avalabs/scope/",
       "query": "web3 content bounty open submissions",
       "why_unverified": "not opened in the browser this run"
     }
