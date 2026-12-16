@@ -910,5 +910,11 @@
     "kind": "bounty",
     "title": "A Deep Dive into How Non-Web3 Businesses Can Raise Funds on Solana",
     "last_seen": "2026-12-16"
+  },
+  "https://ai-agentathon-32407.devpost.com/": {
+    "first_seen": "2026-12-16",
+    "kind": "hackathon",
+    "title": "AI-Agentathon",
+    "last_seen": "2026-12-16"
   }
 }

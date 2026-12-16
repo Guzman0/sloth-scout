@@ -39,12 +39,13 @@ Found by search but missing a reward or deadline, so not ranked. Check these by 
 - [Most Rewarding web3 Bug Bounties of 2026](https://immunefi.com/bug-bounty/) (immunefi.com): not opened in the browser this run
 - [Bug Bounty Program v2.0 | Intersect - Open Source ...](https://committees.docs.intersectmbo.org/intersect-open-source-committee/about/paid-open-source-model-posm/bug-bounty-program) (committees.docs.intersectmbo.org): not opened in the browser this run
 - [Bug Bounty - Closure Notice](https://docs.chaingpt.org/bug-bounty) (docs.chaingpt.org): not opened in the browser this run
+- [Bug Bounty jobs in Remote](https://www.indeed.com/q-bug-bounty-l-remote-jobs.html) (indeed.com): not opened in the browser this run
 
 ## Sources
 
-- ✅ **Superteam Earn:** 6 open bounties (11.3s)
+- ✅ **Superteam Earn:** 6 open bounties (11.9s)
 - ✅ **Devpost:** 22 open online Blockchain or AI/ML hackathons (0.4s)
-- ✅ **SerpApi search:** 5 new listing links from 4 searches (20.9s)
+- ✅ **SerpApi search:** 6 new listing links from 4 searches (7.9s)
 - ⚠️ **Browserbase reading: skipped.** Couldn't start a Browserbase browser (BrowserbaseSessionError: Failed to create a Browserbase session).
 - ✅ **ElevenLabs audio:** site/brief.mp3, 495 characters (0.9s)
 - ✅ **Memory:** MongoDB Atlas

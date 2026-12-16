@@ -1,5 +1,5 @@
 {
-  "found_at": "2026-12-16T01:59:49+00:00",
+  "found_at": "2026-12-16T16:49:15+00:00",
   "verified": [],
   "unverified": [
     {
@@ -44,6 +44,15 @@
       "title": "Bug Bounty - Closure Notice",
       "snippet": "Bug Bounty Program: New Submissions Closed. Effective December 1, 2026, ChainGPT is no longer accepting new submissions to the Bug Bounty Program described ...",
       "link": "https://docs.chaingpt.org/bug-bounty",
+      "query": "web3 content bounty open submissions",
+      "why_unverified": "not opened in the browser this run"
+    },
+    {
+      "kind": "lead",
+      "source": "indeed.com",
+      "title": "Bug Bounty jobs in Remote",
+      "snippet": "Browse 291 Bug Bounty job openings from Remote. Discover flexible, work-from-home opportunities on Indeed in fields like tech, admin, and customer service.",
+      "link": "https://www.indeed.com/q-bug-bounty-l-remote-jobs.html",
       "query": "web3 content bounty open submissions",
       "why_unverified": "not opened in the browser this run"
     }
