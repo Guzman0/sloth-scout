@@ -1,7 +1,16 @@
 {
-  "found_at": "2026-12-15T00:52:59+00:00",
+  "found_at": "2026-12-16T01:59:49+00:00",
   "verified": [],
   "unverified": [
+    {
+      "kind": "lead",
+      "source": "dorahacks.io",
+      "title": "Gnome Tavern Hackathon | Gno.land",
+      "snippet": "A quest board where the bounty is locked in GNOT escrow before work starts — settled by approval, by silence, or by arbiter split, never twice.",
+      "link": "https://dorahacks.io/hackathon/gnome-tavern",
+      "query": "site:dorahacks.io/hackathon bounty",
+      "why_unverified": "not opened in the browser this run"
+    },
     {
       "kind": "lead",
       "source": "dorahacks.io",
@@ -13,10 +22,19 @@
     },
     {
       "kind": "lead",
-      "source": "opensourcecommittee.docs.intersectmbo.org",
-      "title": "Bug Bounty Program v2.0",
+      "source": "immunefi.com",
+      "title": "Most Rewarding web3 Bug Bounties of 2026",
+      "snippet": "Review and prevent vulnerabilities in the decentralised web. Check our latest web 3.0 bug bounties and start hunting bugs while getting rewarded.",
+      "link": "https://immunefi.com/bug-bounty/",
+      "query": "web3 content bounty open submissions",
+      "why_unverified": "not opened in the browser this run"
+    },
+    {
+      "kind": "lead",
+      "source": "committees.docs.intersectmbo.org",
+      "title": "Bug Bounty Program v2.0 | Intersect - Open Source ...",
       "snippet": "This is a bug bounty program focused around the Core Node, Intersect maintained or sponsored projects specifically related to the function of the Cardano ...",
-      "link": "https://opensourcecommittee.docs.intersectmbo.org/about/paid-open-source-model-posm/bug-bounty-program",
+      "link": "https://committees.docs.intersectmbo.org/intersect-open-source-committee/about/paid-open-source-model-posm/bug-bounty-program",
       "query": "web3 content bounty open submissions",
       "why_unverified": "not opened in the browser this run"
     },
@@ -26,15 +44,6 @@
       "title": "Bug Bounty - Closure Notice",
       "snippet": "Bug Bounty Program: New Submissions Closed. Effective December 1, 2026, ChainGPT is no longer accepting new submissions to the Bug Bounty Program described ...",
       "link": "https://docs.chaingpt.org/bug-bounty",
-      "query": "web3 content bounty open submissions",
-      "why_unverified": "not opened in the browser this run"
-    },
-    {
-      "kind": "lead",
-      "source": "immunefi.com",
-      "title": "Ava Labs Bug Bounty Scope",
-      "snippet": "Assets in scope, impacts and rewards for the Ava Labs bug bounty on Immunefi.",
-      "link": "https://immunefi.com/bug-bounty/avalabs/scope/",
       "query": "web3 content bounty open submissions",
       "why_unverified": "not opened in the browser this run"
     }
