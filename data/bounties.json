@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T16:49:19+00:00",
+  "fetched_at": "2026-12-17T12:34:56+00:00",
   "source": "https://superteam.fun/api/listings",
   "bounties": [
     {
@@ -102,6 +102,30 @@
     {
       "kind": "bounty",
       "source": "Superteam Earn",
+      "title": "Write a Twitter thread on MeteoraMY LP Strategy",
+      "sponsor": "MeteoraMY",
+      "sponsor_verified": false,
+      "reward": 300,
+      "token": "USDC",
+      "deadline": "2026-12-27T15:59:59.000Z",
+      "listing_type": "bounty",
+      "agent_access": "HUMAN_ONLY",
+      "region": "Malaysia",
+      "link": "https://superteam.fun/earn/listing/write-a-twitter-thread-on-meteoramy-lp-strategy",
+      "skills": [
+        {
+          "skills": "Content",
+          "subskills": [
+            "Writing",
+            "Social Media"
+          ]
+        }
+      ],
+      "description": "About the Bounty\nMeteoraMY is the Malaysian community for Meteora, the liquidity protocol on Solana. This Christmas collab with Superteam Malaysia, who sponsor half of the prize pool, rewards members who share real LP experience. Our members provide liquidity (LP) in Meteora pools and share what they learn on X, Telegram and Discord. Our first Best Post Competition was judged on engagement, and some entries used bots. This time, likes, reposts and replies give no points. Real experience and clear teaching do.\nIn this bounty, write a post, thread or article on X about one LP strategy you used or created on Meteora. Explain the strategy: the pool, the range and why you chose it. Then show the evidence: your Metlex PnL or dated screenshots of your position. A transaction ID is optional, but it helps us verify. Tell us the result and what you learned. A loss is fine if the lesson is real. You can add your own video if it helps explain. Keep it in your own words.\nYour Mission: Share an LP strategy you used or created on Meteora, with evidence, in an X post, thread or article. Theme: \"A strategy I used or created, and the result.\"\nEvaluation Criteria\nEach of our three judges scores one criterion out of 10. The highest total wins. The next five highest totals receive consolation prizes. Ties are settled by a panel vote.\nAccuracy (wrong information can be disqualified)\n* Is the information about Meteora and LPing correct?\n* Does the strategy match the evidence shown?\n* Are the numbers (range, fees, PnL) explained honestly, including losses?\nInformative\n* Does the reader learn one clear thing they can use?\n* Does it explain why the strategy worked or didn't, not just what happened?\n* Can a person new to LPing follow it?\nOriginality and Clarity\n* Is it in your own words and from your own experience?\n* Is it easy and enjoyable to read, without heavy jargon?\n* Generic, copy-paste or AI-filler posts score low. Memes alone do not qualify.\nSubmission Requirements\n* You are Malaysian and based in Malaysia. Malaysian winners only.\n* You are a member of our Telegram and Discord, and you follow @meteora_my on X. Add your Telegram and Discord usernames when you submit.\n* Your post is on X, published between Sun 13 Dec and Sun 27 Dec, tags @meteora_my and uses #MeteoraMYPostContest.\n* Your post shows evidence: your Metlex PnL or dated position screenshots. Winners must share a transaction ID or position link with the judges before payout.\n* Write it yourself. Using AI only to fix grammar or spelling, or to translate your own writing, is fine. The ideas and words must be yours.\n* We may run entries through an AI checker as a supplementary check. A flag on its own does not disqualify a post. If we have doubts, our panel reviews it with you, and you can share drafts or a short video of you explaining the post.\n* Submit the link to your post on this page by Sun 27 Dec, 11:59 PM MYT. You can enter up to 2 posts per person, and each is judged on its own. One prize per person.\n* No bots, engagement pods or paid engagement. Entries that use them are disqualified.\nResources\n* MeteoraMY on X: @meteora_my\n* Meteora docs: https://docs.meteora.ag\n* Metlex, a PnL dashboard for Meteora DLMM: https://www.metlex.io/\n* MeteoraMY Telegram: [t.me/meteoramy](https://t.co/WdIJlB6G69)\n* MeteoraMY Discord: https://discord.gg/PsukjsaeJ\nTerms\nThe bounty runs from Sun 17 Dec to Sun 27 Dec, 11:59 PM MYT. Prize pool: $300, with half sponsored by Superteam Malaysia. 1st $120, 2nd $80, 3rd $50. Consolation prizes: the next five entries (4th to 8th) receive $10 each. Winners are announced on Mon 28 Dec, one day after the bounty closes. The judges' decision is final.\nPrizes go to Malaysian winners only. The judges may ask winners to confirm they are Malaysian and based in Malaysia before payout. If a winner cannot confirm, the prize goes to the next eligible entry.\nParticipation in this bounty is entirely voluntary. Bounties are a way to learn and dabble in opportunities to build in web3. These are neither full time jobs nor project based engagement. Please be advised that the sponsors will not have time for individualized feedback due to the number of entries they receive."
+    },
+    {
+      "kind": "bounty",
+      "source": "Superteam Earn",
       "title": "Create & Earn with Transit: Share Your Trading Experience",
       "sponsor": "Transit Finance",
       "sponsor_verified": false,
@@ -121,6 +145,35 @@
         }
       ],
       "description": "About Transit\nTransit is a multichain trading aggregator supporting swaps and cross-chain transfers across 31 major blockchains, including Bitcoin, Ethereum, BNB Chain, and Solana.\nTransit’s base aggregation trading fee is just 0.3%, offering users a low-fee multichain trading experience.\nIts core features include:\n-\nSwap: Exchange tokens on the same blockchain.\n-\nBridge: Transfer and swap assets across supported blockchains, including through the candlestick chart trading interface.\n-\nLimit Orders: Set a target price and place an order on supported networks, including Ethereum, Solana, BNB Chain (BSC), Polygon, Robinhood Chain, Arbitrum, and Base.\n-\nPerpetuals: Access perpetual trading and its trading tools.\n-\nBuy Crypto with Fiat: Purchase crypto using fiat through available services.\n-\nMarket: Explore token prices, charts, and trading data.\nAbout the Bounty\nExplore and introduce Transit in your own style, showing how its features can be used in real trading situations.\nPublish an original X post, thread, or a video on X, YouTube, or TikTok for a chance to share a 1,000 USDC prize pool, with 30 winners selected.\nWhat to Create\nBriefly introduce Transit and its main features, then explore an angle that interests you or that you know well.\nEvery entry must cover these two points:\n-\nLow Fees: Clearly explain that Transit’s base aggregation trading fee is just 0.3%, highlighting its low-fee multichain trading experience.\n-\nMultichain Support: Introduce Transit’s support for swaps and cross-chain transfers across major blockchains, helping readers understand its multichain trading capabilities.\nBeyond these required points, you are free to choose a feature, blockchain, or use case. For example:\n-\nDemonstrate a swap or cross-chain transaction and explain the steps.\n-\nShow how to place a limit order and explain when it can be useful.\n-\nExplore the features Transit supports on a blockchain you know well.\n-\nExplain how to use perpetuals, fiat purchases, market data, or other features.\nYour entry must include Solana-related content. You may also cover other supported blockchains.\nYou do not need to cover every feature. Prioritize explaining what your selected features do, when they are useful, and how to use them. Screenshots, written walkthroughs, and video demonstrations are welcome.\nHow to Participate\n-\nFollow @TransitFinance on X. For entries published on X, tag @TransitFinance in your entry.\n-\nPublish your original content during the campaign. Accepted formats include regular X posts, long-form X posts, threads, and videos. Videos may be published on X, YouTube, or TikTok.\n-\nSubmit the public link to your post, thread, or video through Superteam Earn before the deadline.\n-\nFor non-English entries, provide an English translation or transcript through the separate submission field. The translation does not need to be published alongside your original content.\nJudging Criteria\n-\nTeam Evaluation — 50%: Accuracy, clarity, practical usefulness, originality, and presentation quality.\n-\nViews & Engagement — 50%: A combined assessment of views and verifiable engagement on the platform where your entry is published, including likes, reposts or shares, replies or comments, and bookmarks or saves where available, with an emphasis on genuine interactions.\nCampaign Rules\nAll entries must be original. Plagiarism, disparagement, false or misleading claims, and manipulated views or engagement are strictly prohibited and will result in disqualification.\nRewards\nA total prize pool of 1,000 USDC will be awarded to 30 creators based on their final rankings:\nResources\n-\nTransit Website\n-\nTransit Trading App\n-\nOfficial Tutorial Center\n-\nTrading Fees & Discounts\n-\nTransit on X\nUse the official tutorials to understand Transit’s features and workflows. You may reference them, but explain things in your own words rather than copying the documentation."
+    },
+    {
+      "kind": "bounty",
+      "source": "Superteam Earn",
+      "title": "TokenPocket Holiday Creator Challenge 🎁",
+      "sponsor": "TokenPocket_TP",
+      "sponsor_verified": false,
+      "reward": 1000,
+      "token": "USDC",
+      "deadline": "2027-01-04T15:59:59.000Z",
+      "listing_type": "bounty",
+      "agent_access": "HUMAN_ONLY",
+      "region": "Global",
+      "link": "https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge",
+      "skills": [
+        {
+          "skills": "Blockchain",
+          "subskills": []
+        },
+        {
+          "skills": "Content",
+          "subskills": [
+            "Video",
+            "Social Media",
+            "Writing"
+          ]
+        }
+      ],
+      "description": "The Onchain Holiday Playbook 🎁\nTokenPocket Holiday Creator Challenge\nSubmission deadline: January 4, 2027, at 23:59 (UTC+8)\nWinner announcement: January 8, 2027, at 15:00 (UTC+8)\nAbout the Challenge\nTokenPocket is hosting a creator challenge for the Christmas and New Year season. Publish an original post or video explaining TokenPocket’s transfer features for a chance to share a 1,000 USDC prize pool across 30 winners.\nWhat to Cover\nEach entry must cover all three topics below.\nSolana network fee payments. Show how to select a supported token to pay the network fee on the Solana transfer screen and review the amount due before confirming. Check the app for supported tokens and the actual fee.\nAlternative network fee payments on EVM networks and TRON. Cover Ethereum, BNB Chain, Base, Polygon, Arbitrum, and TRON. Demonstrate one supported example, such as paying TRON network fees with USDT or USDD.\nFree transfers and subsidies. Explain eligible free transfers on Ethereum, BNB Chain, Polygon, and Base, and show how to claim and use the Daily Subsidy from the TRON transfer screen. Check the app for eligible tokens, quotas, and claim conditions.\nHow to Enter\n1. Publish original content on one or more platforms. X accepts illustrated posts, threads, and videos. YouTube and TikTok accept video. Use English or include an English translation or subtitles.\n2. Follow @TokenPocket_TP and tag the account in X posts. Mention TokenPocket on YouTube(@TokenPocketTP) or TikTok(@tokenpocket_en). Include #TokenPocket #StablecoinWallet and a relevant official tutorial link with each post.\n3. Submit one entry on Superteam Earn before the deadline. Include all post links, account handles, views per post, combined views, and screenshots. Include creator analytics screenshots for YouTube and TikTok. Keep entries public through the winner announcement.\nYou can use screenshots or screen recordings to demonstrate the features.\nPrize Pool — 1,000 USDC | 30 Winners\nJudging\nViews count for 50%. We use the total verified organic views across submitted posts at the deadline.\nTeam judging counts for 50%. The TokenPocket team assesses accuracy, usefulness, originality, and presentation.\nCreate new work for this round. Reposting or lightly editing content published for the first TokenPocket creator challenge will result in disqualification if verified.\nEntries that copy tutorials, manipulate metrics, contain major factual errors, or omit required topics are also ineligible. Keep private keys and recovery phrases out of your content. Creators retain ownership, and TokenPocket may repost with credit.\nOfficial Tutorials & Resources\nTokenPocket Website\nTRON Daily Transfer Subsidy Guide\nGas-Free Stablecoin Transfers Guide\nStablecoin Gas Payment Guide"
     },
     {
       "kind": "bounty",

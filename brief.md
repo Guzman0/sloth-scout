@@ -1,4 +1,4 @@
-# 🦥 Sloth Scout brief: Wednesday, December 16, 2026
+# 🦥 Sloth Scout brief: Thursday, December 17, 2026
 
 > ⚠️ Skipped this run: Browserbase reading. See Sources at the bottom.
 
@@ -28,7 +28,8 @@ From earlier briefs, still accepting entries:
 ## Notes
 
 - Poor fits (score under 5): 19.
-- Not open to your region (Ukraine), so not ranked: 1.
+- Not open to your region (Malaysia, Ukraine), so not ranked: 2.
+- Couldn't rank 1 (will retry next run): TokenPocket Holiday Creator Challenge 🎁.
 
 ## Unverified leads
 
@@ -36,18 +37,17 @@ Found by search but missing a reward or deadline, so not ranked. Check these by 
 
 - [Gnome Tavern Hackathon | Gno.land](https://dorahacks.io/hackathon/gnome-tavern) (dorahacks.io): not opened in the browser this run
 - [Bytex Open-Source Trading Engine Hackathon](https://dorahacks.io/hackathon/bytex-trading-engine) (dorahacks.io): not opened in the browser this run
-- [Most Rewarding web3 Bug Bounties of 2026](https://immunefi.com/bug-bounty/) (immunefi.com): not opened in the browser this run
 - [Bug Bounty Program v2.0 | Intersect - Open Source ...](https://committees.docs.intersectmbo.org/intersect-open-source-committee/about/paid-open-source-model-posm/bug-bounty-program) (committees.docs.intersectmbo.org): not opened in the browser this run
+- [Ava Labs Bug Bounty Scope](https://immunefi.com/bug-bounty/avalabs/scope/) (immunefi.com): not opened in the browser this run
 - [Bug Bounty - Closure Notice](https://docs.chaingpt.org/bug-bounty) (docs.chaingpt.org): not opened in the browser this run
-- [Bug Bounty jobs in Remote](https://www.indeed.com/q-bug-bounty-l-remote-jobs.html) (indeed.com): not opened in the browser this run
 
 ## Sources
 
-- ✅ **Superteam Earn:** 6 open bounties (11.9s)
-- ✅ **Devpost:** 22 open online Blockchain or AI/ML hackathons (0.4s)
-- ✅ **SerpApi search:** 6 new listing links from 4 searches (7.9s)
+- ✅ **Superteam Earn:** 8 open bounties (15.1s)
+- ✅ **Devpost:** 22 open online Blockchain or AI/ML hackathons (0.3s)
+- ✅ **SerpApi search:** 5 new listing links from 4 searches (4.6s)
 - ⚠️ **Browserbase reading: skipped.** Couldn't start a Browserbase browser (BrowserbaseSessionError: Failed to create a Browserbase session).
-- ✅ **ElevenLabs audio:** site/brief.mp3, 495 characters (0.9s)
+- ✅ **ElevenLabs audio:** site/brief.mp3, 494 characters (1.1s)
 - ✅ **Memory:** MongoDB Atlas
 
 Ranked by gemma-4-31b-it.
