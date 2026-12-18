@@ -1,4 +1,4 @@
-# 🦥 Sloth Scout brief: Thursday, December 17, 2026
+# 🦥 Sloth Scout brief: Friday, December 18, 2026
 
 > ⚠️ Skipped this run: Browserbase reading. See Sources at the bottom.
 
@@ -6,7 +6,12 @@
 
 ### Bounties
 
-No new good-fit bounties today.
+#### 1. TokenPocket Holiday Creator Challenge 🎁
+- **Reward:** 1,000 USDC   **Deadline:** 2027-01-04
+- **Fit:** 9/10. This is a great match for your skills in X threads and visual assets, uses your preferred reward currency, and is open to your location.
+- **Effort:** medium
+- **Scam risk:** medium. The sponsor is not verified by Superteam, which is a noted red flag.
+- **Link:** https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
 
 ### Hackathons
 
@@ -27,27 +32,25 @@ From earlier briefs, still accepting entries:
 
 ## Notes
 
-- Poor fits (score under 5): 19.
+- Poor fits (score under 5): 18.
 - Not open to your region (Malaysia, Ukraine), so not ranked: 2.
-- Couldn't rank 1 (will retry next run): TokenPocket Holiday Creator Challenge 🎁.
 
 ## Unverified leads
 
 Found by search but missing a reward or deadline, so not ranked. Check these by hand.
 
 - [Gnome Tavern Hackathon | Gno.land](https://dorahacks.io/hackathon/gnome-tavern) (dorahacks.io): not opened in the browser this run
-- [Bytex Open-Source Trading Engine Hackathon](https://dorahacks.io/hackathon/bytex-trading-engine) (dorahacks.io): not opened in the browser this run
 - [Bug Bounty Program v2.0 | Intersect - Open Source ...](https://committees.docs.intersectmbo.org/intersect-open-source-committee/about/paid-open-source-model-posm/bug-bounty-program) (committees.docs.intersectmbo.org): not opened in the browser this run
 - [Ava Labs Bug Bounty Scope](https://immunefi.com/bug-bounty/avalabs/scope/) (immunefi.com): not opened in the browser this run
 - [Bug Bounty - Closure Notice](https://docs.chaingpt.org/bug-bounty) (docs.chaingpt.org): not opened in the browser this run
 
 ## Sources
 
-- ✅ **Superteam Earn:** 8 open bounties (15.1s)
-- ✅ **Devpost:** 22 open online Blockchain or AI/ML hackathons (0.3s)
-- ✅ **SerpApi search:** 5 new listing links from 4 searches (4.6s)
+- ✅ **Superteam Earn:** 8 open bounties (15.3s)
+- ✅ **Devpost:** 21 open online Blockchain or AI/ML hackathons (0.3s)
+- ✅ **SerpApi search:** 4 new listing links from 4 searches (11.4s)
 - ⚠️ **Browserbase reading: skipped.** Couldn't start a Browserbase browser (BrowserbaseSessionError: Failed to create a Browserbase session).
-- ✅ **ElevenLabs audio:** site/brief.mp3, 494 characters (1.1s)
+- ✅ **ElevenLabs audio:** site/brief.mp3, 356 characters (0.8s)
 - ✅ **Memory:** MongoDB Atlas
 
 Ranked by gemma-4-31b-it.

@@ -1,5 +1,5 @@
 {
-  "found_at": "2026-12-17T12:34:53+00:00",
+  "found_at": "2026-12-18T12:09:55+00:00",
   "verified": [],
   "unverified": [
     {
@@ -8,15 +8,6 @@
       "title": "Gnome Tavern Hackathon | Gno.land",
       "snippet": "A quest board where the bounty is locked in GNOT escrow before work starts — settled by approval, by silence, or by arbiter split, never twice.",
       "link": "https://dorahacks.io/hackathon/gnome-tavern",
-      "query": "site:dorahacks.io/hackathon bounty",
-      "why_unverified": "not opened in the browser this run"
-    },
-    {
-      "kind": "lead",
-      "source": "dorahacks.io",
-      "title": "Bytex Open-Source Trading Engine Hackathon",
-      "snippet": "Bytex is an open-source algorithmic trading engine for .NET: you write a strategy once and run the same code in backtest, sandbox and live trading on Binance, ...",
-      "link": "https://dorahacks.io/hackathon/bytex-trading-engine",
       "query": "site:dorahacks.io/hackathon bounty",
       "why_unverified": "not opened in the browser this run"
     },
