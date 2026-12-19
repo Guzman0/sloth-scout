@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T12:10:13+00:00",
+  "fetched_at": "2026-12-19T11:38:05+00:00",
   "source": "https://devpost.com/api/hackathons",
   "hackathons": [
     {
@@ -16,7 +16,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 11536,
+      "registrations": 11754,
       "link": "https://codegeist2026.devpost.com/"
     },
     {
@@ -33,7 +33,7 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 7099,
+      "registrations": 7274,
       "link": "https://cognizant-agenticweb.devpost.com/"
     },
     {
@@ -50,7 +50,7 @@
         "Voice skills"
       ],
       "online": true,
-      "registrations": 5272,
+      "registrations": 5618,
       "link": "https://twilio.devpost.com/"
     },
     {
@@ -67,25 +67,8 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 4077,
+      "registrations": 4259,
       "link": "https://cloud9.devpost.com/"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "Arbiter Hacks V1",
-      "sponsor": "Arbiter ",
-      "prize_total": "$7,800",
-      "deadline": "2026-12-21",
-      "dates": "Oct 20 - Dec 21, 2026",
-      "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Open Ended"
-      ],
-      "online": true,
-      "registrations": 2586,
-      "link": "https://arbiter-hacks-v1.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -101,8 +84,25 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1361,
+      "registrations": 1418,
       "link": "https://pico-space-program.devpost.com/"
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "Arbiter Hacks V1",
+      "sponsor": "Arbiter ",
+      "prize_total": "$7,800",
+      "deadline": "2026-12-21",
+      "dates": "Oct 20 - Dec 21, 2026",
+      "themes": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Open Ended"
+      ],
+      "online": true,
+      "registrations": 2637,
+      "link": "https://arbiter-hacks-v1.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -118,7 +118,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 1667,
+      "registrations": 1703,
       "link": "https://genhacks-open.devpost.com/"
     },
     {
@@ -135,7 +135,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 1519,
+      "registrations": 1542,
       "link": "https://slayy-hacks.devpost.com/"
     },
     {
@@ -152,7 +152,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1234,
+      "registrations": 1246,
       "link": "https://code-for-humanity.devpost.com/"
     },
     {
@@ -169,42 +169,25 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1080,
+      "registrations": 1125,
       "link": "https://zyrelyx-global-ai-hackathon.devpost.com/"
     },
     {
       "kind": "hackathon",
       "source": "Devpost",
-      "title": "AI Agents for Founders Challenge — HETIC 2026",
-      "sponsor": "HETIC",
-      "prize_total": "€1,000",
-      "deadline": "2026-12-18",
-      "dates": "Nov 04 - Dec 18, 2026",
+      "title": "Nebius AI Builder Hackathon",
+      "sponsor": "nebius",
+      "prize_total": "$50,000",
+      "deadline": "2027-03-11",
+      "dates": "Dec 18, 2026 - Mar 11, 2027",
       "themes": [
-        "Low/No Code",
         "Machine Learning/AI",
-        "Productivity"
-      ],
-      "online": true,
-      "registrations": 1030,
-      "link": "https://ai-agents-founders-hetic-26.devpost.com/"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "Syntax Summit",
-      "sponsor": "Student Organization",
-      "prize_total": "$0",
-      "deadline": "2027-01-14",
-      "dates": "Jul 18, 2026 - Jan 14, 2027",
-      "themes": [
-        "DevOps",
-        "Machine Learning/AI",
+        "Beginner Friendly",
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 554,
-      "link": "https://syntax-summit.devpost.com/"
+      "registrations": 256,
+      "link": "https://nebiusaibuilderhackathon.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -220,8 +203,25 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 527,
+      "registrations": 562,
       "link": "https://hackthefashion-global-26.devpost.com/"
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "Syntax Summit",
+      "sponsor": "Student Organization",
+      "prize_total": "$0",
+      "deadline": "2027-01-14",
+      "dates": "Jul 18, 2026 - Jan 14, 2027",
+      "themes": [
+        "DevOps",
+        "Machine Learning/AI",
+        "Robotic Process Automation"
+      ],
+      "online": true,
+      "registrations": 556,
+      "link": "https://syntax-summit.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -237,7 +237,7 @@
         "Low/No Code"
       ],
       "online": true,
-      "registrations": 423,
+      "registrations": 430,
       "link": "https://frontier26.devpost.com/"
     },
     {
@@ -254,7 +254,7 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 374,
+      "registrations": 416,
       "link": "https://constructed-2026.devpost.com/"
     },
     {
@@ -270,8 +270,25 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 263,
+      "registrations": 275,
       "link": "https://hackstead.devpost.com/"
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "OVO Hack 48",
+      "sponsor": "Ovo Talent",
+      "prize_total": "$0",
+      "deadline": "2026-12-20",
+      "dates": "Dec 18 - 20, 2026",
+      "themes": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Productivity"
+      ],
+      "online": true,
+      "registrations": 246,
+      "link": "https://ovo-hack-48.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -287,7 +304,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 121,
+      "registrations": 127,
       "link": "https://hackrise-26.devpost.com/"
     },
     {
@@ -304,7 +321,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 66,
+      "registrations": 72,
       "link": "https://ai-in-finance-investing.devpost.com/"
     },
     {
@@ -321,7 +338,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 62,
+      "registrations": 68,
       "link": "https://neuroai-hackathon.devpost.com/"
     },
     {
@@ -338,7 +355,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 62,
+      "registrations": 66,
       "link": "https://agentra-2k26.devpost.com/"
     },
     {
@@ -353,7 +370,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 44,
+      "registrations": 55,
       "link": "https://csai-research-winter-26.devpost.com/"
     }
   ]
