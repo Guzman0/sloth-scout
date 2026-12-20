@@ -1,4 +1,4 @@
-# 🦥 Sloth Scout brief: Saturday, December 19, 2026
+# 🦥 Sloth Scout brief: Sunday, December 20, 2026
 
 > ⚠️ Skipped this run: Browserbase reading. See Sources at the bottom.
 
@@ -35,17 +35,16 @@ From earlier briefs, still accepting entries:
 Found by search but missing a reward or deadline, so not ranked. Check these by hand.
 
 - [Gnome Tavern Hackathon | Gno.land](https://dorahacks.io/hackathon/gnome-tavern) (dorahacks.io): not opened in the browser this run
-- [Web3 Bug Bounty Hunting In The AI Era - Undercode Testing](https://t.co/U306cmoC7F) (t.co): not opened in the browser this run
 - [Ava Labs Bug Bounty Scope](https://immunefi.com/bug-bounty/avalabs/scope/) (immunefi.com): not opened in the browser this run
 - [Bug Bounty - Closure Notice](https://docs.chaingpt.org/bug-bounty) (docs.chaingpt.org): not opened in the browser this run
 
 ## Sources
 
-- ✅ **Superteam Earn:** 8 open bounties (15.9s)
-- ✅ **Devpost:** 22 open online Blockchain or AI/ML hackathons (0.3s)
-- ✅ **SerpApi search:** 4 new listing links from 4 searches (43.6s)
+- ✅ **Superteam Earn:** 8 open bounties (14.9s)
+- ✅ **Devpost:** 22 open online Blockchain or AI/ML hackathons (0.2s)
+- ✅ **SerpApi search:** 3 new listing links from 4 searches (4.3s)
 - ⚠️ **Browserbase reading: skipped.** Couldn't start a Browserbase browser (BrowserbaseSessionError: Failed to create a Browserbase session).
-- ✅ **ElevenLabs audio:** site/brief.mp3, 514 characters (1.0s)
+- ✅ **ElevenLabs audio:** site/brief.mp3, 512 characters (1.0s)
 - ✅ **Memory:** MongoDB Atlas
 
 Ranked by gemma-4-31b-it.

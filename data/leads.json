@@ -1,5 +1,5 @@
 {
-  "found_at": "2026-12-19T11:37:47+00:00",
+  "found_at": "2026-12-20T11:46:04+00:00",
   "verified": [],
   "unverified": [
     {
@@ -13,18 +13,9 @@
     },
     {
       "kind": "lead",
-      "source": "t.co",
-      "title": "Web3 Bug Bounty Hunting In The AI Era - Undercode Testing",
-      "snippet": "Over-reliance on unverified AI output or chasing low-impact automated findings will increase duplicate submissions, triage friction, and researcher burnout ...",
-      "link": "https://t.co/U306cmoC7F",
-      "query": "web3 content bounty open submissions",
-      "why_unverified": "not opened in the browser this run"
-    },
-    {
-      "kind": "lead",
       "source": "immunefi.com",
       "title": "Ava Labs Bug Bounty Scope",
-      "snippet": "Ava Labs bug bounty on Immunefi. high-performance solutions for Web3, Bounty $10,000 Live Since 04 December 2023. Submit a Bug Name Core ・ open source code, ...",
+      "snippet": "Assets in scope, impacts and rewards for the Ava Labs bug bounty on Immunefi.",
       "link": "https://immunefi.com/bug-bounty/avalabs/scope/",
       "query": "web3 content bounty open submissions",
       "why_unverified": "not opened in the browser this run"

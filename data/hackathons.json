@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T11:38:05+00:00",
+  "fetched_at": "2026-12-20T11:46:21+00:00",
   "source": "https://devpost.com/api/hackathons",
   "hackathons": [
     {
@@ -16,7 +16,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 11754,
+      "registrations": 12009,
       "link": "https://codegeist2026.devpost.com/"
     },
     {
@@ -33,7 +33,7 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 7274,
+      "registrations": 7464,
       "link": "https://cognizant-agenticweb.devpost.com/"
     },
     {
@@ -50,7 +50,7 @@
         "Voice skills"
       ],
       "online": true,
-      "registrations": 5618,
+      "registrations": 5884,
       "link": "https://twilio.devpost.com/"
     },
     {
@@ -67,25 +67,8 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 4259,
+      "registrations": 4414,
       "link": "https://cloud9.devpost.com/"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "Build with AI - PICO Space Program",
-      "sponsor": "XR Bootcamp",
-      "prize_total": "$65,000",
-      "deadline": "2027-02-01",
-      "dates": "Nov 18, 2026 - Feb 01, 2027",
-      "themes": [
-        "AR/VR",
-        "Machine Learning/AI",
-        "Web"
-      ],
-      "online": true,
-      "registrations": 1418,
-      "link": "https://pico-space-program.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -101,8 +84,25 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 2637,
+      "registrations": 2717,
       "link": "https://arbiter-hacks-v1.devpost.com/"
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "Build with AI - PICO Space Program",
+      "sponsor": "XR Bootcamp",
+      "prize_total": "$65,000",
+      "deadline": "2027-02-01",
+      "dates": "Nov 18, 2026 - Feb 01, 2027",
+      "themes": [
+        "AR/VR",
+        "Machine Learning/AI",
+        "Web"
+      ],
+      "online": true,
+      "registrations": 1448,
+      "link": "https://pico-space-program.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -118,7 +118,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 1703,
+      "registrations": 1745,
       "link": "https://genhacks-open.devpost.com/"
     },
     {
@@ -135,7 +135,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 1542,
+      "registrations": 1583,
       "link": "https://slayy-hacks.devpost.com/"
     },
     {
@@ -152,7 +152,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1246,
+      "registrations": 1255,
       "link": "https://code-for-humanity.devpost.com/"
     },
     {
@@ -169,7 +169,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1125,
+      "registrations": 1155,
       "link": "https://zyrelyx-global-ai-hackathon.devpost.com/"
     },
     {
@@ -186,7 +186,7 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 256,
+      "registrations": 466,
       "link": "https://nebiusaibuilderhackathon.devpost.com/"
     },
     {
@@ -203,7 +203,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 562,
+      "registrations": 605,
       "link": "https://hackthefashion-global-26.devpost.com/"
     },
     {
@@ -220,25 +220,8 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 556,
+      "registrations": 559,
       "link": "https://syntax-summit.devpost.com/"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "FRONTIER//26",
-      "sponsor": "LoveHack",
-      "prize_total": "$0",
-      "deadline": "2026-12-24",
-      "dates": "Dec 04 - 24, 2026",
-      "themes": [
-        "Machine Learning/AI",
-        "Beginner Friendly",
-        "Low/No Code"
-      ],
-      "online": true,
-      "registrations": 430,
-      "link": "https://frontier26.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -254,8 +237,25 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 416,
+      "registrations": 460,
       "link": "https://constructed-2026.devpost.com/"
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "FRONTIER//26",
+      "sponsor": "LoveHack",
+      "prize_total": "$0",
+      "deadline": "2026-12-24",
+      "dates": "Dec 04 - 24, 2026",
+      "themes": [
+        "Machine Learning/AI",
+        "Beginner Friendly",
+        "Low/No Code"
+      ],
+      "online": true,
+      "registrations": 437,
+      "link": "https://frontier26.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -270,7 +270,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 275,
+      "registrations": 291,
       "link": "https://hackstead.devpost.com/"
     },
     {
@@ -287,7 +287,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 246,
+      "registrations": 264,
       "link": "https://ovo-hack-48.devpost.com/"
     },
     {
@@ -304,7 +304,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 127,
+      "registrations": 129,
       "link": "https://hackrise-26.devpost.com/"
     },
     {
@@ -321,7 +321,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 72,
+      "registrations": 82,
       "link": "https://ai-in-finance-investing.devpost.com/"
     },
     {
@@ -338,7 +338,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 68,
+      "registrations": 77,
       "link": "https://neuroai-hackathon.devpost.com/"
     },
     {
@@ -355,7 +355,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 66,
+      "registrations": 71,
       "link": "https://agentra-2k26.devpost.com/"
     },
     {
@@ -370,7 +370,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 55,
+      "registrations": 60,
       "link": "https://csai-research-winter-26.devpost.com/"
     }
   ]

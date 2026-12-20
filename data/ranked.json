@@ -1,5 +1,5 @@
 {
-  "ranked_at": "2026-12-19T11:43:47+00:00",
+  "ranked_at": "2026-12-20T11:46:31+00:00",
   "model": "models/gemma-4-31b-it",
   "fingerprint": "83a608da9e68c635",
   "ranked": [
@@ -160,7 +160,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 55,
+      "registrations": 60,
       "link": "https://csai-research-winter-26.devpost.com/",
       "fit_score": 7,
       "reason": "The research focus aligns well with your strengths in analysis and reporting, and it is open globally.",
@@ -182,7 +182,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 1542,
+      "registrations": 1583,
       "link": "https://slayy-hacks.devpost.com/",
       "fit_score": 6,
       "reason": "The 'Open Ended' and 'Beginner Friendly' themes allow you to apply your research and UX skills, though hackathons typically favor developers.",
@@ -204,7 +204,7 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 7274,
+      "registrations": 7464,
       "link": "https://cognizant-agenticweb.devpost.com/",
       "fit_score": 5,
       "reason": "The 'Agentic Web' theme likely requires technical development you avoid, though your research and UX skills could support a project.",
@@ -226,7 +226,7 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 2637,
+      "registrations": 2717,
       "link": "https://arbiter-hacks-v1.devpost.com/",
       "fit_score": 5,
       "reason": "The 'Open Ended' and 'Beginner Friendly' themes may allow for your UX and research skills, but most hackathons require a technical prototype you aren't comfortable building.",
@@ -248,7 +248,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1418,
+      "registrations": 1448,
       "link": "https://pico-space-program.devpost.com/",
       "fit_score": 4,
       "reason": "This is a 'Build' hackathon focused on AI and XR, which conflicts with your preference against heavy development.",
@@ -270,7 +270,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 562,
+      "registrations": 605,
       "link": "https://hackthefashion-global-26.devpost.com/",
       "fit_score": 4,
       "reason": "You are a researcher and content creator, but hackathons typically require technical builds which fall under your 'not for me' skills.",
@@ -292,7 +292,7 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 416,
+      "registrations": 460,
       "link": "https://constructed-2026.devpost.com/",
       "fit_score": 4,
       "reason": "Hackathons typically require building a functional prototype, which conflicts with your preference against heavy development.",
@@ -313,7 +313,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 275,
+      "registrations": 291,
       "link": "https://hackstead.devpost.com/",
       "fit_score": 4,
       "reason": "Hackathons typically require building a prototype, which conflicts with your lack of development skills, though the 'Beginner Friendly' tag may allow for your UX and product analysis strengths.",
@@ -367,7 +367,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 11754,
+      "registrations": 12009,
       "link": "https://codegeist2026.devpost.com/",
       "fit_score": 3,
       "reason": "This is a coding-centric hackathon which conflicts with your lack of development skills, although your UX and research strengths could be useful if you joined a team.",
@@ -389,7 +389,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 4259,
+      "registrations": 4414,
       "link": "https://cloud9.devpost.com/",
       "fit_score": 3,
       "reason": "The themes are highly technical and likely require the coding skills you've listed as 'Not for me'.",
@@ -411,7 +411,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 1703,
+      "registrations": 1745,
       "link": "https://genhacks-open.devpost.com/",
       "fit_score": 3,
       "reason": "The themes (IoT, AI) are highly technical and development-focused, which conflicts with your 'Not for me' list.",
@@ -433,7 +433,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1125,
+      "registrations": 1155,
       "link": "https://zyrelyx-global-ai-hackathon.devpost.com/",
       "fit_score": 3,
       "reason": "Hackathons typically require technical development and prototyping, which you've listed as not for you.",
@@ -455,7 +455,7 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 256,
+      "registrations": 466,
       "link": "https://nebiusaibuilderhackathon.devpost.com/",
       "fit_score": 3,
       "reason": "This is a 'Builder' hackathon focused on AI and RPA, which requires technical development skills you've listed as 'Not for me'.",
@@ -477,7 +477,7 @@
         "Low/No Code"
       ],
       "online": true,
-      "registrations": 430,
+      "registrations": 437,
       "link": "https://frontier26.devpost.com/",
       "fit_score": 3,
       "reason": "The Low/No Code theme fits your profile, but the $0 prize pool is a major dealbreaker for your reward preferences.",
@@ -499,7 +499,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 68,
+      "registrations": 77,
       "link": "https://neuroai-hackathon.devpost.com/",
       "fit_score": 3,
       "reason": "The themes are technical and likely require the coding skills you avoid, and the prize pool is extremely low.",
@@ -521,7 +521,7 @@
         "Voice skills"
       ],
       "online": true,
-      "registrations": 5618,
+      "registrations": 5884,
       "link": "https://twilio.devpost.com/",
       "fit_score": 2,
       "reason": "This is a technical AI and voice development hackathon, which requires the coding skills you've explicitly listed as 'Not for me'.",
@@ -543,7 +543,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 127,
+      "registrations": 129,
       "link": "https://hackrise-26.devpost.com/",
       "fit_score": 2,
       "reason": "The themes are purely technical (DevOps, AI, Web) which clash with your non-dev profile, and the prize is extremely low.",
@@ -565,7 +565,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 66,
+      "registrations": 71,
       "link": "https://agentra-2k26.devpost.com/",
       "fit_score": 2,
       "reason": "The prize pool is $0 and hackathons typically require the heavy development skills you've listed as 'Not for me'.",
@@ -623,7 +623,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1246,
+      "registrations": 1255,
       "link": "https://code-for-humanity.devpost.com/",
       "fit_score": 1,
       "reason": "The prize is $0 and the focus on 'coding' doesn't align with your research and content strengths.",
@@ -645,7 +645,7 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 556,
+      "registrations": 559,
       "link": "https://syntax-summit.devpost.com/",
       "fit_score": 1,
       "reason": "The themes are highly technical (DevOps, AI, RPA) and there is no monetary reward, neither of which align with your skills or preferences.",
@@ -667,7 +667,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 246,
+      "registrations": 264,
       "link": "https://ovo-hack-48.devpost.com/",
       "fit_score": 1,
       "reason": "The prize pool is $0, which fails your reward preferences, and the themes likely require building rather than your research and content skills.",
@@ -689,7 +689,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 72,
+      "registrations": 82,
       "link": "https://ai-in-finance-investing.devpost.com/",
       "fit_score": 1,
       "reason": "There is no prize money offered, and hackathons typically require technical builds that fall outside your skill set.",
