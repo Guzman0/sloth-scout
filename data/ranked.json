@@ -1,5 +1,5 @@
 {
-  "ranked_at": "2026-12-20T11:46:31+00:00",
+  "ranked_at": "2026-12-21T14:40:59+00:00",
   "model": "models/gemma-4-31b-it",
   "fingerprint": "83a608da9e68c635",
   "ranked": [
@@ -160,7 +160,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 60,
+      "registrations": 66,
       "link": "https://csai-research-winter-26.devpost.com/",
       "fit_score": 7,
       "reason": "The research focus aligns well with your strengths in analysis and reporting, and it is open globally.",
@@ -182,7 +182,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 1583,
+      "registrations": 1667,
       "link": "https://slayy-hacks.devpost.com/",
       "fit_score": 6,
       "reason": "The 'Open Ended' and 'Beginner Friendly' themes allow you to apply your research and UX skills, though hackathons typically favor developers.",
@@ -204,35 +204,13 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 7464,
+      "registrations": 7698,
       "link": "https://cognizant-agenticweb.devpost.com/",
       "fit_score": 5,
       "reason": "The 'Agentic Web' theme likely requires technical development you avoid, though your research and UX skills could support a project.",
       "effort": "high",
       "scam_risk": "low",
       "scam_reason": "Cognizant is a well-known and reputable global corporation."
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "Arbiter Hacks V1",
-      "sponsor": "Arbiter ",
-      "prize_total": "$7,800",
-      "deadline": "2026-12-21",
-      "dates": "Oct 20 - Dec 21, 2026",
-      "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Open Ended"
-      ],
-      "online": true,
-      "registrations": 2717,
-      "link": "https://arbiter-hacks-v1.devpost.com/",
-      "fit_score": 5,
-      "reason": "The 'Open Ended' and 'Beginner Friendly' themes may allow for your UX and research skills, but most hackathons require a technical prototype you aren't comfortable building.",
-      "effort": "high",
-      "scam_risk": "low",
-      "scam_reason": "Hosted on Devpost, which is a reputable and standard platform for Web3 hackathons."
     },
     {
       "kind": "hackathon",
@@ -248,13 +226,35 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1448,
+      "registrations": 1529,
       "link": "https://pico-space-program.devpost.com/",
       "fit_score": 4,
       "reason": "This is a 'Build' hackathon focused on AI and XR, which conflicts with your preference against heavy development.",
       "effort": "high",
       "scam_risk": "low",
       "scam_reason": "Hosted on Devpost by a recognized XR organization."
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "ForgeHacks December 2026",
+      "sponsor": "ForgeHacks",
+      "prize_total": "$30,901",
+      "deadline": "2026-12-27",
+      "dates": "Dec 20 - 27, 2026",
+      "themes": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Social Good"
+      ],
+      "online": true,
+      "registrations": 1776,
+      "link": "https://forgehacks-december-2026.devpost.com/",
+      "fit_score": 4,
+      "reason": "Hackathons are typically developer-focused, but the 'Beginner Friendly' theme may allow you to contribute your UX and research skills.",
+      "effort": "high",
+      "scam_risk": "low",
+      "scam_reason": "The event is hosted on Devpost, a reputable and standard platform for hackathons."
     },
     {
       "kind": "hackathon",
@@ -270,7 +270,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 605,
+      "registrations": 659,
       "link": "https://hackthefashion-global-26.devpost.com/",
       "fit_score": 4,
       "reason": "You are a researcher and content creator, but hackathons typically require technical builds which fall under your 'not for me' skills.",
@@ -292,34 +292,13 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 460,
+      "registrations": 522,
       "link": "https://constructed-2026.devpost.com/",
       "fit_score": 4,
       "reason": "Hackathons typically require building a functional prototype, which conflicts with your preference against heavy development.",
       "effort": "high",
       "scam_risk": "low",
       "scam_reason": "The event is hosted on Devpost, a reputable and standard platform for hackathons."
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "Hackstead: Winterfest",
-      "sponsor": "Hackstead",
-      "prize_total": "$2,930",
-      "deadline": "2026-12-20",
-      "dates": "Dec 06 - 20, 2026",
-      "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI"
-      ],
-      "online": true,
-      "registrations": 291,
-      "link": "https://hackstead.devpost.com/",
-      "fit_score": 4,
-      "reason": "Hackathons typically require building a prototype, which conflicts with your lack of development skills, though the 'Beginner Friendly' tag may allow for your UX and product analysis strengths.",
-      "effort": "high",
-      "scam_risk": "low",
-      "scam_reason": "The event is hosted on Devpost, which is a reputable and standard platform for hackathons."
     },
     {
       "kind": "bounty",
@@ -367,7 +346,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 12009,
+      "registrations": 12367,
       "link": "https://codegeist2026.devpost.com/",
       "fit_score": 3,
       "reason": "This is a coding-centric hackathon which conflicts with your lack of development skills, although your UX and research strengths could be useful if you joined a team.",
@@ -389,7 +368,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 4414,
+      "registrations": 4758,
       "link": "https://cloud9.devpost.com/",
       "fit_score": 3,
       "reason": "The themes are highly technical and likely require the coding skills you've listed as 'Not for me'.",
@@ -411,7 +390,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 1745,
+      "registrations": 1822,
       "link": "https://genhacks-open.devpost.com/",
       "fit_score": 3,
       "reason": "The themes (IoT, AI) are highly technical and development-focused, which conflicts with your 'Not for me' list.",
@@ -433,7 +412,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1155,
+      "registrations": 1217,
       "link": "https://zyrelyx-global-ai-hackathon.devpost.com/",
       "fit_score": 3,
       "reason": "Hackathons typically require technical development and prototyping, which you've listed as not for you.",
@@ -455,7 +434,7 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 466,
+      "registrations": 683,
       "link": "https://nebiusaibuilderhackathon.devpost.com/",
       "fit_score": 3,
       "reason": "This is a 'Builder' hackathon focused on AI and RPA, which requires technical development skills you've listed as 'Not for me'.",
@@ -477,7 +456,7 @@
         "Low/No Code"
       ],
       "online": true,
-      "registrations": 437,
+      "registrations": 451,
       "link": "https://frontier26.devpost.com/",
       "fit_score": 3,
       "reason": "The Low/No Code theme fits your profile, but the $0 prize pool is a major dealbreaker for your reward preferences.",
@@ -499,7 +478,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 77,
+      "registrations": 88,
       "link": "https://neuroai-hackathon.devpost.com/",
       "fit_score": 3,
       "reason": "The themes are technical and likely require the coding skills you avoid, and the prize pool is extremely low.",
@@ -521,7 +500,7 @@
         "Voice skills"
       ],
       "online": true,
-      "registrations": 5884,
+      "registrations": 6269,
       "link": "https://twilio.devpost.com/",
       "fit_score": 2,
       "reason": "This is a technical AI and voice development hackathon, which requires the coding skills you've explicitly listed as 'Not for me'.",
@@ -543,7 +522,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 129,
+      "registrations": 139,
       "link": "https://hackrise-26.devpost.com/",
       "fit_score": 2,
       "reason": "The themes are purely technical (DevOps, AI, Web) which clash with your non-dev profile, and the prize is extremely low.",
@@ -565,7 +544,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 71,
+      "registrations": 76,
       "link": "https://agentra-2k26.devpost.com/",
       "fit_score": 2,
       "reason": "The prize pool is $0 and hackathons typically require the heavy development skills you've listed as 'Not for me'.",
@@ -623,7 +602,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1255,
+      "registrations": 1273,
       "link": "https://code-for-humanity.devpost.com/",
       "fit_score": 1,
       "reason": "The prize is $0 and the focus on 'coding' doesn't align with your research and content strengths.",
@@ -645,35 +624,13 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 559,
+      "registrations": 563,
       "link": "https://syntax-summit.devpost.com/",
       "fit_score": 1,
       "reason": "The themes are highly technical (DevOps, AI, RPA) and there is no monetary reward, neither of which align with your skills or preferences.",
       "effort": "high",
       "scam_risk": "low",
       "scam_reason": "It appears to be a non-monetary student event for learning purposes."
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "OVO Hack 48",
-      "sponsor": "Ovo Talent",
-      "prize_total": "$0",
-      "deadline": "2026-12-20",
-      "dates": "Dec 18 - 20, 2026",
-      "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Productivity"
-      ],
-      "online": true,
-      "registrations": 264,
-      "link": "https://ovo-hack-48.devpost.com/",
-      "fit_score": 1,
-      "reason": "The prize pool is $0, which fails your reward preferences, and the themes likely require building rather than your research and content skills.",
-      "effort": "medium",
-      "scam_risk": "medium",
-      "scam_reason": "The lack of a description and a $0 prize pool make the legitimacy and purpose of the event unclear."
     },
     {
       "kind": "hackathon",
@@ -689,7 +646,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 82,
+      "registrations": 96,
       "link": "https://ai-in-finance-investing.devpost.com/",
       "fit_score": 1,
       "reason": "There is no prize money offered, and hackathons typically require technical builds that fall outside your skill set.",
@@ -698,7 +655,44 @@
       "scam_reason": "The prize pool is $0 and the organizer's name (Health AI) does not align with the finance theme."
     }
   ],
-  "skipped": [],
+  "skipped": [
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "Global FinTech Innovation Challenge 2026",
+      "sponsor": "GlobalInnovationLeague",
+      "prize_total": "$0",
+      "deadline": "2026-12-27",
+      "dates": "Dec 20 - 27, 2026",
+      "themes": [
+        "Beginner Friendly",
+        "Fintech",
+        "Machine Learning/AI"
+      ],
+      "online": true,
+      "registrations": 185,
+      "link": "https://global-fintech-2026.devpost.com/",
+      "skip_reason": "Gemini API still busy (503) after 3 retries"
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "checkpoint x lineage — unfinished business",
+      "sponsor": "Checkpoint",
+      "prize_total": "$25,563",
+      "deadline": "2026-12-27",
+      "dates": "Dec 21 - 27, 2026",
+      "themes": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Open Ended"
+      ],
+      "online": true,
+      "registrations": 58,
+      "link": "https://checkpoint-x-lineage.devpost.com/",
+      "skip_reason": "Gemini API still busy (503) after 3 retries"
+    }
+  ],
   "not_eligible": [
     {
       "title": "A Deep Dive into How Non-Web3 Businesses Can Raise Funds on Solana",

@@ -1,5 +1,5 @@
 {
-  "found_at": "2026-12-20T11:46:04+00:00",
+  "found_at": "2026-12-21T14:31:19+00:00",
   "verified": [],
   "unverified": [
     {
@@ -15,8 +15,17 @@
       "kind": "lead",
       "source": "immunefi.com",
       "title": "Ava Labs Bug Bounty Scope",
-      "snippet": "Assets in scope, impacts and rewards for the Ava Labs bug bounty on Immunefi.",
+      "snippet": "Ava Labs bug bounty on Immunefi. high-performance solutions for Web3, Bounty $10,000 Live Since 04 December 2023. Submit a Bug Name Core ・ open source code, ...",
       "link": "https://immunefi.com/bug-bounty/avalabs/scope/",
+      "query": "web3 content bounty open submissions",
+      "why_unverified": "not opened in the browser this run"
+    },
+    {
+      "kind": "lead",
+      "source": "bugcrowd.com",
+      "title": "Bug Bounty: Electroneum Smart Chain (ETN-SC)",
+      "snippet": "75% of submissions are accepted or rejected within 13 days in last 3 months Average payout $321.42 last 3 months Program",
+      "link": "https://bugcrowd.com/engagements/smartchain-mbb-og",
       "query": "web3 content bounty open submissions",
       "why_unverified": "not opened in the browser this run"
     },
