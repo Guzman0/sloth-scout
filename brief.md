@@ -1,4 +1,4 @@
-# 🦥 Sloth Scout brief: Wednesday, December 23, 2026
+# 🦥 Sloth Scout brief: Thursday, December 24, 2026
 
 > ⚠️ Skipped this run: Browserbase reading. See Sources at the bottom.
 
@@ -28,24 +28,23 @@ From earlier briefs, still accepting entries:
 ## Notes
 
 - Poor fits (score under 5): 22.
-- Not open to your region (Malaysia), so not ranked: 1.
+- Not open to your region (Malaysia, Ukraine), so not ranked: 2.
 - Couldn't rank 2 (will retry next run): Build with AI - PICO Space Program; Learn AR with SPECS.
 
 ## Unverified leads
 
 Found by search but missing a reward or deadline, so not ranked. Check these by hand.
 
-- [Web3 Gigs, Bounties & Ways to Earn](https://www.maneki.work/gigs) (maneki.work): not opened in the browser this run
-- [Chainlink Bug Bounty Scope](https://immunefi.com/bug-bounty/chainlink/scope/) (immunefi.com): not opened in the browser this run
 - [Bug Bounty: Electroneum Smart Chain (ETN-SC)](https://bugcrowd.com/engagements/smartchain-mbb-og) (bugcrowd.com): not opened in the browser this run
+- [Bug Bounty - Closure Notice](https://docs.chaingpt.org/bug-bounty) (docs.chaingpt.org): not opened in the browser this run
 
 ## Sources
 
-- ✅ **Superteam Earn:** 7 open bounties (12.9s)
-- ✅ **Devpost:** 26 open online Blockchain or AI/ML hackathons (0.3s)
-- ✅ **SerpApi search:** 3 new listing links from 4 searches (12.4s)
+- ✅ **Superteam Earn:** 8 open bounties (14.8s)
+- ✅ **Devpost:** 26 open online Blockchain or AI/ML hackathons (0.4s)
+- ✅ **SerpApi search:** 2 new listing links from 4 searches (11.0s)
 - ⚠️ **Browserbase reading: skipped.** Couldn't start a Browserbase browser (BrowserbaseSessionError: Failed to create a Browserbase session).
-- ✅ **ElevenLabs audio:** site/brief.mp3, 515 characters (0.6s)
+- ✅ **ElevenLabs audio:** site/brief.mp3, 514 characters (1.1s)
 - ✅ **Memory:** MongoDB Atlas
 
 Ranked by gemma-4-31b-it.

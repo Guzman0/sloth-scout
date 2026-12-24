@@ -1,5 +1,5 @@
 {
-  "ranked_at": "2026-12-23T13:26:38+00:00",
+  "ranked_at": "2026-12-24T13:31:21+00:00",
   "model": "models/gemma-4-31b-it",
   "fingerprint": "83a608da9e68c635",
   "ranked": [
@@ -160,7 +160,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 81,
+      "registrations": 84,
       "link": "https://csai-research-winter-26.devpost.com/",
       "fit_score": 7,
       "reason": "The research focus aligns well with your strengths in analysis and reporting, and it is open globally.",
@@ -182,7 +182,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 1782,
+      "registrations": 1835,
       "link": "https://slayy-hacks.devpost.com/",
       "fit_score": 6,
       "reason": "The 'Open Ended' and 'Beginner Friendly' themes allow you to apply your research and UX skills, though hackathons typically favor developers.",
@@ -204,7 +204,7 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 114,
+      "registrations": 139,
       "link": "https://checkpoint-x-lineage.devpost.com/",
       "fit_score": 6,
       "reason": "The 'Open Ended' and 'Beginner Friendly' themes allow for your research and UX skills, though it may lean technical.",
@@ -226,7 +226,7 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 8375,
+      "registrations": 8739,
       "link": "https://cognizant-agenticweb.devpost.com/",
       "fit_score": 5,
       "reason": "The 'Agentic Web' theme likely requires technical development you avoid, though your research and UX skills could support a project.",
@@ -248,7 +248,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 749,
+      "registrations": 794,
       "link": "https://hackthefashion-global-26.devpost.com/",
       "fit_score": 4,
       "reason": "You are a researcher and content creator, but hackathons typically require technical builds which fall under your 'not for me' skills.",
@@ -270,7 +270,7 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 600,
+      "registrations": 653,
       "link": "https://constructed-2026.devpost.com/",
       "fit_score": 4,
       "reason": "Hackathons typically require building a functional prototype, which conflicts with your preference against heavy development.",
@@ -324,7 +324,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 5341,
+      "registrations": 5600,
       "link": "https://cloud9.devpost.com/",
       "fit_score": 3,
       "reason": "The themes are highly technical and likely require the coding skills you've listed as 'Not for me'.",
@@ -346,35 +346,13 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 2082,
+      "registrations": 2233,
       "link": "https://forgehacks-december-2026.devpost.com/",
       "fit_score": 3,
       "reason": "As a hackathon, this likely requires technical development which you listed as 'Not for me', despite the beginner-friendly theme.",
       "effort": "high",
       "scam_risk": "low",
       "scam_reason": "It is hosted on Devpost, which is a reputable and standard platform for hackathons."
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "GenHacks",
-      "sponsor": "Shail & Sharaf",
-      "prize_total": "$CAD 1,050",
-      "deadline": "2026-12-26",
-      "dates": "Nov 01 - Dec 26, 2026",
-      "themes": [
-        "Beginner Friendly",
-        "IoT",
-        "Machine Learning/AI"
-      ],
-      "online": true,
-      "registrations": 1928,
-      "link": "https://genhacks-open.devpost.com/",
-      "fit_score": 3,
-      "reason": "The themes (IoT, AI) are highly technical and development-focused, which conflicts with your 'Not for me' list.",
-      "effort": "high",
-      "scam_risk": "medium",
-      "scam_reason": "The organizers are individuals rather than verified entities and the listing lacks a detailed description."
     },
     {
       "kind": "hackathon",
@@ -390,13 +368,35 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 1076,
+      "registrations": 1513,
       "link": "https://nebiusaibuilderhackathon.devpost.com/",
       "fit_score": 3,
       "reason": "This is a 'Builder' hackathon focused on AI and RPA, which requires technical development skills you've listed as 'Not for me'.",
       "effort": "high",
       "scam_risk": "low",
       "scam_reason": "Hosted on Devpost by a known AI infrastructure provider."
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "GenHacks",
+      "sponsor": "Shail & Sharaf",
+      "prize_total": "$CAD 1,050",
+      "deadline": "2026-12-26",
+      "dates": "Nov 01 - Dec 26, 2026",
+      "themes": [
+        "Beginner Friendly",
+        "IoT",
+        "Machine Learning/AI"
+      ],
+      "online": true,
+      "registrations": 2002,
+      "link": "https://genhacks-open.devpost.com/",
+      "fit_score": 3,
+      "reason": "The themes (IoT, AI) are highly technical and development-focused, which conflicts with your 'Not for me' list.",
+      "effort": "high",
+      "scam_risk": "medium",
+      "scam_reason": "The organizers are individuals rather than verified entities and the listing lacks a detailed description."
     },
     {
       "kind": "hackathon",
@@ -412,7 +412,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1324,
+      "registrations": 1380,
       "link": "https://zyrelyx-global-ai-hackathon.devpost.com/",
       "fit_score": 3,
       "reason": "Hackathons typically require technical development and prototyping, which you've listed as not for you.",
@@ -434,7 +434,7 @@
         "Low/No Code"
       ],
       "online": true,
-      "registrations": 504,
+      "registrations": 523,
       "link": "https://frontier26.devpost.com/",
       "fit_score": 3,
       "reason": "The Low/No Code theme fits your profile, but the $0 prize pool is a major dealbreaker for your reward preferences.",
@@ -456,7 +456,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 114,
+      "registrations": 126,
       "link": "https://neuroai-hackathon.devpost.com/",
       "fit_score": 3,
       "reason": "The themes are technical and likely require the coding skills you avoid, and the prize pool is extremely low.",
@@ -478,7 +478,7 @@
         "Voice skills"
       ],
       "online": true,
-      "registrations": 7304,
+      "registrations": 7728,
       "link": "https://twilio.devpost.com/",
       "fit_score": 2,
       "reason": "This is a technical AI and voice development hackathon, which requires the coding skills you've explicitly listed as 'Not for me'.",
@@ -500,7 +500,7 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 213,
+      "registrations": 224,
       "link": "https://urbanforge.devpost.com/",
       "fit_score": 2,
       "reason": "The prize pool is $0 and the 'Engineering' focus likely requires development skills you don't have.",
@@ -522,7 +522,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 157,
+      "registrations": 160,
       "link": "https://hackrise-26.devpost.com/",
       "fit_score": 2,
       "reason": "The themes are purely technical (DevOps, AI, Web) which clash with your non-dev profile, and the prize is extremely low.",
@@ -544,7 +544,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 90,
+      "registrations": 101,
       "link": "https://agentra-2k26.devpost.com/",
       "fit_score": 2,
       "reason": "The prize pool is $0 and hackathons typically require the heavy development skills you've listed as 'Not for me'.",
@@ -602,7 +602,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1294,
+      "registrations": 1315,
       "link": "https://code-for-humanity.devpost.com/",
       "fit_score": 1,
       "reason": "The prize is $0 and the focus on 'coding' doesn't align with your research and content strengths.",
@@ -624,7 +624,7 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 568,
+      "registrations": 575,
       "link": "https://syntax-summit.devpost.com/",
       "fit_score": 1,
       "reason": "The themes are highly technical (DevOps, AI, RPA) and there is no monetary reward, neither of which align with your skills or preferences.",
@@ -646,7 +646,7 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 283,
+      "registrations": 304,
       "link": "https://ai-for-humanity.devpost.com/",
       "fit_score": 1,
       "reason": "The prize pool is $0, which fails your reward preferences, and the AI/ML focus likely requires technical development you prefer to avoid.",
@@ -668,7 +668,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 226,
+      "registrations": 247,
       "link": "https://global-fintech-2026.devpost.com/",
       "fit_score": 1,
       "reason": "The prize pool is $0, which does not align with your preference for USDC/USDG rewards.",
@@ -690,7 +690,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 202,
+      "registrations": 213,
       "link": "https://neuro-quest.devpost.com/",
       "fit_score": 1,
       "reason": "The prize pool is $0, which completely contradicts your preference for USDC/USDG rewards.",
@@ -712,7 +712,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 123,
+      "registrations": 134,
       "link": "https://ai-in-finance-investing.devpost.com/",
       "fit_score": 1,
       "reason": "There is no prize money offered, and hackathons typically require technical builds that fall outside your skill set.",
@@ -734,7 +734,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 121,
+      "registrations": 132,
       "link": "https://computational-science.devpost.com/",
       "fit_score": 1,
       "reason": "There is no prize money offered, and the technical focus on computational science doesn't align with your content-focused skill set.",
@@ -758,7 +758,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1881,
+      "registrations": 1976,
       "link": "https://pico-space-program.devpost.com/",
       "skip_reason": "Gemini API still busy (503) after 3 retries"
     },
@@ -776,7 +776,7 @@
         "Design"
       ],
       "online": true,
-      "registrations": 143,
+      "registrations": 256,
       "link": "https://learn-specs.devpost.com/",
       "skip_reason": "Gemini API still busy (503) after 3 retries"
     }
@@ -786,6 +786,11 @@
       "title": "Write a Twitter thread on MeteoraMY LP Strategy",
       "region": "Malaysia",
       "link": "https://superteam.fun/earn/listing/write-a-twitter-thread-on-meteoramy-lp-strategy"
+    },
+    {
+      "title": "AI in Action: Share Your Workflows, Strategies & Setups",
+      "region": "Ukraine",
+      "link": "https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups"
     }
   ]
 }

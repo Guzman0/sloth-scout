@@ -1,31 +1,22 @@
 {
-  "found_at": "2026-12-23T13:17:22+00:00",
+  "found_at": "2026-12-24T13:26:57+00:00",
   "verified": [],
   "unverified": [
     {
       "kind": "lead",
-      "source": "maneki.work",
-      "title": "Web3 Gigs, Bounties & Ways to Earn",
-      "snippet": "Live Web3 bounties, security bug bounties and paid gigs aggregated from across crypto - real open opportunities to earn while you job hunt.",
-      "link": "https://www.maneki.work/gigs",
-      "query": "web3 content bounty open submissions",
-      "why_unverified": "not opened in the browser this run"
-    },
-    {
-      "kind": "lead",
-      "source": "immunefi.com",
-      "title": "Chainlink Bug Bounty Scope",
-      "snippet": "Assets in scope, impacts and rewards for the Chainlink bug bounty on Immunefi. Only the following impacts are accepted within this bug bounty program. ...",
-      "link": "https://immunefi.com/bug-bounty/chainlink/scope/",
-      "query": "web3 content bounty open submissions",
-      "why_unverified": "not opened in the browser this run"
-    },
-    {
-      "kind": "lead",
       "source": "bugcrowd.com",
       "title": "Bug Bounty: Electroneum Smart Chain (ETN-SC)",
-      "snippet": "To claim, submit a Bugcrowd report that includes your Blockscout report and evidence of their credit. Rewards are at Electroneum's sole discretion and are not ...",
+      "snippet": "75% of submissions are accepted or rejected within 13 days in last 3 months Average payout $321.42 last 3 months Program",
       "link": "https://bugcrowd.com/engagements/smartchain-mbb-og",
+      "query": "web3 content bounty open submissions",
+      "why_unverified": "not opened in the browser this run"
+    },
+    {
+      "kind": "lead",
+      "source": "docs.chaingpt.org",
+      "title": "Bug Bounty - Closure Notice",
+      "snippet": "Bug Bounty Program: New Submissions Closed. Effective December 1, 2026, ChainGPT is no longer accepting new submissions to the Bug Bounty Program described ...",
+      "link": "https://docs.chaingpt.org/bug-bounty",
       "query": "web3 content bounty open submissions",
       "why_unverified": "not opened in the browser this run"
     }
