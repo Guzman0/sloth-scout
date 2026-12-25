@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T13:27:14+00:00",
+  "fetched_at": "2026-12-25T13:15:43+00:00",
   "source": "https://devpost.com/api/hackathons",
   "hackathons": [
     {
@@ -16,7 +16,7 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 8739,
+      "registrations": 9098,
       "link": "https://cognizant-agenticweb.devpost.com/"
     },
     {
@@ -33,7 +33,7 @@
         "Voice skills"
       ],
       "online": true,
-      "registrations": 7728,
+      "registrations": 8125,
       "link": "https://twilio.devpost.com/"
     },
     {
@@ -50,7 +50,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 5600,
+      "registrations": 5810,
       "link": "https://cloud9.devpost.com/"
     },
     {
@@ -67,25 +67,8 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1976,
+      "registrations": 2059,
       "link": "https://pico-space-program.devpost.com/"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "ForgeHacks December 2026",
-      "sponsor": "ForgeHacks",
-      "prize_total": "$33,001",
-      "deadline": "2026-12-27",
-      "dates": "Dec 20 - 27, 2026",
-      "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Social Good"
-      ],
-      "online": true,
-      "registrations": 2233,
-      "link": "https://forgehacks-december-2026.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -101,8 +84,25 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 1513,
+      "registrations": 2189,
       "link": "https://nebiusaibuilderhackathon.devpost.com/"
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "ForgeHacks December 2026",
+      "sponsor": "ForgeHacks",
+      "prize_total": "$33,001",
+      "deadline": "2026-12-27",
+      "dates": "Dec 20 - 27, 2026",
+      "themes": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Social Good"
+      ],
+      "online": true,
+      "registrations": 2355,
+      "link": "https://forgehacks-december-2026.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -118,7 +118,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 2002,
+      "registrations": 2094,
       "link": "https://genhacks-open.devpost.com/"
     },
     {
@@ -135,7 +135,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 1835,
+      "registrations": 1912,
       "link": "https://slayy-hacks.devpost.com/"
     },
     {
@@ -152,7 +152,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1380,
+      "registrations": 1437,
       "link": "https://zyrelyx-global-ai-hackathon.devpost.com/"
     },
     {
@@ -169,7 +169,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1315,
+      "registrations": 1327,
       "link": "https://code-for-humanity.devpost.com/"
     },
     {
@@ -178,33 +178,16 @@
       "title": "HackTheFashion Global'26",
       "sponsor": "AI SKILLS LAB KIET",
       "prize_total": "$5,000",
-      "deadline": "2026-12-31",
-      "dates": "Dec 08 - 31, 2026",
+      "deadline": "2027-01-21",
+      "dates": "Dec 08, 2026 - Jan 21, 2027",
       "themes": [
         "AR/VR",
         "Beginner Friendly",
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 794,
+      "registrations": 826,
       "link": "https://hackthefashion-global-26.devpost.com/"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "ConstructEd 2026",
-      "sponsor": "LeapOn",
-      "prize_total": "$500",
-      "deadline": "2026-12-29",
-      "dates": "Dec 08 - 29, 2026",
-      "themes": [
-        "Education",
-        "Machine Learning/AI",
-        "Open Ended"
-      ],
-      "online": true,
-      "registrations": 653,
-      "link": "https://constructed-2026.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -220,8 +203,25 @@
         "Design"
       ],
       "online": true,
-      "registrations": 256,
+      "registrations": 414,
       "link": "https://learn-specs.devpost.com/"
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "ConstructEd 2026",
+      "sponsor": "LeapOn",
+      "prize_total": "$500",
+      "deadline": "2026-12-29",
+      "dates": "Dec 08 - 29, 2026",
+      "themes": [
+        "Education",
+        "Machine Learning/AI",
+        "Open Ended"
+      ],
+      "online": true,
+      "registrations": 718,
+      "link": "https://constructed-2026.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -237,25 +237,8 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 575,
+      "registrations": 579,
       "link": "https://syntax-summit.devpost.com/"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "FRONTIER//26",
-      "sponsor": "LoveHack",
-      "prize_total": "$0",
-      "deadline": "2026-12-24",
-      "dates": "Dec 04 - 24, 2026",
-      "themes": [
-        "Machine Learning/AI",
-        "Beginner Friendly",
-        "Low/No Code"
-      ],
-      "online": true,
-      "registrations": 523,
-      "link": "https://frontier26.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -271,7 +254,7 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 304,
+      "registrations": 313,
       "link": "https://ai-for-humanity.devpost.com/"
     },
     {
@@ -288,7 +271,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 247,
+      "registrations": 275,
       "link": "https://global-fintech-2026.devpost.com/"
     },
     {
@@ -305,7 +288,7 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 224,
+      "registrations": 231,
       "link": "https://urbanforge.devpost.com/"
     },
     {
@@ -322,7 +305,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 213,
+      "registrations": 223,
       "link": "https://neuro-quest.devpost.com/"
     },
     {
@@ -339,7 +322,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 160,
+      "registrations": 166,
       "link": "https://hackrise-26.devpost.com/"
     },
     {
@@ -356,7 +339,7 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 139,
+      "registrations": 159,
       "link": "https://checkpoint-x-lineage.devpost.com/"
     },
     {
@@ -373,7 +356,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 134,
+      "registrations": 145,
       "link": "https://ai-in-finance-investing.devpost.com/"
     },
     {
@@ -390,7 +373,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 132,
+      "registrations": 143,
       "link": "https://computational-science.devpost.com/"
     },
     {
@@ -407,8 +390,25 @@
         "Web"
       ],
       "online": true,
-      "registrations": 126,
+      "registrations": 138,
       "link": "https://neuroai-hackathon.devpost.com/"
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "12 days of AI",
+      "sponsor": "Westwood AI Club",
+      "prize_total": "$0",
+      "deadline": "2027-01-14",
+      "dates": "Dec 25, 2026 - Jan 14, 2027",
+      "themes": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Open Ended"
+      ],
+      "online": true,
+      "registrations": 127,
+      "link": "https://12-days-of-ai.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -424,7 +424,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 101,
+      "registrations": 109,
       "link": "https://agentra-2k26.devpost.com/"
     },
     {
@@ -439,7 +439,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 84,
+      "registrations": 90,
       "link": "https://csai-research-winter-26.devpost.com/"
     }
   ]
