@@ -1,13 +1,22 @@
 {
-  "found_at": "2026-12-27T12:48:50+00:00",
+  "found_at": "2026-12-28T15:49:01+00:00",
   "verified": [],
   "unverified": [
     {
       "kind": "lead",
-      "source": "docs.chaingpt.org",
-      "title": "Bug Bounty - Closure Notice",
-      "snippet": "Bug Bounty Program: New Submissions Closed. Effective December 1, 2026, ChainGPT is no longer accepting new submissions to the Bug Bounty Program described ...",
-      "link": "https://docs.chaingpt.org/bug-bounty",
+      "source": "maneki.work",
+      "title": "Web3 Gigs, Bounties & Ways to Earn",
+      "snippet": "Live Web3 bounties, security bug bounties and paid gigs aggregated from across crypto - real open opportunities to earn while you job hunt.",
+      "link": "https://www.maneki.work/gigs",
+      "query": "web3 content bounty open submissions",
+      "why_unverified": "not opened in the browser this run"
+    },
+    {
+      "kind": "lead",
+      "source": "bountyhunte.rs",
+      "title": "Zama bug bounty on Immunefi - BountyHunte.rs",
+      "snippet": "Explore the Zama bug bounty on Immunefi. $1000 – $250000 in published rewards. Check scope and official rules before testing.",
+      "link": "https://bountyhunte.rs/programs/zama",
       "query": "web3 content bounty open submissions",
       "why_unverified": "not opened in the browser this run"
     }

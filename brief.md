@@ -1,4 +1,4 @@
-# 🦥 Sloth Scout brief: Sunday, December 27, 2026
+# 🦥 Sloth Scout brief: Monday, December 28, 2026
 
 > ⚠️ Skipped this run: Browserbase reading. See Sources at the bottom.
 
@@ -24,23 +24,24 @@ From earlier briefs, still accepting entries:
 
 ## Notes
 
-- Poor fits (score under 5): 18.
-- Not open to your region (Malaysia, Ukraine), so not ranked: 2.
+- Poor fits (score under 5): 16.
+- Not open to your region (Ukraine), so not ranked: 1.
 - Couldn't rank 3 (will retry next run): UEC BuildFest; NeuroQuest - Exploring the Science of the Mind; 12 days of AI.
 
 ## Unverified leads
 
 Found by search but missing a reward or deadline, so not ranked. Check these by hand.
 
-- [Bug Bounty - Closure Notice](https://docs.chaingpt.org/bug-bounty) (docs.chaingpt.org): not opened in the browser this run
+- [Web3 Gigs, Bounties & Ways to Earn](https://www.maneki.work/gigs) (maneki.work): not opened in the browser this run
+- [Zama bug bounty on Immunefi - BountyHunte.rs](https://bountyhunte.rs/programs/zama) (bountyhunte.rs): not opened in the browser this run
 
 ## Sources
 
-- ✅ **Superteam Earn:** 7 open bounties (13.1s)
-- ✅ **Devpost:** 21 open online Blockchain or AI/ML hackathons (0.3s)
-- ✅ **SerpApi search:** 1 new listing links from 4 searches (6.8s)
+- ✅ **Superteam Earn:** 6 open bounties (11.4s)
+- ✅ **Devpost:** 19 open online Blockchain or AI/ML hackathons (0.3s)
+- ✅ **SerpApi search:** 2 new listing links from 4 searches (5.6s)
 - ⚠️ **Browserbase reading: skipped.** Couldn't start a Browserbase browser (BrowserbaseSessionError: Failed to create a Browserbase session).
-- ✅ **ElevenLabs audio:** site/brief.mp3, 512 characters (1.2s)
+- ✅ **ElevenLabs audio:** site/brief.mp3, 512 characters (0.9s)
 - ✅ **Memory:** MongoDB Atlas
 
 Ranked by gemma-4-31b-it.
