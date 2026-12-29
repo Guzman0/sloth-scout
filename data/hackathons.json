@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T15:49:15+00:00",
+  "fetched_at": "2026-12-29T14:41:37+00:00",
   "source": "https://devpost.com/api/hackathons",
   "hackathons": [
     {
@@ -16,7 +16,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 5,
+      "registrations": 15,
       "link": "https://uec-buildfest.devpost.com/"
     },
     {
@@ -33,7 +33,7 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 10174,
+      "registrations": 10506,
       "link": "https://cognizant-agenticweb.devpost.com/"
     },
     {
@@ -50,7 +50,7 @@
         "Voice skills"
       ],
       "online": true,
-      "registrations": 9117,
+      "registrations": 9425,
       "link": "https://twilio.devpost.com/"
     },
     {
@@ -67,25 +67,8 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 6591,
+      "registrations": 6907,
       "link": "https://cloud9.devpost.com/"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "Build with AI - PICO Space Program",
-      "sponsor": "XR Bootcamp",
-      "prize_total": "$66,000",
-      "deadline": "2027-02-01",
-      "dates": "Nov 18, 2026 - Feb 01, 2027",
-      "themes": [
-        "AR/VR",
-        "Machine Learning/AI",
-        "Web"
-      ],
-      "online": true,
-      "registrations": 2268,
-      "link": "https://pico-space-program.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -101,8 +84,25 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 2885,
+      "registrations": 3088,
       "link": "https://nebiusaibuilderhackathon.devpost.com/"
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "Build with AI - PICO Space Program",
+      "sponsor": "XR Bootcamp",
+      "prize_total": "$66,000",
+      "deadline": "2027-02-01",
+      "dates": "Nov 18, 2026 - Feb 01, 2027",
+      "themes": [
+        "AR/VR",
+        "Machine Learning/AI",
+        "Web"
+      ],
+      "online": true,
+      "registrations": 2333,
+      "link": "https://pico-space-program.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -118,7 +118,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1627,
+      "registrations": 1697,
       "link": "https://zyrelyx-global-ai-hackathon.devpost.com/"
     },
     {
@@ -135,7 +135,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1370,
+      "registrations": 1386,
       "link": "https://code-for-humanity.devpost.com/"
     },
     {
@@ -152,25 +152,8 @@
         "Design"
       ],
       "online": true,
-      "registrations": 613,
+      "registrations": 669,
       "link": "https://learn-specs.devpost.com/"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "ConstructEd 2026",
-      "sponsor": "LeapOn",
-      "prize_total": "$500",
-      "deadline": "2026-12-29",
-      "dates": "Dec 08 - 29, 2026",
-      "themes": [
-        "Education",
-        "Machine Learning/AI",
-        "Open Ended"
-      ],
-      "online": true,
-      "registrations": 965,
-      "link": "https://constructed-2026.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -186,7 +169,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 906,
+      "registrations": 935,
       "link": "https://hackthefashion-global-26.devpost.com/"
     },
     {
@@ -203,25 +186,8 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 592,
+      "registrations": 598,
       "link": "https://syntax-summit.devpost.com/"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "UrbanForge: Engineering Tomorrow's Cities",
-      "sponsor": "GlobalInnovationLeague",
-      "prize_total": "$0",
-      "deadline": "2026-12-28",
-      "dates": "Dec 01 - 28, 2026",
-      "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Social Good"
-      ],
-      "online": true,
-      "registrations": 283,
-      "link": "https://urbanforge.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -237,7 +203,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 252,
+      "registrations": 271,
       "link": "https://neuro-quest.devpost.com/"
     },
     {
@@ -254,7 +220,7 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 225,
+      "registrations": 247,
       "link": "https://12-days-of-ai.devpost.com/"
     },
     {
@@ -271,7 +237,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 190,
+      "registrations": 211,
       "link": "https://ai-in-finance-investing.devpost.com/"
     },
     {
@@ -288,7 +254,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 180,
+      "registrations": 187,
       "link": "https://hackrise-26.devpost.com/"
     },
     {
@@ -305,7 +271,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 125,
+      "registrations": 129,
       "link": "https://agentra-2k26.devpost.com/"
     },
     {
@@ -320,7 +286,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 102,
+      "registrations": 109,
       "link": "https://csai-research-winter-26.devpost.com/"
     }
   ]
