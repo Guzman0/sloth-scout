@@ -1,4 +1,4 @@
-# 🦥 Sloth Scout brief: Tuesday, December 29, 2026
+# 🦥 Sloth Scout brief: Wednesday, December 30, 2026
 
 > ⚠️ Skipped this run: Browserbase reading. See Sources at the bottom.
 
@@ -25,21 +25,22 @@ From earlier briefs, still accepting entries:
 
 - Poor fits (score under 5): 15.
 - Not open to your region (Ukraine), so not ranked: 1.
-- Couldn't rank 2 (will retry next run): NeuroQuest - Exploring the Science of the Mind; 12 days of AI.
+- Couldn't rank 1 (will retry next run): Zyrelyx Global AI Hackathon.
 
 ## Unverified leads
 
 Found by search but missing a reward or deadline, so not ranked. Check these by hand.
 
+- [LNMHacks 9.0 | Hackathon](https://dorahacks.io/hackathon/lnmhacks9) (dorahacks.io): not opened in the browser this run
 - [Bug Bounty - Closure Notice](https://docs.chaingpt.org/bug-bounty) (docs.chaingpt.org): not opened in the browser this run
 
 ## Sources
 
 - ✅ **Superteam Earn:** 5 open bounties (9.6s)
-- ✅ **Devpost:** 17 open online Blockchain or AI/ML hackathons (0.3s)
-- ✅ **SerpApi search:** 1 new listing links from 4 searches (5.6s)
+- ✅ **Devpost:** 16 open online Blockchain or AI/ML hackathons (0.3s)
+- ✅ **SerpApi search:** 2 new listing links from 4 searches (4.4s)
 - ⚠️ **Browserbase reading: skipped.** Couldn't start a Browserbase browser (BrowserbaseSessionError: Failed to create a Browserbase session).
-- ✅ **ElevenLabs audio:** site/brief.mp3, 470 characters (1.0s)
+- ✅ **ElevenLabs audio:** site/brief.mp3, 472 characters (0.9s)
 - ✅ **Memory:** MongoDB Atlas
 
 Ranked by gemma-4-31b-it.

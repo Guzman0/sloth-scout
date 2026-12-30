@@ -1,7 +1,16 @@
 {
-  "found_at": "2026-12-29T14:41:26+00:00",
+  "found_at": "2026-12-30T13:48:54+00:00",
   "verified": [],
   "unverified": [
+    {
+      "kind": "lead",
+      "source": "dorahacks.io",
+      "title": "LNMHacks 9.0 | Hackathon",
+      "snippet": "Prizes and bounties: Present on stage and compete for multiple prizes and sponsor bounties. Proven track record: LNMHacks 8.0 saw 1450+ registrations, 170+ ...",
+      "link": "https://dorahacks.io/hackathon/lnmhacks9",
+      "query": "site:dorahacks.io/hackathon bounty",
+      "why_unverified": "not opened in the browser this run"
+    },
     {
       "kind": "lead",
       "source": "docs.chaingpt.org",
