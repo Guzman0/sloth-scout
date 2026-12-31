@@ -1,4 +1,4 @@
-# 🦥 Sloth Scout brief: Wednesday, December 30, 2026
+# 🦥 Sloth Scout brief: Thursday, December 31, 2026
 
 > ⚠️ Skipped this run: Browserbase reading. See Sources at the bottom.
 
@@ -23,9 +23,8 @@ From earlier briefs, still accepting entries:
 
 ## Notes
 
-- Poor fits (score under 5): 15.
+- Poor fits (score under 5): 16.
 - Not open to your region (Ukraine), so not ranked: 1.
-- Couldn't rank 1 (will retry next run): Zyrelyx Global AI Hackathon.
 
 ## Unverified leads
 
@@ -33,14 +32,15 @@ Found by search but missing a reward or deadline, so not ranked. Check these by 
 
 - [LNMHacks 9.0 | Hackathon](https://dorahacks.io/hackathon/lnmhacks9) (dorahacks.io): not opened in the browser this run
 - [Bug Bounty - Closure Notice](https://docs.chaingpt.org/bug-bounty) (docs.chaingpt.org): not opened in the browser this run
+- [What is a bug bounty in smart contracts? - QuillShield](https://shield.quillaudits.com/learn/glossary/bug-bounty/) (shield.quillaudits.com): not opened in the browser this run
 
 ## Sources
 
-- ✅ **Superteam Earn:** 5 open bounties (9.6s)
+- ✅ **Superteam Earn:** 5 open bounties (25.9s)
 - ✅ **Devpost:** 16 open online Blockchain or AI/ML hackathons (0.3s)
-- ✅ **SerpApi search:** 2 new listing links from 4 searches (4.4s)
+- ✅ **SerpApi search:** 3 new listing links from 4 searches (4.5s)
 - ⚠️ **Browserbase reading: skipped.** Couldn't start a Browserbase browser (BrowserbaseSessionError: Failed to create a Browserbase session).
-- ✅ **ElevenLabs audio:** site/brief.mp3, 472 characters (0.9s)
+- ✅ **ElevenLabs audio:** site/brief.mp3, 471 characters (1.0s)
 - ✅ **Memory:** MongoDB Atlas
 
 Ranked by gemma-4-31b-it.

@@ -1,5 +1,5 @@
 {
-  "ranked_at": "2026-12-30T13:54:33+00:00",
+  "ranked_at": "2026-12-31T14:01:57+00:00",
   "model": "models/gemma-4-31b-it",
   "fingerprint": "83a608da9e68c635",
   "ranked": [
@@ -91,7 +91,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 115,
+      "registrations": 124,
       "link": "https://csai-research-winter-26.devpost.com/",
       "fit_score": 7,
       "reason": "The research focus aligns well with your strengths in analysis and reporting, and it is open globally.",
@@ -113,13 +113,35 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 10851,
+      "registrations": 11177,
       "link": "https://cognizant-agenticweb.devpost.com/",
       "fit_score": 5,
       "reason": "The 'Agentic Web' theme likely requires technical development you avoid, though your research and UX skills could support a project.",
       "effort": "high",
       "scam_risk": "low",
       "scam_reason": "Cognizant is a well-known and reputable global corporation."
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "Zyrelyx Global AI Hackathon",
+      "sponsor": "Zyrelyx",
+      "prize_total": "$14,375",
+      "deadline": "2026-12-31",
+      "dates": "Dec 01 - 31, 2026",
+      "themes": [
+        "Machine Learning/AI",
+        "Open Ended",
+        "Web"
+      ],
+      "online": true,
+      "registrations": 1905,
+      "link": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+      "fit_score": 4,
+      "reason": "While global and open-ended, AI hackathons typically require the heavy development skills you've listed as 'not for me'.",
+      "effort": "high",
+      "scam_risk": "medium",
+      "scam_reason": "The organizer is unknown and there is no detailed description of the project or payout terms."
     },
     {
       "kind": "hackathon",
@@ -135,7 +157,7 @@
         "Design"
       ],
       "online": true,
-      "registrations": 717,
+      "registrations": 758,
       "link": "https://learn-specs.devpost.com/",
       "fit_score": 4,
       "reason": "While you have strong design and UX skills, this is a technical AR/VR hackathon that likely requires development work you've listed as 'not for me'.",
@@ -157,7 +179,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 956,
+      "registrations": 986,
       "link": "https://hackthefashion-global-26.devpost.com/",
       "fit_score": 4,
       "reason": "The themes are highly technical (AI/VR), which conflicts with your preference against heavy development, though you could contribute UX or research to a team.",
@@ -211,7 +233,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 7087,
+      "registrations": 7234,
       "link": "https://cloud9.devpost.com/",
       "fit_score": 3,
       "reason": "The themes are highly technical and likely require the coding skills you've listed as 'Not for me'.",
@@ -233,7 +255,7 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 3262,
+      "registrations": 3462,
       "link": "https://nebiusaibuilderhackathon.devpost.com/",
       "fit_score": 3,
       "reason": "This is a 'Builder' hackathon focused on AI and RPA, which requires technical development skills you've listed as 'Not for me'.",
@@ -255,7 +277,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 2386,
+      "registrations": 2437,
       "link": "https://pico-space-program.devpost.com/",
       "fit_score": 3,
       "reason": "This is a 'build' hackathon focused on AI and AR/VR, which requires technical development skills you've listed as 'not for me'.",
@@ -277,7 +299,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 20,
+      "registrations": 26,
       "link": "https://uec-buildfest.devpost.com/",
       "fit_score": 2,
       "reason": "This is a 'BuildFest' likely requiring development skills you don't have, and the prize is listed as ₹0.",
@@ -299,7 +321,7 @@
         "Voice skills"
       ],
       "online": true,
-      "registrations": 9772,
+      "registrations": 10037,
       "link": "https://twilio.devpost.com/",
       "fit_score": 2,
       "reason": "This is a technical AI and voice development hackathon, which requires the coding skills you've explicitly listed as 'Not for me'.",
@@ -321,7 +343,7 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 266,
+      "registrations": 299,
       "link": "https://12-days-of-ai.devpost.com/",
       "fit_score": 2,
       "reason": "The prize total is $0, which does not meet your reward preferences, and the AI focus may lean toward technical skills you prefer to avoid.",
@@ -343,7 +365,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 197,
+      "registrations": 203,
       "link": "https://hackrise-26.devpost.com/",
       "fit_score": 2,
       "reason": "The themes are purely technical (DevOps, AI, Web) which clash with your non-dev profile, and the prize is extremely low.",
@@ -365,7 +387,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 139,
+      "registrations": 144,
       "link": "https://agentra-2k26.devpost.com/",
       "fit_score": 2,
       "reason": "The prize pool is $0 and hackathons typically require the heavy development skills you've listed as 'Not for me'.",
@@ -423,7 +445,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1408,
+      "registrations": 1422,
       "link": "https://code-for-humanity.devpost.com/",
       "fit_score": 1,
       "reason": "The prize is $0 and the focus on 'coding' doesn't align with your research and content strengths.",
@@ -445,7 +467,7 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 602,
+      "registrations": 607,
       "link": "https://syntax-summit.devpost.com/",
       "fit_score": 1,
       "reason": "The themes are highly technical (DevOps, AI, RPA) and there is no monetary reward, neither of which align with your skills or preferences.",
@@ -467,7 +489,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 231,
+      "registrations": 248,
       "link": "https://ai-in-finance-investing.devpost.com/",
       "fit_score": 1,
       "reason": "There is no prize money offered, and hackathons typically require technical builds that fall outside your skill set.",
@@ -476,26 +498,7 @@
       "scam_reason": "The prize pool is $0 and the organizer's name (Health AI) does not align with the finance theme."
     }
   ],
-  "skipped": [
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "Zyrelyx Global AI Hackathon",
-      "sponsor": "Zyrelyx",
-      "prize_total": "$14,375",
-      "deadline": "2026-12-31",
-      "dates": "Dec 01 - 31, 2026",
-      "themes": [
-        "Machine Learning/AI",
-        "Open Ended",
-        "Web"
-      ],
-      "online": true,
-      "registrations": 1796,
-      "link": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-      "skip_reason": "Gemini API still busy (503) after 3 retries"
-    }
-  ],
+  "skipped": [],
   "not_eligible": [
     {
       "title": "AI in Action: Share Your Workflows, Strategies & Setups",

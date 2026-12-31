@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T13:49:05+00:00",
+  "fetched_at": "2026-12-31T14:00:49+00:00",
   "source": "https://devpost.com/api/hackathons",
   "hackathons": [
     {
@@ -16,7 +16,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 20,
+      "registrations": 26,
       "link": "https://uec-buildfest.devpost.com/"
     },
     {
@@ -33,7 +33,7 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 10851,
+      "registrations": 11177,
       "link": "https://cognizant-agenticweb.devpost.com/"
     },
     {
@@ -50,7 +50,7 @@
         "Voice skills"
       ],
       "online": true,
-      "registrations": 9772,
+      "registrations": 10037,
       "link": "https://twilio.devpost.com/"
     },
     {
@@ -67,7 +67,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 7087,
+      "registrations": 7234,
       "link": "https://cloud9.devpost.com/"
     },
     {
@@ -84,7 +84,7 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 3262,
+      "registrations": 3462,
       "link": "https://nebiusaibuilderhackathon.devpost.com/"
     },
     {
@@ -101,7 +101,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 2386,
+      "registrations": 2437,
       "link": "https://pico-space-program.devpost.com/"
     },
     {
@@ -118,7 +118,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1796,
+      "registrations": 1905,
       "link": "https://zyrelyx-global-ai-hackathon.devpost.com/"
     },
     {
@@ -135,7 +135,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1408,
+      "registrations": 1422,
       "link": "https://code-for-humanity.devpost.com/"
     },
     {
@@ -152,7 +152,7 @@
         "Design"
       ],
       "online": true,
-      "registrations": 717,
+      "registrations": 758,
       "link": "https://learn-specs.devpost.com/"
     },
     {
@@ -169,7 +169,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 956,
+      "registrations": 986,
       "link": "https://hackthefashion-global-26.devpost.com/"
     },
     {
@@ -186,7 +186,7 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 602,
+      "registrations": 607,
       "link": "https://syntax-summit.devpost.com/"
     },
     {
@@ -203,7 +203,7 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 266,
+      "registrations": 299,
       "link": "https://12-days-of-ai.devpost.com/"
     },
     {
@@ -220,7 +220,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 231,
+      "registrations": 248,
       "link": "https://ai-in-finance-investing.devpost.com/"
     },
     {
@@ -237,7 +237,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 197,
+      "registrations": 203,
       "link": "https://hackrise-26.devpost.com/"
     },
     {
@@ -254,7 +254,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 139,
+      "registrations": 144,
       "link": "https://agentra-2k26.devpost.com/"
     },
     {
@@ -269,7 +269,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 115,
+      "registrations": 124,
       "link": "https://csai-research-winter-26.devpost.com/"
     }
   ]
