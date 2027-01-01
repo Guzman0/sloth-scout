@@ -1,25 +1,28 @@
 {
-  "found_at": "2026-12-31T14:00:21+00:00",
-  "verified": [],
-  "unverified": [
+  "found_at": "2027-01-01T14:40:30+00:00",
+  "verified": [
     {
       "kind": "lead",
       "source": "dorahacks.io",
-      "title": "LNMHacks 9.0 | Hackathon",
-      "snippet": "Prizes and bounties: Present on stage and compete for multiple prizes and sponsor bounties. 170+ projects showcased and 650+ hackers checked",
+      "title": "LNMHacks 9.0",
+      "snippet": "Dates: January 22–24, 2027 Venue: LNMIIT, Jaipur. Prizes and bounties: Present on stage and compete for multiple prizes and sponsor bounties.",
       "link": "https://dorahacks.io/hackathon/lnmhacks9",
       "query": "site:dorahacks.io/hackathon bounty",
-      "why_unverified": "not opened in the browser this run"
-    },
-    {
-      "kind": "lead",
-      "source": "docs.chaingpt.org",
-      "title": "Bug Bounty - Closure Notice",
-      "snippet": "Bug Bounty Program: New Submissions Closed. Effective December 1, 2026, ChainGPT is no longer accepting new submissions to the Bug Bounty Program described ...",
-      "link": "https://docs.chaingpt.org/bug-bounty",
-      "query": "web3 content bounty open submissions",
-      "why_unverified": "not opened in the browser this run"
-    },
+      "extracted": {
+        "title": "LNMHacks 9.0",
+        "sponsor": "The LNM Institute Of Information Technology",
+        "reward": "15,000 USD",
+        "deadline": "2027/01/24 06:30",
+        "region": null,
+        "task": null
+      },
+      "sponsor": "The LNM Institute Of Information Technology",
+      "reward": "15,000 USD",
+      "deadline_text": "2027/01/24 06:30",
+      "deadline": "2027-01-24"
+    }
+  ],
+  "unverified": [
     {
       "kind": "lead",
       "source": "shield.quillaudits.com",
@@ -27,7 +30,17 @@
       "snippet": "A bug bounty is a standing offer to pay security researchers who find a vulnerability in your live contracts and report it privately instead of exploiting it.",
       "link": "https://shield.quillaudits.com/learn/glossary/bug-bounty/",
       "query": "web3 content bounty open submissions",
-      "why_unverified": "not opened in the browser this run"
+      "extracted": {
+        "title": null,
+        "sponsor": null,
+        "reward": null,
+        "deadline": null,
+        "region": null,
+        "task": null
+      },
+      "deadline_text": null,
+      "deadline": null,
+      "why_unverified": "no reward or deadline found on the page"
     }
   ]
 }

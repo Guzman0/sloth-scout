@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T14:00:49+00:00",
+  "fetched_at": "2027-01-01T14:40:42+00:00",
   "source": "https://devpost.com/api/hackathons",
   "hackathons": [
     {
@@ -8,15 +8,15 @@
       "title": "UEC BuildFest",
       "sponsor": "not yet",
       "prize_total": "₹0",
-      "deadline": "2027-01-03",
-      "dates": "Dec 27, 2026 - Jan 03, 2027",
+      "deadline": "2027-01-20",
+      "dates": "Dec 27, 2026 - Jan 20, 2027",
       "themes": [
         "Blockchain",
         "Cybersecurity",
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 26,
+      "registrations": 27,
       "link": "https://uec-buildfest.devpost.com/"
     },
     {
@@ -33,7 +33,7 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 11177,
+      "registrations": 11428,
       "link": "https://cognizant-agenticweb.devpost.com/"
     },
     {
@@ -50,7 +50,7 @@
         "Voice skills"
       ],
       "online": true,
-      "registrations": 10037,
+      "registrations": 10272,
       "link": "https://twilio.devpost.com/"
     },
     {
@@ -67,7 +67,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 7234,
+      "registrations": 7363,
       "link": "https://cloud9.devpost.com/"
     },
     {
@@ -84,7 +84,7 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 3462,
+      "registrations": 3623,
       "link": "https://nebiusaibuilderhackathon.devpost.com/"
     },
     {
@@ -101,25 +101,8 @@
         "Web"
       ],
       "online": true,
-      "registrations": 2437,
+      "registrations": 2476,
       "link": "https://pico-space-program.devpost.com/"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "Zyrelyx Global AI Hackathon",
-      "sponsor": "Zyrelyx",
-      "prize_total": "$14,375",
-      "deadline": "2026-12-31",
-      "dates": "Dec 01 - 31, 2026",
-      "themes": [
-        "Machine Learning/AI",
-        "Open Ended",
-        "Web"
-      ],
-      "online": true,
-      "registrations": 1905,
-      "link": "https://zyrelyx-global-ai-hackathon.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -135,7 +118,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1422,
+      "registrations": 1443,
       "link": "https://code-for-humanity.devpost.com/"
     },
     {
@@ -152,7 +135,7 @@
         "Design"
       ],
       "online": true,
-      "registrations": 758,
+      "registrations": 794,
       "link": "https://learn-specs.devpost.com/"
     },
     {
@@ -169,8 +152,23 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 986,
+      "registrations": 1012,
       "link": "https://hackthefashion-global-26.devpost.com/"
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "MACHINE AGE",
+      "sponsor": "Paramam",
+      "prize_total": "$10,000",
+      "deadline": "2027-03-31",
+      "dates": "Jan 01 - Mar 31, 2027",
+      "themes": [
+        "Machine Learning/AI"
+      ],
+      "online": true,
+      "registrations": 633,
+      "link": "https://machineage.devpost.com/"
     },
     {
       "kind": "hackathon",
@@ -186,7 +184,7 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 607,
+      "registrations": 616,
       "link": "https://syntax-summit.devpost.com/"
     },
     {
@@ -203,7 +201,7 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 299,
+      "registrations": 362,
       "link": "https://12-days-of-ai.devpost.com/"
     },
     {
@@ -220,7 +218,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 248,
+      "registrations": 271,
       "link": "https://ai-in-finance-investing.devpost.com/"
     },
     {
@@ -237,7 +235,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 203,
+      "registrations": 213,
       "link": "https://hackrise-26.devpost.com/"
     },
     {
@@ -254,23 +252,25 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 144,
+      "registrations": 151,
       "link": "https://agentra-2k26.devpost.com/"
     },
     {
       "kind": "hackathon",
       "source": "Devpost",
-      "title": "CSAI RESEARCH | WINTER 26",
-      "sponsor": "Cal Poly San Luis Obispo",
-      "prize_total": "$1,000",
-      "deadline": "2026-12-31",
-      "dates": "Dec 08 - 31, 2026",
+      "title": "Steel City Codes Healthcare Hackathon",
+      "sponsor": "Steel City Codes",
+      "prize_total": "$680",
+      "deadline": "2027-01-15",
+      "dates": "Jan 01 - 15, 2027",
       "themes": [
+        "Beginner Friendly",
+        "Health",
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 124,
-      "link": "https://csai-research-winter-26.devpost.com/"
+      "registrations": 30,
+      "link": "https://scc-healthcare-hackathon.devpost.com/"
     }
   ]
 }
