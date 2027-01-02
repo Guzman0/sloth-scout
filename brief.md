@@ -1,4 +1,4 @@
-# 🦥 Sloth Scout brief: Friday, January 1, 2027
+# 🦥 Sloth Scout brief: Saturday, January 2, 2027
 
 ## New today
 
@@ -8,7 +8,13 @@ No new good-fit bounties today.
 
 ### Hackathons
 
-No new good-fit hackathons today.
+#### 1. MACHINE AGE
+- **Prize total:** $10,000   **Deadline:** 2027-03-31
+- **Fit:** 5/10. While you can provide the research and product analysis, hackathons typically require the technical development skills you listed as 'not for me'.
+- **Effort:** high
+- **Scam risk:** low. The event is hosted on Devpost, which is a reputable and standard platform for hackathons.
+- **Themes:** Machine Learning/AI
+- **Link:** https://machineage.devpost.com/
 
 ## Still open
 
@@ -20,22 +26,22 @@ From earlier briefs, still accepting entries:
 
 ## Notes
 
-- Poor fits (score under 5): 17.
-- Couldn't rank 2 (will retry next run): RaptorX Research Challenge 2027: Ask Better Questions. Find Better Alpha.; MACHINE AGE.
+- Poor fits (score under 5): 16.
+- Couldn't rank 1 (will retry next run): RaptorX Research Challenge 2027: Ask Better Questions. Find Better Alpha..
 
 ## Unverified leads
 
 Found by search but missing a reward or deadline, so not ranked. Check these by hand.
 
-- [What is a bug bounty in smart contracts? - QuillShield](https://shield.quillaudits.com/learn/glossary/bug-bounty/) (shield.quillaudits.com): no reward or deadline found on the page
+- [Web3 Gigs, Bounties & Ways to Earn](https://www.maneki.work/gigs) (maneki.work): the browser couldn't read the page
 
 ## Sources
 
-- ✅ **Superteam Earn:** 5 open bounties (9.8s)
-- ✅ **Devpost:** 16 open online Blockchain or AI/ML hackathons (0.4s)
-- ✅ **SerpApi search:** 2 new listing links from 4 searches (18.4s)
-- ✅ **Browserbase reading:** 2 pages read, 1 with reward and deadline (161.6s)
-- ✅ **ElevenLabs audio:** site/brief.mp3, 467 characters (0.9s)
+- ✅ **Superteam Earn:** 5 open bounties (9.9s)
+- ✅ **Devpost:** 16 open online Blockchain or AI/ML hackathons (0.2s)
+- ✅ **SerpApi search:** 1 new listing links from 4 searches (5.4s)
+- ✅ **Browserbase reading:** 1 pages read, 0 with reward and deadline (200.7s)
+- ✅ **ElevenLabs audio:** site/brief.mp3, 256 characters (0.7s)
 - ✅ **Memory:** MongoDB Atlas
 
 Ranked by gemma-4-31b-it.

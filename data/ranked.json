@@ -1,5 +1,5 @@
 {
-  "ranked_at": "2027-01-01T14:52:31+00:00",
+  "ranked_at": "2027-01-02T13:22:44+00:00",
   "model": "models/gemma-4-31b-it",
   "fingerprint": "83a608da9e68c635",
   "ranked": [
@@ -93,13 +93,33 @@
         "Social Good"
       ],
       "online": true,
-      "registrations": 11428,
+      "registrations": 11715,
       "link": "https://cognizant-agenticweb.devpost.com/",
       "fit_score": 5,
       "reason": "The 'Agentic Web' theme likely requires technical development you avoid, though your research and UX skills could support a project.",
       "effort": "high",
       "scam_risk": "low",
       "scam_reason": "Cognizant is a well-known and reputable global corporation."
+    },
+    {
+      "kind": "hackathon",
+      "source": "Devpost",
+      "title": "MACHINE AGE",
+      "sponsor": "Paramam",
+      "prize_total": "$10,000",
+      "deadline": "2027-03-31",
+      "dates": "Jan 01 - Mar 31, 2027",
+      "themes": [
+        "Machine Learning/AI"
+      ],
+      "online": true,
+      "registrations": 692,
+      "link": "https://machineage.devpost.com/",
+      "fit_score": 5,
+      "reason": "While you can provide the research and product analysis, hackathons typically require the technical development skills you listed as 'not for me'.",
+      "effort": "high",
+      "scam_risk": "low",
+      "scam_reason": "The event is hosted on Devpost, which is a reputable and standard platform for hackathons."
     },
     {
       "kind": "hackathon",
@@ -115,7 +135,7 @@
         "Design"
       ],
       "online": true,
-      "registrations": 794,
+      "registrations": 831,
       "link": "https://learn-specs.devpost.com/",
       "fit_score": 4,
       "reason": "While you have strong design and UX skills, this is a technical AR/VR hackathon that likely requires development work you've listed as 'not for me'.",
@@ -137,7 +157,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 1012,
+      "registrations": 1043,
       "link": "https://hackthefashion-global-26.devpost.com/",
       "fit_score": 4,
       "reason": "The themes are highly technical (AI/VR), which conflicts with your preference against heavy development, though you could contribute UX or research to a team.",
@@ -191,7 +211,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 27,
+      "registrations": 30,
       "link": "https://uec-buildfest.devpost.com/",
       "fit_score": 3,
       "reason": "This appears to be a developer-focused event with no listed prize, which doesn't align with your research strengths or reward preferences.",
@@ -213,7 +233,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 7363,
+      "registrations": 7500,
       "link": "https://cloud9.devpost.com/",
       "fit_score": 3,
       "reason": "The themes are highly technical and likely require the coding skills you've listed as 'Not for me'.",
@@ -235,7 +255,7 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 3623,
+      "registrations": 3848,
       "link": "https://nebiusaibuilderhackathon.devpost.com/",
       "fit_score": 3,
       "reason": "This is a 'Builder' hackathon focused on AI and RPA, which requires technical development skills you've listed as 'Not for me'.",
@@ -257,7 +277,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 2476,
+      "registrations": 2538,
       "link": "https://pico-space-program.devpost.com/",
       "fit_score": 3,
       "reason": "This is a 'build' hackathon focused on AI and AR/VR, which requires technical development skills you've listed as 'not for me'.",
@@ -279,38 +299,13 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 30,
+      "registrations": 50,
       "link": "https://scc-healthcare-hackathon.devpost.com/",
       "fit_score": 3,
       "reason": "This hackathon focuses on Health and AI and likely requires a technical build, which doesn't align with your research and content strengths.",
       "effort": "high",
       "scam_risk": "low",
       "scam_reason": "Hosted on Devpost, a reputable and standard platform for hackathons."
-    },
-    {
-      "kind": "lead",
-      "source": "dorahacks.io",
-      "title": "LNMHacks 9.0",
-      "snippet": "Dates: January 22–24, 2027 Venue: LNMIIT, Jaipur. Prizes and bounties: Present on stage and compete for multiple prizes and sponsor bounties.",
-      "link": "https://dorahacks.io/hackathon/lnmhacks9",
-      "query": "site:dorahacks.io/hackathon bounty",
-      "extracted": {
-        "title": "LNMHacks 9.0",
-        "sponsor": "The LNM Institute Of Information Technology",
-        "reward": "15,000 USD",
-        "deadline": "2027/01/24 06:30",
-        "region": null,
-        "task": null
-      },
-      "sponsor": "The LNM Institute Of Information Technology",
-      "reward": "15,000 USD",
-      "deadline_text": "2027/01/24 06:30",
-      "deadline": "2027-01-24",
-      "fit_score": 3,
-      "reason": "This is a hackathon, which typically requires the heavy development skills you listed as 'not for me'.",
-      "effort": "high",
-      "scam_risk": "low",
-      "scam_reason": "It is hosted on DoraHacks, a reputable platform for Web3 competitions."
     },
     {
       "kind": "hackathon",
@@ -326,7 +321,7 @@
         "Voice skills"
       ],
       "online": true,
-      "registrations": 10272,
+      "registrations": 10548,
       "link": "https://twilio.devpost.com/",
       "fit_score": 2,
       "reason": "This is a technical AI and voice development hackathon, which requires the coding skills you've explicitly listed as 'Not for me'.",
@@ -348,7 +343,7 @@
         "Open Ended"
       ],
       "online": true,
-      "registrations": 362,
+      "registrations": 390,
       "link": "https://12-days-of-ai.devpost.com/",
       "fit_score": 2,
       "reason": "The prize total is $0, which does not meet your reward preferences, and the AI focus may lean toward technical skills you prefer to avoid.",
@@ -370,7 +365,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 213,
+      "registrations": 220,
       "link": "https://hackrise-26.devpost.com/",
       "fit_score": 2,
       "reason": "The themes are purely technical (DevOps, AI, Web) which clash with your non-dev profile, and the prize is extremely low.",
@@ -392,7 +387,7 @@
         "Productivity"
       ],
       "online": true,
-      "registrations": 151,
+      "registrations": 154,
       "link": "https://agentra-2k26.devpost.com/",
       "fit_score": 2,
       "reason": "The prize pool is $0 and hackathons typically require the heavy development skills you've listed as 'Not for me'.",
@@ -450,7 +445,7 @@
         "Web"
       ],
       "online": true,
-      "registrations": 1443,
+      "registrations": 1454,
       "link": "https://code-for-humanity.devpost.com/",
       "fit_score": 1,
       "reason": "The prize is $0 and the focus on 'coding' doesn't align with your research and content strengths.",
@@ -472,7 +467,7 @@
         "Robotic Process Automation"
       ],
       "online": true,
-      "registrations": 616,
+      "registrations": 621,
       "link": "https://syntax-summit.devpost.com/",
       "fit_score": 1,
       "reason": "The themes are highly technical (DevOps, AI, RPA) and there is no monetary reward, neither of which align with your skills or preferences.",
@@ -494,7 +489,7 @@
         "Machine Learning/AI"
       ],
       "online": true,
-      "registrations": 271,
+      "registrations": 283,
       "link": "https://ai-in-finance-investing.devpost.com/",
       "fit_score": 1,
       "reason": "There is no prize money offered, and hackathons typically require technical builds that fall outside your skill set.",
@@ -532,22 +527,6 @@
         }
       ],
       "description": "About RaptorX\nRaptorX is your AI for Internet Markets. An intelligent research and trading platform that helps users discover, analyze, and trade cryptocurrencies and prediction markets, all in one place.\nPowered by its proprietary REX AI 5.0, RaptorX transforms complex market data into actionable research reports and allows users to interact with AI to uncover deeper insights, evaluate opportunities, and make better-informed trading decisions.\nExplore RaptorX: https://www.raptorx.trade\n1. About the Challenge\nChoose a cryptocurrency, generate a report within RaptorX, and talk to our AI model with an intelligent question about that report.\nWe want to see how you think, how you interpret market intelligence, and how effectively you use AI to explore a cryptocurrency beyond surface-level price movements.\nThe best questions win.\n2. How the Challenge Works\nStep 1: Visit RaptorX\nHead to https://www.raptorx.trade and access the RaptorX platform.\nExplore RexScreener and the AI-powered research capabilities available through Claw AI.\nStep 2: Choose Your Cryptocurrency\nSelect a legitimate cryptocurrency from Solana:\nYour chosen cryptocurrency should have a genuine project, identifiable utility, credible market activity, or an established presence in the ecosystem.\nImportant: Avoid obvious scam tokens, rug pulls, fraudulent projects, or coins with no credible fundamentals. We want participants to analyze genuine market opportunities, not deliberately questionable assets.\nYou are free to choose an established cryptocurrency or an emerging project, provided it is a legitimate asset available for analysis on RaptorX.\nStep 3: Generate Your AI Research Report\nUse RaptorX to generate any number of AI research reports from the cryptocurrencies listed on the platform.\nStep 4: Talk to REX AI 5.0 With Your Questions\nThis is the most important part of the competition.\nAfter generating your report, start a conversation with our AI and ask at least 1+ meaningful questions directly related to your report.\nYour question should demonstrate that you've understood the report and are thinking critically about the information presented.\nYou can challenge the model to explain conflicting signals, examine market risks, evaluate assumptions, compare scenarios, or investigate something the report hasn't fully addressed.\nYou are encouraged to ask follow-up questions when they help you investigate an insight more deeply.\nImportant: The more reports you generate and the more questions you ask, the higher the chance of winning.\nStep 5: Submit Your Entry on Superteam Earn\nOnce you've completed your research and AI conversation, submit your participation evidence by screenshotting the reports you generated and the questions you asked our AI, through this Superteam Earn bounty\nEnsure your screenshots are legible and clearly demonstrate that the research and AI interaction took place on RaptorX.\n3. What Makes a Winning Question?\nWe're looking for questions that demonstrate genuine analytical thinking, not simply prompts that ask AI to predict a token's price.\nA strong question connects information from the generated report to a meaningful market hypothesis, uncertainty, contradiction, or opportunity.\nExamples of Basic vs. Strong Questions\nExample 1: Market Momentum\nBasic question:\n\"Will this coin go up?\"\nStrong question:\n\"The report identifies increasing trading volume alongside weakening price momentum. Could this indicate accumulation, distribution, or a temporary liquidity event? Which additional indicators would help distinguish these scenarios?\"\nExample 2: Liquidity and Market Risk\nBasic question:\n\"Is this token safe to buy?\"\nStrong question:\n\"Based on the liquidity and trading activity highlighted in this report, how vulnerable is this asset to large sell orders? What changes in market depth or volume would signal increasing downside risk?\"\nExample 3: Market Valuation\nBasic question:\n\"Is this coin undervalued?\"\nStrong question:\n\"The report suggests strong market interest in this asset. How would you distinguish genuine fundamental demand from speculative activity, and what evidence would be necessary to justify its current valuation?\"\nThese are illustrative examples. Originality matters. We encourage you to develop questions based on the specific findings of your own report rather than simply copying the examples above.\n4. How Winners Will Be Selected\nWinners will be chosen based on the quality of the questions they ask the RaptorX AI model.\nImportant: Winners will not be selected based on the popularity of their chosen cryptocurrency, the performance of that token, or the number of questions submitted.\nA single exceptional question can outperform an entry containing many basic questions.\nThe quality of your reasoning is what matters.\n5. Participation Rules\n-\nParticipants must use RaptorX to generate their cryptocurrency research report.\n-\nEach entry must contain at least one AI-generated report and one relevant question asked directly to the RaptorX AI model.\n-\nThe selected cryptocurrency must belong to Solana\n-\nScam tokens, obvious rug pulls, and fraudulent projects are not eligible.\n-\nQuestions must be relevant to the specific cryptocurrency and research report submitted.\n-\nGeneric questions, copied examples, and submissions without evidence of AI interaction may be disqualified.\n-\nParticipants must submit the required evidence through Superteam Earn.\n-\nThe RaptorX team's evaluation will prioritize question quality, analytical reasoning, and originality.\nStart here: https://www.raptorx.trade\nDon't just follow the market. Question it.\nThe best question wins, followed by the 2nd best!",
-      "skip_reason": "Gemini API still busy (503) after 3 retries"
-    },
-    {
-      "kind": "hackathon",
-      "source": "Devpost",
-      "title": "MACHINE AGE",
-      "sponsor": "Paramam",
-      "prize_total": "$10,000",
-      "deadline": "2027-03-31",
-      "dates": "Jan 01 - Mar 31, 2027",
-      "themes": [
-        "Machine Learning/AI"
-      ],
-      "online": true,
-      "registrations": 633,
-      "link": "https://machineage.devpost.com/",
       "skip_reason": "Gemini API still busy (503) after 3 retries"
     }
   ],

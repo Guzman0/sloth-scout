@@ -1,46 +1,18 @@
 {
-  "found_at": "2027-01-01T14:40:30+00:00",
-  "verified": [
-    {
-      "kind": "lead",
-      "source": "dorahacks.io",
-      "title": "LNMHacks 9.0",
-      "snippet": "Dates: January 22–24, 2027 Venue: LNMIIT, Jaipur. Prizes and bounties: Present on stage and compete for multiple prizes and sponsor bounties.",
-      "link": "https://dorahacks.io/hackathon/lnmhacks9",
-      "query": "site:dorahacks.io/hackathon bounty",
-      "extracted": {
-        "title": "LNMHacks 9.0",
-        "sponsor": "The LNM Institute Of Information Technology",
-        "reward": "15,000 USD",
-        "deadline": "2027/01/24 06:30",
-        "region": null,
-        "task": null
-      },
-      "sponsor": "The LNM Institute Of Information Technology",
-      "reward": "15,000 USD",
-      "deadline_text": "2027/01/24 06:30",
-      "deadline": "2027-01-24"
-    }
-  ],
+  "found_at": "2027-01-02T13:13:00+00:00",
+  "verified": [],
   "unverified": [
     {
       "kind": "lead",
-      "source": "shield.quillaudits.com",
-      "title": "What is a bug bounty in smart contracts? - QuillShield",
-      "snippet": "A bug bounty is a standing offer to pay security researchers who find a vulnerability in your live contracts and report it privately instead of exploiting it.",
-      "link": "https://shield.quillaudits.com/learn/glossary/bug-bounty/",
+      "source": "maneki.work",
+      "title": "Web3 Gigs, Bounties & Ways to Earn",
+      "snippet": "Live Web3 bounties, security bug bounties and paid gigs aggregated from across crypto - real open opportunities to earn while you job hunt.",
+      "link": "https://www.maneki.work/gigs",
       "query": "web3 content bounty open submissions",
-      "extracted": {
-        "title": null,
-        "sponsor": null,
-        "reward": null,
-        "deadline": null,
-        "region": null,
-        "task": null
-      },
+      "read_error": "RPCError: Gemini API still busy (503) after 3 retries",
       "deadline_text": null,
       "deadline": null,
-      "why_unverified": "no reward or deadline found on the page"
+      "why_unverified": "the browser couldn't read the page"
     }
   ]
 }
